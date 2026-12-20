@@ -182,7 +182,1829 @@
     "microbiota",
     "recupero"
    ],
-   "nota": "Pilastro senza farmaci: sono leve dell'ospite. Contenuti da scrivere con Roberto (allenamento, sonno, recupero); nessun dato aggiunto da noi."
+   "nota": "Pilastro senza farmaci del PDF: sono leve dell'ospite. Le fonti qui sotto sono state cercate su PubMed (Claude, 2026-12-20) e lette come titolo e riassunto: la maggior parte sono studi osservazionali o su altre popolazioni, e ogni voce dichiara popolazione, tipo di studio, direzione e limiti. Dove le prove sono deboli o assenti (per esempio il grounding, che non ha nessuno studio su pazienti con cancro) è scritto. Non sono indicazioni di cura: l'esercizio, la dieta e gli integratori vanno concordati con l'oncologo, anche per sicurezza (metastasi ossee, interazioni con le cure).",
+   "temi": [
+    {
+     "nome": "Esercizio fisico aerobico in oncologia (sopravvivenza, recidiva, qualità di vita)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40220151",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise and survival benefit in cancer patients: evidence from a comprehensive meta-analysis.",
+       "anno": 2025,
+       "nota": "Attività fisica dopo la diagnosi associata a minore mortalità specifica per cancro in mammella, polmone, prostata e colon-retto (dati osservazionali). Popolazione: Adulti con cancro di mammella, polmone, prostata, colon-retto o cute, diagnosi già avvenuta (n=151 coorti, circa 1,5 milioni di pazienti) · Tipo: Meta-analisi di studi di coorte prospettici (151 coorti) · Esito: Mortalità specifica per cancro; HR mammella 0,69; prostata 0,73; polmone 0,76; colon-retto 0,71; cute 0,86 (non significativo) · Direzione: beneficio (osservazionale) · Limiti o rischi: Solo studi osservazionali, quindi rischio di confondimento e causalità non dimostrata. L'attività fisica non è solo aerobica. Incongruenza nell'abstract: si dice «across all five cancer types» ma per la cute il dato è non significativo."
+      },
+      {
+       "tipo": "PMID",
+       "id": "35882678",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise and colorectal cancer survival: an updated systematic review and meta-analysis.",
+       "anno": 2022,
+       "nota": "Nel cancro del colon-retto non metastatico, attività fisica moderata o alta associata a migliore sopravvivenza globale (studi osservazionali prospettici). Popolazione: Pazienti con cancro colorettale non metastatico dopo resezione (n=13 studi, 19.135 pazienti) · Tipo: Revisione sistematica e meta-analisi · Esito: Sopravvivenza globale: HR 0,82 (attività moderata) e 0,64 (attività alta); sopravvivenza specifica per cancro concordante; sopravvivenza libera da malattia non significativa · Direzione: beneficio (osservazionale) · Limiti o rischi: Solo studi osservazionali; nessun RCT. La sopravvivenza libera da malattia non mostra effetto."
+      },
+      {
+       "tipo": "PMID",
+       "id": "33359756",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The effects of physical activity, fast-mimicking diet and psychological interventions on cancer survival: A systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2021,
+       "nota": "Negli RCT di attività fisica con esito sopravvivenza le prove sono scarse: su 9 RCT solo 1 ha mostrato un miglioramento della sopravvivenza globale. Popolazione: Pazienti con cancro vari (prevalenza mammella nelle RCT psicologiche) (n=31 RCT in totale; 9 sull'attività fisica) · Tipo: Revisione sistematica e meta-analisi di RCT · Esito: Sopravvivenza globale: 1 RCT su 9 sull'attività fisica con miglioramento; nessun dato di meta-analisi per l'attività fisica · Direzione: incerto (nessun effetto dimostrato sulla sopravvivenza) · Limiti o rischi: Pochi RCT, piccoli e di breve durata; l'analisi quantitativa è possibile solo per il gruppo psicologico in mammella. Lo studio non isola l'attività aerobica."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38060250",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effectiveness of Aerobic Exercise and Tai Chi Interventions on Sleep Quality in Patients With Advanced Lung Cancer: A Randomized Clinical Trial.",
+       "anno": 2024,
+       "nota": "In pazienti con cancro del polmone avanzato, 16 settimane di esercizio aerobico hanno migliorato la qualità del sonno e la funzione fisica rispetto al controllo (RCT). Popolazione: Pazienti con cancro del polmone avanzato, Hong Kong (n=226 pazienti randomizzati 1:1:1) · Tipo: RCT (valutatore in cieco) · Esito: Qualità del sonno soggettiva (primario): miglioramento significativo con esercizio aerobico rispetto al controllo a 16 settimane e a 1 anno; anche funzione fisica e ritmo circadiano · Direzione: beneficio (qualità di vita/sonno) · Limiti o rischi: Il dato di sopravvivenza nell'abstract è riportato solo per il gruppo tai chi, non per l'aerobico: per l'esercizio aerobico la sopravvivenza non è documentata qui. Trial registrato su ClinicalTrials.gov (NCT04119778, citato nell'abstract). · Seconda rilettura: «Più dell'esercizio aerobico» non è un confronto diretto nell'abstract: entrambi i gruppi migliorano rispetto al controllo; l'effetto del tai chi è numericamente maggiore (T1: −4,21 vs −2,72), ma senza test diretto riportato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38692650",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Post-diagnosis physical activity and sedentary behaviour and colorectal cancer prognosis: A Global Cancer Update Programme (CUP Global) systematic literature review and meta-analysis.",
+       "anno": 2024,
+       "nota": "Nel cancro del colon-retto, l'attività fisica dopo la diagnosi è associata a minore mortalità e recidiva, ma con prove di grado limitato-suggestivo. Popolazione: Pazienti con cancro colorettale dopo la diagnosi (n=16 studi osservazionali, 82.220 pazienti) · Tipo: Revisione sistematica e meta-analisi dose-risposta (CUP Global) · Esito: Mortalità e recidiva; per l'attività ricreativa il panel ha dato giudizio «limited-suggestive» su mortalità per tutte le cause e recidiva · Direzione: beneficio (osservazionale, grado limitato) · Limiti o rischi: Confondimento, selection bias e causalità inversa dichiarati dagli autori. Pochi studi per molte associazioni. Attività totale e comportamento sedentario: giudizio «limited-no conclusion». · Verifica: L'abstract dice «consistently inversely associated», ma il giudizio del panel è solo limited-suggestive: l'affermazione riporta il giudizio del panel."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38359727",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Biased effects of pre-diagnostic physical activity on breast cancer survival: Systematic review and meta-analysis.",
+       "anno": 2024,
+       "nota": "Nel cancro della mammella, gli studi sull'attività fisica prima della diagnosi e la sopravvivenza sono molto distorti: l'associazione favorevole non è interpretabile come causale. Popolazione: Donne con cancro della mammella (n=22 studi) · Tipo: Revisione sistematica e meta-analisi (ROBINS-E) · Esito: Sopravvivenza globale e specifica per cancro: HR favorevoli nell'attività pre-diagnosi, ma con rischio di bias alto · Direzione: incerto (associazione favorevole non causale) · Limiti o rischi: Bias di selezione, immortal time bias e aggiustamento per variabili post-esposizione. Rischio complessivo di bias alto secondo gli autori. Voce inclusa come avvertenza metodologica, non come prova di beneficio. · Seconda rilettura: Il record ha una correzione pubblicata (Cancer Epidemiol. 2025;95:102773, PMID 39970847) che non è stata riletta. La nota è coerente con l'abstract, ma il verdetto resta provvisorio finché non si verifica la correzione."
+      }
+     ]
+    },
+    {
+     "nome": "Allenamento di forza/resistenza in oncologia (massa muscolare, sarcopenia, tossicità, fatica)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36534950",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Resistance Exercise Training Increases Muscle Mass and Strength in Prostate Cancer Patients on Androgen Deprivation Therapy.",
+       "anno": 2023,
+       "nota": "Nei pazienti con cancro della prostata in terapia di deprivazione androgenica, 20 settimane di allenamento di resistenza hanno contrastato la perdita di massa e forza muscolare rispetto al controllo. Popolazione: Pazienti con cancro della prostata in ADT (n=60 randomizzati (30 + 30) più 36 di controllo) · Tipo: RCT · Esito: Massa muscolare (TC) e forza (1RM): aumentate nei gruppi con esercizio, diminuite nel controllo; la capacità aerobica è diminuita in EX+PRO e controllo, mantenuta in EX+PLA · Direzione: beneficio (massa e forza) · Limiti o rischi: Campione piccolo. Nessun beneficio aggiuntivo dalle proteine. La capacità aerobica è peggiorata in un gruppo con esercizio: da considerare nella prescrizione."
+      },
+      {
+       "tipo": "PMID",
+       "id": "17785708",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of aerobic and resistance exercise in breast cancer patients receiving adjuvant chemotherapy: a multicenter randomized controlled trial.",
+       "anno": 2007,
+       "nota": "Nelle pazienti con cancro della mammella in chemioterapia adiuvante, il training di resistenza ha migliorato forza muscolare e massa magra, ma non in modo significativo la qualità di vita specifica per cancro. Popolazione: Pazienti con cancro della mammella che iniziano chemioterapia adiuvante, Canada (n=242 (82 controllo, 82 resistenza, 78 aerobico)) · Tipo: RCT multicentrico · Esito: Primario: qualità di vita specifica per cancro, non significativa. Secondari: forza muscolare, massa magra, autostima (migliorate con resistenza); completamento della chemioterapia migliorato con resistenza · Direzione: beneficio su forza e massa magra; nessun effetto significativo su qualità di vita · Limiti o rischi: Aderenza all'esercizio supervisionato 70%. Studio del 2007, precedente alle linee guida attuali. Nessun linfedema o evento avverso grave."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40300838",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impact of exercise on health outcomes in people with cancer: an umbrella review of systematic reviews and meta-analyses of randomised controlled trials.",
+       "anno": 2025,
+       "nota": "Nei pazienti oncologici, l'esercizio è associato a minori eventi avversi legati al cancro e alle cure (es. neuropatia periferica indotta da chemioterapia, tossicità cardiaca) con evidenza moderata-alta. Popolazione: Persone con cancro (vari tumori) (n=80 articoli, 485 associazioni) · Tipo: Umbrella review di meta-analisi di RCT · Esito: Eventi avversi (tossicità cardiaca, neuropatia da chemioterapia, deficit cognitivi, dispnea), composizione corporea, qualità di vita · Direzione: beneficio · Limiti o rischi: Umbrella review: le stesse RCT possono comparire in più meta-analisi. Solo il 16,7% delle associazioni ha evidenza ad alta certezza secondo GRADE (il resto è più debole). Forza e massa muscolare trattati nell'abstract solo in forma generale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32415386",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Resistance exercise and breast cancer-related lymphedema-a systematic review update and meta-analysis.",
+       "anno": 2020,
+       "nota": "Nelle sopravvissute al cancro della mammella, il training di resistenza non peggiora il linfedema e potrebbe ridurlo, secondo misure di bioimpedenza. Popolazione: Sopravvissute al cancro della mammella (n=29 studi nella revisione; 6 studi (12 gruppi) nella meta-analisi del linfedema) · Tipo: Revisione sistematica e meta-analisi (aggiornamento) · Esito: Linfedema (bioimpedenza, L-Dex): riduzione con resistenza (-1,10 [-2,19; -0,01]); forza degli arti superiori e inferiori aumentata · Direzione: beneficio (sicurezza e possibile riduzione del linfedema) · Limiti o rischi: Pochi studi nella meta-analisi; misura di bioimpedenza e non clinica; studi randomizzati e non. Il verbo dell'abstract è «potentially decreases»."
+      },
+      {
+       "tipo": "PMID",
+       "id": "29356607",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of Aerobic and Resistance Exercise on Metabolic Syndrome, Sarcopenic Obesity, and Circulating Biomarkers in Overweight or Obese Survivors of Breast Cancer: A Randomized Controlled Trial.",
+       "anno": 2018,
+       "nota": "Nelle sopravvissute al cancro della mammella in sovrappeso o obesità, 16 settimane di esercizio combinato aerobico e di resistenza hanno migliorato la sindrome metabolica e l'obesità sarcopenica. Popolazione: Sopravvissute al cancro della mammella, sedentarie, sovrappeso o obese (n=100 (50 esercizio, 50 usual care)) · Tipo: RCT · Esito: Primario: z-score della sindrome metabolica, migliorato rispetto al controllo; obesità sarcopenica (indice di massa scheletrica), insulina, IGF-1 e leptina migliorati · Direzione: beneficio (biomarcatori e composizione corporea) · Limiti o rischi: Esiti surrogati (biomarcatori e composizione corporea), non sopravvivenza né recidiva. Popolazione sovrappeso o obesa. Prescrizione 3 volte a settimana, 65-85% della frequenza cardiaca massima. · Seconda rilettura: Il record ha due correzioni pubblicate (J Clin Oncol 2020, PMID 32294400 e 32552379) che non sono state rilette. La nota è coerente con l'abstract, ma il verdetto resta provvisorio."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40447136",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of aerobic or resistance exercise during neoadjuvant chemotherapy on tumor response and therapy completion in women with breast cancer: The randomized controlled BENEFIT trial.",
+       "anno": 2025,
+       "nota": "Durante chemioterapia neoadiuvante nel tumore della mammella, né resistenza né aerobico hanno modificato in modo significativo la dimensione del tumore (esito primario); l'interruzione premature della chemioterapia è risultata minore con l'esercizio (esito secondario, analisi non primaria). Popolazione: Donne con cancro della mammella in chemioterapia neoadiuvante, Germania (n=180 (60 resistenza, 60 aerobico, 60 lista d'attesa)) · Tipo: RCT (lista d'attesa come controllo) · Esito: Primario: dimensione del tumore, non significativo. Secondari: riduzione delle interruzioni premature di chemioterapia (OR 2,34); effetti su pCR e tolleranza solo in sottogruppi HR+ · Direzione: incerto (esito primario negativo; effetti secondari favorevoli) · Limiti o rischi: L'esito primario non è significativo. Gli effetti favorevoli su pCR e dose relativa sono in sottogruppi per recettori ormonali, con intervalli di confidenza che includono 1. Studio da confermare. · Verifica: PARZIALE: l'abstract dice che non c'è effetto significativo sul tumore nel gruppo complessivo; il dato sulle interruzioni è secondario e l'effetto sui sottogruppi è indicativo. · Seconda rilettura: La nota dice che per pCR e dose relativa nei sottogruppi HR+ gli intervalli di confidenza includono 1. Non è vero per la dose relativa nel braccio aerobico (OR 3,71; IC 95% 1,20-11,50), che esclude 1. Per pCR (OR 3,21; IC 0,97-10,61) l'intervallo include 1. Anche «Germania» non compare nell'abstract, che riporta solo il titolo tedesco."
+      }
+     ]
+    },
+    {
+     "nome": "Miochine/mioline e cancro (irisina, IL-6 muscolare; prove umane e sperimentali)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35850277",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Muscle-to-tumor crosstalk: The effect of exercise-induced myokine on cancer progression.",
+       "anno": 2022,
+       "nota": "Revisione: il muscolo rilascia miochine (IL-6, OSM, SPARC, irisina) che nei lavori soprattutto preclinici influenzano la progressione tumorale. Popolazione: Cellule tumorali e modelli sperimentali; cachessia (revisione) (n=non applicabile (revisione)) · Tipo: Revisione narrativa · Esito: Proliferazione, apoptosi, resistenza ai farmaci e microambiente tumorale; cachessia · Direzione: incerto (dati prevalentemente preclinici) · Limiti o rischi: Revisione di meccanismi, non di studi clinici. L'abstract non riporta prove umane specifiche per irisina o IL-6 in pazienti oncologici. · Verifica: Il verbo «directly mediate» dell'abstract si riferisce a meccanismi, non a prove sull'uomo: l'affermazione è resa più cauta."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37288965",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Exercise Mediates Myokine Release and Tumor Suppression in Prostate Cancer Independent of Androgen Signaling.",
+       "anno": 2023,
+       "nota": "Nei pazienti con cancro della prostata, gli autori descrivono una risposta miochinica all'esercizio e un effetto tumoral-soppressivo del milieu circolante, come ipotesi da verificare nei propri studi. Popolazione: Pazienti con cancro della prostata (n=non indicata nell'abstract) · Tipo: Revisione dei lavori degli stessi autori · Esito: Risposta miochinica acuta e cronica all'esercizio; effetto tumoral-soppressivo del milieu circolante · Direzione: beneficio ipotizzato (dati non quantificati nell'abstract) · Limiti o rischi: Revisione di lavori degli stessi autori; nessun dato numerico nell'abstract. Il meccanismo è descritto come «currently unknown». · Verifica: Prova umana in pazienti con cancro della prostata, ma l'abstract non riporta numeri né controlli: rimane indiretta. · Seconda rilettura: L'abstract presenta come dimostrati dagli stessi autori (nei loro lavori) la risposta miochinica acuta e cronica all'esercizio e l'effetto tumoral-soppressivo del milieu circolante. La nota lo riduce a «ipotesi». Il meccanismo è detto «currently unknown», non l'effetto. Nell'abstract non ci sono numeri."
+      },
+      {
+       "tipo": "PMID",
+       "id": "22237023",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "A PGC1-α-dependent myokine that drives brown-fat-like development of white fat and thermogenesis.",
+       "anno": 2012,
+       "nota": "L'irisina, miochina indotta dall'esercizio, è stata studiata nel topo e nell'uomo per effetti metabolici (grasso bruno, dispendio energetico); non è dimostrata in pazienti oncologici. Popolazione: Topi; soggetti umani sani (irisina indotta dall'esercizio) (n=non indicata nell'abstract) · Tipo: Studio sperimentale su topi, con dati umani limitati · Esito: Aumento di irisina con esercizio; aumento del dispendio energetico, miglioramento di obesità e glicemia nei topi · Direzione: beneficio metabolico (non oncologico) · Limiti o rischi: Non è uno studio sul cancro. L'effetto è metabolico. Il dato umano è solo sull'induzione dell'irisina con l'esercizio. · Verifica: Indiretta: nessun dato sul cancro. Inclusa come riferimento per la biologia dell'irisina."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32393961",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Muscle-Organ Crosstalk: The Emerging Roles of Myokines.",
+       "anno": 2020,
+       "nota": "Le miochine hanno ruoli biologici che includono la crescita tumorale; sono proposte come possibili biomarcatori per guidare la prescrizione dell'esercizio nei pazienti oncologici (ipotesi). Popolazione: Revisione generale (uomo e modelli) (n=non applicabile (revisione)) · Tipo: Revisione · Esito: Ruoli delle miochine su cognizione, metabolismo, bone, endotelio, ipertrofia, crescita tumorale · Direzione: incerto · Limiti o rischi: Solo pochissime miochine hanno funzione attribuita nell'uomo, come dichiarano gli autori. Il ruolo sulla crescita tumorale è dato come «suggerito». · Verifica: letto solo in parte (abstract). · Seconda rilettura: Il record ha una correzione pubblicata (Endocr Rev. 2021;42(1):97-99, PMID 33045039) non riletta. Inoltre la nota mette «suggerito» tra virgolette come citazione, ma nell'abstract il ruolo sulla crescita tumorale non è detto così; l'abstract dice «may be useful biomarkers» per la prescrizione nel cancro."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40957493",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Myokine-mediated muscle-organ interactions: Molecular mechanisms and clinical significance.",
+       "anno": 2025,
+       "nota": "Le miochine come «molecole mimetiche dell'esercizio» sono una direzione terapeutica proposta per il cancro: è una tesi teorica, senza dati clinici riportati nell'abstract. Popolazione: Revisione di meccanismi (uomo e modelli) (n=non applicabile (revisione)) · Tipo: Revisione · Esito: Crosstalk tra muscolo e organi, incluse le «nicchie neoplastiche»; nessun esito clinico quantitativo · Direzione: incerto (teorico) · Limiti o rischi: Gli autori chiedono prima ricerche su secrezione e reti di recettori. Nessun dato quantitativo nell'abstract. · Verifica: Revisione di meccanismi, non prova clinica."
+      }
+     ]
+    },
+    {
+     "nome": "Linee guida sull'esercizio in oncologia (ACSM e simili)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31626055",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise Guidelines for Cancer Survivors: Consensus Statement from International Multidisciplinary Roundtable.",
+       "anno": 2019,
+       "nota": "Il consenso internazionale ACSM del 2019 raccomanda dosi specifiche di esercizio aerobico, di resistenza o combinato per migliorare ansia, depressione, fatica, funzione fisica e qualità di vita nei sopravvissuti; per neuropatia e cognitività l'evidenza è incerta. Popolazione: Sopravvissuti al cancro (n=non applicabile (consenso)) · Tipo: Consensus statement / linea guida di pratica · Esito: Ansia, depressione, fatica, funzione fisica, qualità di vita; incertezza su neuropatia periferica e funzione cognitiva · Direzione: beneficio · Limiti o rischi: Documento di consenso, non sistematico; il giudizio di evidenza è dichiarato dagli autori nel testo completo, non nell'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31617590",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise is medicine in oncology: Engaging clinicians to help patients move through cancer.",
+       "anno": 2019,
+       "nota": "Esistono linee guida internazionali sull'esercizio nei pazienti oncologici, ma la maggior parte dei sopravvissuti non è regolarmente attiva; si propone che i clinici valutino, consiglino e indirizzino all'esercizio. Popolazione: Pazienti oncologici e sopravvissuti (n=non applicabile (posizione)) · Tipo: Articolo di posizione (proposta operativa) · Esito: Non è uno studio; propone un modello di presa in carico (valutare, consigliare, indirizzare) · Direzione: non applicabile · Limiti o rischi: Articolo di posizione, non una linea guida né una prova di efficacia. Gli autori indicano ostacoli di attuazione (tempi, costi, formazione)."
+      },
+      {
+       "tipo": "PMID",
+       "id": "20559064",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "American College of Sports Medicine roundtable on exercise guidelines for cancer survivors.",
+       "anno": 2010,
+       "nota": "Le linee guida ACSM (2010) indicano che l'esercizio durante e dopo le cure è sicuro e migliora funzione fisica, qualità di vita e fatica; l'effetto sulla sopravvivenza è ancora sconosciuto. Popolazione: Sopravvissuti al cancro e pazienti durante le cure (n=non applicabile (consenso)) · Tipo: Consensus statement (tavola rotonda ACSM) · Esito: Sicurezza; funzione fisica, qualità di vita, fatica; effetti su sopravvivenza sconosciuti · Direzione: beneficio (funzione e qualità di vita); sopravvivenza incerta · Limiti o rischi: Documento del 2010, superato dalla tavola rotonda del 2018-2019 (voce successiva). Raccomandazione generale «seguire le linee guida 2008». · Seconda rilettura: Il record ha una correzione pubblicata (Med Sci Sports Exerc 2011;43(1):195) non riletta. Il contenuto della nota è coerente con l'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31626056",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "American College of Sports Medicine Roundtable Report on Physical Activity, Sedentary Behavior, and Cancer Prevention and Control.",
+       "anno": 2019,
+       "nota": "Il roundtable ACSM del 2019 su attività fisica, comportamento sedentario e prevenzione/controllo del cancro indica che l'attività fisica aiuta nella prevenzione di diversi tumori e, dopo diagnosi di mammella e colon, migliora la sopravvivenza; l'attività fisica è associata a maggior rischio di melanoma, quindi si raccomanda la protezione solare. Popolazione: Popolazione generale e sopravvissuti (n=non applicabile (revisione)) · Tipo: Report di tavola rotonda ACSM (revisione) · Esito: Prevenzione di tumori (mammella, colon, endometrio, rene, vescica, esofago, stomaco); sopravvivenza dopo diagnosi di mammella e colon · Direzione: beneficio; danno per il melanoma (rischio aumentato) · Limiti o rischi: Rischio di melanoma con attività fisica: il testo consiglia protezione solare. Il dato di sopravvivenza è come «likely relevant», non come dimostrato. · Seconda rilettura: La prima frase della nota («dopo diagnosi di mammella e colon, migliora la sopravvivenza») è più forte dell'abstract, che dice «likely to be relevant to improved survival» (probabilmente rilevante). La stessa nota lo riconosce più avanti."
+      }
+     ]
+    },
+    {
+     "nome": "Esercizio in presenza di metastasi ossee (sicurezza, rischio di frattura)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34358650",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise for individuals with bone metastases: A systematic review.",
+       "anno": 2021,
+       "nota": "In studi controllati su pazienti con metastasi ossee, l'esercizio supervisionato è risultato sicuro e fattibile: pochi eventi avversi gravi (4 su 17 studi), nessuno legato alle metastasi. Popolazione: Pazienti con metastasi ossee (vari tumori) (n=17 studi controllati) · Tipo: Revisione sistematica · Esito: Eventi avversi gravi: 4 (0,5%); efficacia mista (cambiamenti positivi o nessuno) · Direzione: sicurezza confermata; efficacia incerta · Limiti o rischi: Pochi pazienti per studio. Efficacia mista. La maggior parte con supervisione (94%): l'abstract conclude che la sicurezza vale quando c'è supervisione."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36980672",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise Intervention for Bone Metastasis: Safety, Efficacy and Method of Delivery.",
+       "anno": 2023,
+       "nota": "In 26 trial su pazienti con metastasi ossee l'esercizio, in presenza o a distanza, è risultato sicuro: 3 eventi avversi gravi, non probabilmente correlati alle metastasi. Popolazione: Pazienti con metastasi ossee (n=26 trial) · Tipo: Scoping review (PRISMA-ScR) · Esito: Eventi avversi gravi: 3; aderenza all'esercizio a distanza 80,3% · Direzione: sicurezza confermata · Limiti o rischi: Scoping review: non ha valutato il rischio di bias né la qualità formale come una revisione sistematica. Il 34,6% dei trial ha esercizio non supervisionato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "29036016",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise Preserves Physical Function in Prostate Cancer Patients with Bone Metastases.",
+       "anno": 2018,
+       "nota": "In 57 uomini con cancro della prostata e metastasi ossee, un programma multimodale supervisionato di 3 mesi non ha causato eventi avversi legati all'esercizio né fratture, e ha migliorato la funzione fisica autoriferita. Popolazione: Uomini con cancro della prostata e metastasi ossee (sedi multiple) (n=57 (28 esercizio, 29 controllo)) · Tipo: RCT · Esito: Funzione fisica autoriferita (primario) e forza degli arti inferiori migliorate; nessuna differenza su fatica o massa grassa; nessuna frattura; dolore osseo non differente · Direzione: sicurezza confermata; beneficio su funzione fisica · Limiti o rischi: Non ci sono differenze su fatica e massa magra. Studio con 3 mesi di follow-up: la sicurezza a lungo termine non è valutata."
+      },
+      {
+       "tipo": "PMID",
+       "id": "23917308",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Safety and efficacy of resistance exercise in prostate cancer patients with bone metastases.",
+       "anno": 2013,
+       "nota": "In 20 uomini con metastasi ossee da cancro della prostata, 12 settimane di esercizio di resistenza adattato alla sede delle lesioni non hanno causato eventi avversi o complicanze scheletriche durante le sedute supervisionate. Popolazione: Uomini con cancro della prostata e metastasi ossee (n=20 (10 esercizio, 10 usual care)) · Tipo: RCT pilota · Esito: Sicurezza (nessun evento avverso né complicanza scheletrica); funzione fisica e massa magra migliorate rispetto al controllo · Direzione: sicurezza confermata; beneficio su funzione fisica · Limiti o rischi: Campione molto piccolo e studio pilota: il dato sulla sicurezza è preliminare. Esito di sicurezza riferito alle sedute supervisionate. · Seconda rilettura: Il record ha una correzione pubblicata (Prostate Cancer Prostatic Dis 2015;18(2):196, PMID 25964200) non riletta. Il contenuto della nota è coerente con l'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "29474996",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Considerations for Exercise Prescription in Patients With Bone Metastases: A Comprehensive Narrative Review.",
+       "anno": 2018,
+       "nota": "Revisione narrativa: negli studi che riportavano eventi avversi, l'esercizio non è risultato associato a un'incidenza di fratture più alta rispetto al controllo; la prescrizione va individualizzata. Popolazione: Pazienti con metastasi ossee (n=non applicabile (revisione narrativa)) · Tipo: Revisione narrativa · Esito: Frattura (incidenza non elevata con esercizio); efficacia su funzione e autovalutazione · Direzione: sicurezza (dato indiretto, non quantitativo) · Limiti o rischi: Revisione narrativa senza sintesi quantitativa. Gli autori dicono che la valutazione del rischio è complessa. · Verifica: Non quantificato nell'abstract: solo indicazione narrativa."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38364032",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Fractured Knowledge: Making Sense of Exercise in Patients With Bone Metastases.",
+       "anno": 2024,
+       "nota": "Commento clinico: gli eventi scheletrici avversi durante esercizio supervisionato in pazienti con lesioni ossee note sono descritti come molto rari, ma restano necessarie cautele e valutazione del rischio. Popolazione: Pazienti con metastasi ossee (n=non applicabile (commento)) · Tipo: Revisione e commento clinico · Esito: Sicurezza e fattibilità, descritte in modo qualitativo · Direzione: sicurezza (dato qualitativo) · Limiti o rischi: Dato qualitativo, senza numeri nell'abstract. Gli autori sottolineano la necessità di valutare il rischio caso per caso. · Verifica: Commento clinico, non revisione sistematica: il dato è qualitativo."
+      }
+     ]
+    },
+    {
+     "nome": "Sedentarietà/tempo seduto ed esiti nel cancro",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35612669",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sedentary behavior and cancer-an umbrella review and meta-analysis.",
+       "anno": 2022,
+       "nota": "Alti livelli di comportamento sedentario sono associati a un rischio maggiore di alcuni tumori (ovaio, endometrio, colon, mammella, prostata, retto) e di mortalità per cancro; l'evidenza è di grado «suggestivo». Popolazione: Popolazione generale (incidenza e mortalità per cancro) (n=14 meta-analisi, 77 studi originali) · Tipo: Umbrella review e meta-analisi · Esito: Incidenza di tumori: RR da 1,07 (prostata) a 1,29 (ovaio, endometrio); mortalità per cancro RR 1,18 · Direzione: danno (associazione osservazionale) · Limiti o rischi: Popolazione generale, non pazienti oncologici. Evidenza dichiarata «suggestiva». Rischio di bias segnalato dagli autori."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31095080",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sedentary Behavior and Health: Update from the 2018 Physical Activity Guidelines Advisory Committee.",
+       "anno": 2019,
+       "nota": "Evidenza moderata che il comportamento sedentario è associato a incidenza di tumore endometriale, del colon e del polmone; evidenza limitata per la mortalità per cancro. Popolazione: Popolazione generale (n=non indicata nell'abstract (aggiornamento: 7 studi per la mortalità per tutte le cause, 2 per la mortalità per cancro, 4 per il cancro)) · Tipo: Aggiornamento di revisione (comitato consultivo USA) · Esito: Incidenza di tumori endometriale, colon e polmone: evidenza moderata; mortalità per cancro: evidenza limitata · Direzione: danno (associazione osservazionale) · Limiti o rischi: Popolazione generale. Gli autori chiedono approfondimenti su sesso, età e stato di peso."
+      },
+      {
+       "tipo": "PMID",
+       "id": "25599350",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Sedentary time and its association with risk for disease incidence, mortality, and hospitalization in adults: a systematic review and meta-analysis.",
+       "anno": 2015,
+       "nota": "Nella popolazione generale, il tempo seduto è associato a maggiore mortalità per cancro (HR 1,173) e incidenza di cancro (HR 1,130), indipendentemente dall'attività fisica. Popolazione: Adulti (popolazione generale) (n=47 articoli; 14 studi per il cancro (incidenza) e 14 per la mortalità) · Tipo: Revisione sistematica e meta-analisi · Esito: Mortalità per cancro HR 1,173; incidenza di cancro HR 1,130; mortalità per tutte le cause HR 1,240 · Direzione: danno (associazione osservazionale) · Limiti o rischi: Autovalutazione del tempo seduto; forte eterogeneità tra studi. Non riguarda pazienti oncologici. · Seconda rilettura: Il record ha una correzione pubblicata (Ann Intern Med 2015;163(5):400, PMID 26322710) non riletta. I numeri della nota (HR 1,173 per mortalità per cancro; 1,130 per incidenza; 47 articoli; 14 studi per cancro) coincidono con l'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39267013",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Replacement of sedentary behavior with various physical activities and the risk of all-cause and cause-specific mortality.",
+       "anno": 2024,
+       "nota": "Sostituire tempo seduto con attività fisica (anche 30 minuti di camminata) è associato a minore mortalità per cancro, con un effetto piccolo (HR 0,984), nella popolazione generale. Popolazione: Adulti della popolazione generale (UK Biobank e NHANES) (n=490.659 (UK Biobank) e 33.534 (NHANES)) · Tipo: Coorti prospettiche (UK Biobank e NHANES) · Esito: Mortalità per cancro: HR 0,984 (IC 95% 0,968-1,000) per sostituzione; mortalità per tutte le cause HR 0,965 · Direzione: beneficio piccolo, al limite della significatività · Limiti o rischi: Il limite superiore dell'intervallo di confidenza per il cancro è 1,000: l'effetto è al limite. Popolazione generale. Dati osservazionali. · Verifica: Il dato sul cancro è borderline: l'intervallo di confidenza tocca 1,000."
+      },
+      {
+       "tipo": "PMID",
+       "id": "29589226",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Sedentary behaviour and risk of all-cause, cardiovascular and cancer mortality, and incident type 2 diabetes: a systematic review and dose response meta-analysis.",
+       "anno": 2018,
+       "nota": "Per il tempo seduto totale l'associazione con la mortalità per cancro non è risultata significativa; per la visione della TV è risultata significativa (RR 1,03 per ora/giorno). Popolazione: Adulti (popolazione generale), studi prospettici (n=34 studi, 1.331.468 partecipanti) · Tipo: Revisione sistematica e meta-analisi dose-risposta · Esito: Mortalità per cancro: non significativa per il tempo seduto totale; RR 1,03 (1,02-1,04) per la TV · Direzione: incerto per il tempo seduto totale; danno per la TV · Limiti o rischi: Risultati misti tra indicatori di sedentarietà. Popolazione generale, non oncologica. · Verifica: Dato sul tempo seduto totale non significativo; dato sulla TV significativo: l'affermazione li separa."
+      }
+     ]
+    },
+    {
+     "nome": "Dieta mediterranea / qualità della dieta ed esiti nel cancro",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36893621",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Mediterranean diet and risk of breast cancer: An umbrella review.",
+       "anno": 2023,
+       "nota": "Una revisione ad ombrello di revisioni sistematiche suggerisce un effetto protettivo dell'aderenza alla dieta mediterranea sul rischio di cancro al seno, più evidente nelle donne in postmenopausa; nessuna associazione è emersa nelle premenopausali. Popolazione: Donne adulte; nessun paziente oncologico: esito è il rischio di insorgenza del cancro al seno (n=5 revisioni sistematiche e 6 metanalisi (9 con valutazione dell'associazione)) · Tipo: Revisione ad ombrello (revisioni sistematiche e metanalisi) - umano, esito di rischio · Esito: Incidenza di cancro al seno totale e per menopausa · Direzione: beneficio (associazione inversa), eterogenea · Limiti o rischi: Eterogeneità moderata-alta nelle metanalisi; nessuna associazione in premenopausa; esito di rischio, non di sopravvivenza. Gli autori indicano la necessità di stratificare i casi e di revisioni di alta qualità."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31480794",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Cancer and Mediterranean Diet: A Review.",
+       "anno": 2019,
+       "nota": "Una revisione narrativa riporta una relazione forte e inversa tra aderenza alla dieta mediterranea e incidenza di alcuni tumori, con meccanismi antinfiammatori e antiossidanti proposti. Popolazione: Popolazione generale e cancro (incidenza); nessuna popolazione di pazienti specificata (n=Non applicabile (revisione narrativa)) · Tipo: Revisione narrativa - umano (sintesi di studi) · Esito: Incidenza dei tumori · Direzione: beneficio (associazione inversa, riportata dagli autori) · Limiti o rischi: Revisione narrativa, non sistematica: la selezione degli studi non è riproducibile dall'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "12826634",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Adherence to a Mediterranean diet and survival in a Greek population.",
+       "anno": 2003,
+       "nota": "Nella popolazione greca generale, una maggiore aderenza alla dieta mediterranea è associata a una minore mortalità per cancro durante il follow-up; l'associazione non è stata misurata in pazienti oncologici. Popolazione: 22.043 adulti greci della popolazione generale (non pazienti oncologici) (n=22.043 partecipanti; 275 decessi in un follow-up mediano di 44 mesi) · Tipo: Studio di coorte prospettico - umano · Esito: Mortalità totale; mortalità per cancro (secondaria) · Direzione: beneficio (associazione) · Limiti o rischi: Popolazione generale, non oncologica; esito cancro è secondario; numero di decessi per cancro basso; dati di aderenza da questionario alimentare. · Verifica: Il risultato sul cancro è un esito secondario in persone senza cancro diagnosticato: è un'indicazione di ipotesi, non un dato su pazienti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "28935150",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Mediterranean diet and colorectal cancer: A systematic review.",
+       "anno": 2017,
+       "nota": "Una revisione del tumore del colon-retto sostiene che olio d'oliva, vino rosso e pomodoro, componenti della dieta mediterranea, sono associati in alcuni studi clinici a minore iniziazione e progressione del tumore, ma servono studi clinici più solidi. Popolazione: Tumore del colon-retto; studi clinici non specificati nell'abstract (n=Non indicata nell'abstract) · Tipo: Revisione sistematica (con dati in vitro e clinici) - umano e preclinico · Esito: Iniziazione e progressione del tumore del colon-retto · Direzione: incerto · Limiti o rischi: Valuta singoli componenti, non la dieta nel suo complesso; le prove in vitro non si traducono automaticamente nell'uomo; gli autori chiedono più studi clinici per dose e modalità. · Verifica: Lo stato è PARZIALE perché l'abstract parla di associazioni riportate in molti studi, senza dettagli di numerosità o esiti; non si può verificare il dettaglio clinico senza rileggere le fonti."
+      }
+     ]
+    },
+    {
+     "nome": "Obesità / perdita di peso ed esiti nel carcinoma mammario",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35022884",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Benefits of weight loss programs for breast cancer survivors: a systematic reviews and meta-analysis of randomized controlled trials.",
+       "anno": 2022,
+       "nota": "Nelle sopravvissute al tumore della mammella, i programmi di perdita di peso con dieta ed esercizio migliorano peso e indici corporei, ma non modificano in modo significativo i marcatori biochimici (glucosio, insulina, leptina). Popolazione: Sopravvissute al tumore della mammella (n=10 RCT) · Tipo: Revisione sistematica e metanalisi di RCT - umano · Esito: Peso corporeo (differenza media -4,43 kg; IC 95% da -6,23 a -2,63); BMI, circonferenza vita, PCR; nessun effetto su glucosio, insulina, leptina · Direzione: beneficio sugli indici corporei; nessun effetto sui marcatori biochimici · Limiti o rischi: Solo 10 RCT; esiti antropometrici, non esiti di sopravvivenza o recidiva; gli autori chiedono prove di implementazione nella cura."
+      },
+      {
+       "tipo": "PMID",
+       "id": "24891269",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Weight loss intervention trials in women with breast cancer: a systematic review.",
+       "anno": 2014,
+       "nota": "Nelle donne con tumore della mammella, la perdita di peso con interventi comportamentali è fattibile e sicura, con perdita di peso significativa nella maggior parte degli studi; pochi studi hanno valutato il mantenimento nel tempo. Popolazione: Donne con tumore della mammella (sopravvissute) (n=10 RCT completati, 4 studi a braccio singolo, 5 studi in corso) · Tipo: Revisione sistematica - umano · Esito: Perdita di peso entro gruppo (significativa in 13 studi su 14); eventi avversi · Direzione: beneficio sul peso; sicurezza buona · Limiti o rischi: Solo 2 studi hanno valutato il mantenimento; nessuno dei trial completati riporta esiti di sopravvivenza; nessuna valutazione di costo-efficacia."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31442303",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Randomized trial of weight loss in primary breast cancer: Impact on body composition, circulating biomarkers and tumor characteristics.",
+       "anno": 2020,
+       "nota": "In donne con tumore della mammella operabile e sovrappeso, una perdita di peso di circa 3,6 kg prima dell'intervento chirurgico non ha modificato il Ki67 tumorale; gli effetti sulla biologia del tumore sono stati misti. Popolazione: 32 pazienti sovrappeso/obese con tumore della mammella stadio 0-II, trattate con intervento pre-chirurgico (n=32 pazienti) · Tipo: RCT di fase II (pilota) - umano · Esito: Variazione di peso (-3,62 vs -0,52 kg), composizione corporea, Ki67 tumorale (nessuna differenza) · Direzione: nessun effetto sul Ki67; effetti misti sulla biologia tumorale · Limiti o rischi: Campione molto piccolo; intervento di breve durata (circa 30 giorni); gli autori indicano un beneficio incerto per la restrizione calorica pre-chirurgica."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34932888",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The Breast Cancer Weight Loss trial (Alliance A011401): A description and evidence for the lifestyle intervention.",
+       "anno": 2022,
+       "nota": "È in corso un grande RCT (BWEL) che valuta se una perdita di peso di almeno il 10% dopo diagnosi di tumore della mammella riduce il rischio di recidiva; i risultati non sono ancora riportati in questo articolo. Popolazione: Donne con tumore della mammella stadio II-III e BMI > 27 kg/m² (n=3.181 donne previste) · Tipo: Descrizione di protocollo di RCT con revisione delle prove sull'intervento - umano · Esito: Sopravvivenza libera da malattia invasiva (endpoint previsto) · Direzione: incerto: trial in corso · Limiti o rischi: Articolo di descrizione del protocollo: nessun risultato di efficacia."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32698957",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The effect of synbiotic on glycemic profile and sex hormones in overweight and obese breast cancer survivors following a weight-loss diet: A randomized, triple-blind, controlled trial.",
+       "anno": 2021,
+       "nota": "In sopravvissute al tumore della mammella sovrappeso e in dieta ipocalorica, un sinbiotico per 8 settimane non ha prodotto differenze significative rispetto al placebo su glicemia, insulina, IGF-1 e ormoni sessuali. Popolazione: 76 sopravvissute postmenopausali sovrappeso/obese con tumore della mammella ormono-positivo (n=76 (38 per gruppo)) · Tipo: RCT in tripla cecità - umano · Esito: Glicemia, insulina, HOMA-IR, IGF-1, estradiolo, testosterone, DHEA-S · Direzione: nessun effetto del sinbiotico rispetto al placebo · Limiti o rischi: Durata di 8 settimane; il sinbiotico non è un intervento di perdita di peso; gli autori indicano la necessità di studi più lunghi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "41359966",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Risk for Cancer With Glucagon-Like Peptide-1 Receptor Agonists and Dual Agonists : A Systematic Review and Meta-analysis.",
+       "anno": 2026,
+       "nota": "Un farmaco per l'obesità e il diabete (agonisti del recettore GLP-1) probabilmente non modifica il rischio di cancro al seno; questo è un dato su farmaci, non su dieta, e non su pazienti oncologici. Popolazione: Adulti con diabete tipo 2 o obesità in trial placebo-controllati; nessun paziente oncologico (n=48 trial, 94.245 partecipanti) · Tipo: Revisione sistematica e metanalisi di RCT - umano · Esito: Rischio di cancro al seno (OR 0,95; IC 95% da 0,60 a 1,49) · Direzione: nessun effetto (certezza moderata) · Limiti o rischi: I trial non erano disegnati per esiti oncologici e hanno breve follow-up; il dato è sulla perdita di peso farmacologica, non dietetica."
+      }
+     ]
+    },
+    {
+     "nome": "Digiuno intermittente / restrizione calorica / digiuno attorno alla chemioterapia (prove umane)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36771239",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Intermittent Fasting in Breast Cancer: A Systematic Review and Critical Update of Available Studies.",
+       "anno": 2023,
+       "nota": "Una revisione sistematica di studi su donne con tumore della mammella trova che il digiuno intermittente durante la chemioterapia è fattibile e sicuro e può ridurre alcuni effetti tossici, ma non dimostra benefici su qualità di vita, risposta o recidiva. Popolazione: Donne adulte con tumore della mammella in chemioterapia o dopo di essa (n=10 studi) · Tipo: Revisione sistematica - umano · Esito: Fattibilità, sicurezza, tossicità della chemioterapia, qualità di vita, risposta, recidiva · Direzione: incerto (possibile beneficio sulla tossicità, basato su tre studi) · Limiti o rischi: Qualità bassa degli studi; eterogeneità dei digiuni; gli autori chiedono studi più ampi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38196666",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impact of Fasting on Patients With Cancer: An Integrative Review.",
+       "anno": 2023,
+       "nota": "Una revisione integrativa di sette studi clinici conclude che il digiuno intermittente come complemento alla chemioterapia nei pazienti normopeso è potenzialmente sicuro e tollerabile, con esiti sui tumori misti. Popolazione: Pazienti oncologici normopeso in chemioterapia (n=7 studi) · Tipo: Revisione integrativa - umano · Esito: Aderenza al digiuno, malnutrizione, effetti collaterali, qualità di vita, esiti tumorali · Direzione: incerto (sicurezza buona; esiti tumorali misti) · Limiti o rischi: Pochi studi; gli autori chiedono RCT su larga scala."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34383300",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Intermittent fasting in the prevention and treatment of cancer.",
+       "anno": 2021,
+       "nota": "Gli autori di una revisione sul cancro e la prevenzione non raccomandano al momento il digiuno intermittente nei pazienti in trattamento attivo al di fuori di un trial clinico, pur riconoscendo studi preliminari di sicurezza del digiuno prolungato. Popolazione: Pazienti oncologici in trattamento attivo e adulti in prevenzione (n=Non applicabile (revisione)) · Tipo: Revisione - umano e animale · Esito: Incidenza, prognosi e tossicità della chemioterapia · Direzione: incerto; rischio dichiarato dagli autori nei pazienti in trattamento · Limiti o rischi: Gli studi sui roditori sono contraddittori e suggeriscono effetti dannosi in certe condizioni oncologiche; mancano RCT di alta qualità."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36868222",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sustained alternate-day fasting potentiates doxorubicin cardiotoxicity.",
+       "anno": 2023,
+       "nota": "Nei topi trattati con doxorubicina, il digiuno a giorni alterni sostenuto ha aumentato la mortalità e peggiorato la funzione cardiaca; nel cuore di pazienti con cardiotossicità da doxorubicina è stata osservata una maggiore presenza nucleare di TFEB. Popolazione: Topi con trattamento con doxorubicina; tessuto cardiaco umano da pazienti con scompenso da doxorubicina (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi con osservazione di tessuto umano - animale · Esito: Mortalità e funzione cardiaca nei topi · Direzione: danno (nei topi) · Limiti o rischi: Dati su topi: la traslazione all'uomo non è dimostrata; il tessuto umano è osservazionale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "20921964",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The effects of intermittent or continuous energy restriction on weight loss and metabolic disease risk markers: a randomized trial in young overweight women.",
+       "anno": 2011,
+       "nota": "In donne premenopausali sovrappeso (non oncologiche), il digiuno intermittente e la restrizione calorica continua hanno prodotto una perdita di peso simile; il digiuno intermittente ha ridotto un po' di più l'insulina a digiuno. Sono stati misurati anche biomarcatori di rischio di cancro al seno. Popolazione: 107 donne premenopausali sovrappeso o obese, non oncologiche (n=107) · Tipo: RCT - umano, prova indiretta (non su pazienti oncologici) · Esito: Peso corporeo (-6,4 kg con digiuno intermittente vs -5,6 kg con restrizione continua), insulina a digiuno, biomarcatori di rischio · Direzione: nessun effetto differenziale sul peso; piccolo vantaggio sull'insulina con digiuno intermittente · Limiti o rischi: Popolazione non oncologica: prova indiretta; follow-up di 6 mesi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36089614",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Intermittent fasting during adjuvant chemotherapy may promote differential stress resistance in breast cancer patients.",
+       "anno": 2022,
+       "nota": "In 48 pazienti con tumore della mammella HER2-negativo, digiunare a intermittenza per tre giorni attorno alla chemioterapia AC si è accompagnato a meno tossicità gastrointestinale e a una riduzione dell'insulina rispetto al gruppo che mangiava normalmente. Popolazione: 48 pazienti con tumore della mammella HER2-negativo in chemioterapia adiuvante AC (n=48 (24 per gruppo)) · Tipo: Studio a due gruppi (assegnazione non descritta come randomizzata nell'abstract) - umano · Esito: Tossicità gastrointestinale; glicemia e insulina · Direzione: beneficio (tossicità gastrointestinale ridotta) · Limiti o rischi: Campione piccolo; randomizzazione non chiarita nell'abstract; nessun esito di sopravvivenza o risposta tumorale. · Seconda rilettura: La riduzione dell'insulina nell'abstract è un dato entro il gruppo digiuno (confronto con i valori iniziali). Nel gruppo che mangiava normalmente glicemia e insulina sono salite. La nota scrive «rispetto al gruppo che mangiava normalmente», come se fosse un confronto diretto tra gruppi, che l'abstract non riporta."
+      }
+     ]
+    },
+    {
+     "nome": "Dieta chetogenica nel cancro (prove umane)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40595067",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "A phase 1 safety and feasibility trial of a ketogenic diet plus standard of care for patients with recently diagnosed glioblastoma.",
+       "anno": 2025,
+       "nota": "In 17 pazienti con glioblastoma appena diagnosticato, una dieta chetogenica di 16 settimane in aggiunta alla chemio-radioterapia standard è risultata sicura e fattibile; non c'è un gruppo di confronto, quindi l'efficacia non si può valutare. Popolazione: Adulti con glioblastoma di recente diagnosi in trattamento standard (n=17 pazienti valutabili) · Tipo: Studio di fase 1 a braccio singolo - umano · Esito: Sicurezza (perdita di peso, eventi avversi gravi); fattibilità (chetosi > 50% dei giorni); PFS mediana 12,9 mesi e OS mediana 29,4 mesi dall'inizio della dieta · Direzione: sicurezza e fattibilità; efficacia incerta · Limiti o rischi: Studio a braccio singolo, senza gruppo di confronto nell'abstract; la sopravvivenza è riportata senza confronto; gli autori indicano la necessità di un RCT multicentrico."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37311455",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ketogenic diet promotes tumor ferroptosis but induces relative corticosterone deficiency that accelerates cachexia.",
+       "anno": 2023,
+       "nota": "Nei topi con tumori associati a IL-6, la dieta chetogenica ha rallentato la crescita tumorale ma ha anticipato la cachessia e ridotto la sopravvivenza. Popolazione: Topi con modelli murini di cancro associato a cachessia da IL-6 (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi - animale · Esito: Crescita tumorale, insorgenza della cachessia, sopravvivenza · Direzione: danno (sopravvivenza, nei topi) · Limiti o rischi: Dati animali: la traslazione all'uomo non è dimostrata; gli autori raccomandano studi sull'effetto sistemico degli interventi nutrizionali."
+      },
+      {
+       "tipo": "PMID",
+       "id": "42457955",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ketogenic diet mediates intestinal tumorigenesis through lipids not ketones.",
+       "anno": 2026,
+       "nota": "Nei topi con predisposizione a adenomi intestinali, la dieta chetogenica ha accelerato il carico tumorale e ridotto la sopravvivenza, indipendentemente dai chetoni; l'effetto dipende dall'ossidazione dei grassi alimentari. Popolazione: Topi con modelli di adenomi intestinali spontanei (contesto di poliposi familiare, non pazienti) (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi - animale · Esito: Carico tumorale intestinale e sopravvivenza · Direzione: danno (nei topi) · Limiti o rischi: Dati su topi; gli autori indicano cautela nei soggetti geneticamente predisposti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "33274644",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Could ketogenic diet \"starve\" cancer? Emerging evidence.",
+       "anno": 2022,
+       "nota": "Una revisione descrive i meccanismi antitumorali proposti per la dieta chetogenica e l'evidenza preclinica e clinica disponibile, sottolineando che è necessaria la supervisione di un nutrizionista per gestirne le complicanze. Popolazione: Pazienti oncologici con obesità o cachessia (in parte) (n=Non applicabile (revisione)) · Tipo: Revisione - umano e preclinico · Esito: Meccanismi antitumorali; evidenza clinica (non quantificata nell'abstract) · Direzione: incerto · Limiti o rischi: Rischi metabolici a breve e lungo termine della dieta; evidenza clinica non quantificata nell'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32703721",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of Ketogenic metabolic therapy on patients with breast cancer: A randomized controlled clinical trial.",
+       "anno": 2021,
+       "nota": "In 80 donne con tumore della mammella in chemioterapia, una dieta chetogenica per 12 settimane ha ridotto TNF-α e l'insulina e aumentato IL-10, con riduzione delle dimensioni tumorali nei casi localmente avanzati; nei casi metastatici la risposta non è cambiata. Popolazione: Pazienti con tumore della mammella localmente avanzato o metastatico in chemioterapia (n=80 (randomizzate a dieta chetogenica o controllo)) · Tipo: RCT - umano · Esito: TNF-α, IL-10, insulina; dimensioni tumorali (27 vs 6 mm); stadio clinico; tasso di risposta nei metastatici · Direzione: beneficio (marcatori e dimensioni tumorali), nessun effetto sulla risposta nei metastatici · Limiti o rischi: Campione piccolo; esiti intermedi (marcatori e dimensioni), non sopravvivenza; gli autori chiedono altri studi. · Seconda rilettura: Il dato «27 vs 6 mm» è riportato senza direzione: l'abstract non dice quale braccio ha 27 mm e quale 6 mm. La nota attribuisce la riduzione delle dimensioni tumorali solo ai localmente avanzati, ma l'abstract non la limita così; la riduzione di stadio è invece limitata ai localmente avanzati."
+      }
+     ]
+    },
+    {
+     "nome": "Proteine adeguate e malnutrizione/cachessia (linee guida ESPEN o simili)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "24569913",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Early recognition of malnutrition and cachexia in the cancer patient: a position paper of a European School of Oncology Task Force.",
+       "anno": 2014,
+       "nota": "Una presa di posizione di un gruppo di esperti europei sostiene che, nei pazienti oncologici, vanno garantiti energia e proteine sufficienti e attività fisica per mantenere la massa muscolare, sulla base di prove limitate. Popolazione: Pazienti oncologici con malnutrizione o cachessia (n=Non applicabile) · Tipo: Position paper di gruppo di esperti (non revisione sistematica) - umano · Esito: Supporto nutrizionale e funzionale durante il trattamento · Direzione: beneficio atteso (raccomandazione di supporto), prove limitate · Limiti o rischi: Gli autori dichiarano che le raccomandazioni si basano su prove limitate; è del 2014, quindi da aggiornare."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31677719",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exploring the dietary protein intake and skeletal muscle during first-line anti-neoplastic treatment in patients with non-small cell lung cancer.",
+       "anno": 2019,
+       "nota": "In 52 pazienti con tumore del polmone non a piccole cellule in primo trattamento, chi ha perso massa muscolare assumeva meno proteine (1,0 g/kg/die) di chi l'ha mantenuta (1,4 g/kg/die); l'associazione è osservazionale. Popolazione: Pazienti con tumore del polmone non a piccole cellule in primo trattamento antineoplastico (n=62 inclusi; 52 analizzati) · Tipo: Studio osservazionale longitudinale - umano · Esito: Mantenimento della massa muscolare (TC), assunzione proteica (richiami 24 ore) · Direzione: beneficio associato (incerto, non causale) · Limiti o rischi: Osservazionale; nell'analisi multivariata l'associazione con le proteine è solo una tendenza (p = 0,08); campione piccolo."
+      },
+      {
+       "tipo": "PMID",
+       "id": "35888685",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Nutritional Interventions to Improve Cachexia Outcomes in Cancer-A Systematic Review.",
+       "anno": 2022,
+       "nota": "In revisione sistematica di interventi nutrizionali per la cachessia oncologica, quattro RCT hanno mostrato un aumento significativo del peso con EPA, β-HMB, arginina e glutammina o fosfolipidi marini; per altri interventi i risultati sono meno definiti. Popolazione: Pazienti oncologici con cachessia (n=26 pubblicazioni incluse (4 RCT con aumento significativo del peso)) · Tipo: Revisione sistematica - umano · Esito: Aumento del peso corporeo · Direzione: beneficio sul peso corporeo (sugli esiti funzionali e di sopravvivenza non dimostrato dall'abstract) · Limiti o rischi: L'obiettivo è il peso corporeo, non la sopravvivenza o la funzione muscolare."
+      },
+      {
+       "tipo": "PMID",
+       "id": "41786247",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Short-term isolated leucine supplementation was not associated with improvements in muscle mass or function in patients with head and neck cancer: A randomized, double-blind, proof-of-concept trial with an elderly non-cancer comparator cohort.",
+       "anno": 2026,
+       "nota": "In 23 pazienti con tumore della testa e del collo, 6 g/die di leucina per 4 settimane non hanno migliorato la massa muscolare rispetto al comparatore; le proteine assunte restavano sotto i livelli raccomandati. Popolazione: 23 pazienti con tumore della testa e del collo e 18 anziani non oncologici (n=41 (23 pazienti oncologici, 18 non oncologici)) · Tipo: RCT in doppia cecità (proof-of-concept) - umano · Esito: Massa muscolare scheletrica (DXA), forza, performance fisica · Direzione: nessun effetto nei pazienti oncologici; piccolo effetto solo negli anziani non oncologici · Limiti o rischi: Campione molto piccolo e studio breve; la leucina isolata non basta, secondo gli autori."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36602129",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "[Immunonutrition, evidence and experiences].",
+       "anno": 2023,
+       "nota": "Una revisione sull'immunonutrizione riporta che formule immunomodulanti hanno ridotto le fistole postoperatorie in pazienti con tumori della testa-collo, gastrici ed esofagei; la formula contiene anche proteine specifiche e acidi grassi omega-3, quindi l'effetto non è attribuibile alle sole proteine. Popolazione: Pazienti chirurgici con tumori testa-collo, gastrici ed esofagei (n=Non applicabile (revisione)) · Tipo: Revisione - umano · Esito: Fistole postoperatorie, complicanze infettive, durata del ricovero · Direzione: beneficio (riportato dagli autori, nella chirurgia oncologica) · Limiti o rischi: Revisione; gli autori chiedono studi randomizzati più ampi. Il beneficio riguarda formule composte, non le proteine da sole. · Verifica: Lo stato è PARZIALE: l'affermazione sulle proteine non è sostenuta dall'abstract, che si riferisce a una formula composta. Revisione in spagnolo con abstract in inglese."
+      }
+     ]
+    },
+    {
+     "nome": "Vitamina D (supplementazione e livelli: RCT e metanalisi su esiti nel cancro)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31733345",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Principal results of the VITamin D and OmegA-3 TriaL (VITAL) and updated meta-analyses of relevant vitamin D trials.",
+       "anno": 2020,
+       "nota": "Nel VITAL (vitamina D3 2000 UI/die), la supplementazione non ha ridotto l'incidenza di tumori invasivi (HR 0,96); la riduzione della mortalità per cancro (HR 0,83) non è significativa, e diventa significativa solo in analisi post hoc che escludono i primi uno o due anni di follow-up. Popolazione: 25.871 adulti statunitensi della popolazione generale (uomini ≥ 50 anni, donne ≥ 55 anni) (n=25.871) · Tipo: RCT (VITAL) e metanalisi aggiornata - umano · Esito: Incidenza di cancro invasivo totale (HR 0,96; IC 95% da 0,88 a 1,06); mortalità per cancro totale (HR 0,83; IC 95% da 0,67 a 1,02) · Direzione: nessun effetto sull'incidenza; segnale non significativo sulla mortalità per cancro · Limiti o rischi: Gli intervalli di mortalità per cancro nell'analisi post hoc con esclusione dei primi anni sono stati presentati come sottogruppi; campione in gran parte senza cancro al basale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40098326",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Vitamin D Supplementation Improves Pathological Complete Response in Breast Cancer Patients Undergoing Neoadjuvant Chemotherapy: A Randomized Clinical Trial.",
+       "anno": 2025,
+       "nota": "In 80 donne con tumore della mammella in chemioterapia neoadiuvante, 2000 UI di colecalciferolo per 6 mesi hanno aumentato la quota di risposta patologica completa (43% vs 24% con placebo). Popolazione: Donne ≥ 45 anni con tumore della mammella eleggibili alla chemioterapia neoadiuvante, con ipovitaminosi D al basale (n=80 randomizzate; 75 hanno completato la chemioterapia) · Tipo: RCT - umano · Esito: Risposta patologica completa (pCR): 43% vs 24% (p = 0,04) · Direzione: beneficio sulla pCR (esito intermedio) · Limiti o rischi: pCR è un esito surrogato, non sopravvivenza; campione piccolo; l'analisi di regressione aggiustata indica un'associazione con livelli di 25(OH)D ≥ 20 ng/mL."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40229998",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Vitamin D Supplementation During Neoadjuvant Chemotherapy for Breast Cancer Improves Pathological Complete Response: A Prospective Randomized Clinical Trial.",
+       "anno": 2025,
+       "nota": "In 227 pazienti con tumore della mammella in terapia sistemica neoadiuvante, la vitamina D3 orale settimanale (50.000 UI) ha avuto un effetto significativo sulla risposta patologica completa; l'effetto non è significativo per la pCR ascellare. Popolazione: 227 pazienti con tumore della mammella in terapia neoadiuvante (n=227 (114 nel gruppo di studio, 113 nel controllo)) · Tipo: RCT prospettico - umano · Esito: Risposta patologica completa (pCR) · Direzione: beneficio sulla pCR (esito intermedio) · Limiti o rischi: pCR è un esito surrogato; il dettaglio del disegno (cecità, randomizzazione) non è nell'abstract; nell'analisi multivariata l'assunzione di vitamina D compare tra i fattori significativi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34815552",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The health effects of vitamin D supplementation: evidence from human studies.",
+       "anno": 2022,
+       "nota": "Una revisione dei dati umani sostiene che la supplementazione di vitamina D in individui con livelli sufficienti non fornisce benefici dimostrabili, compresi la prevenzione del cancro, secondo i grandi RCT (VITAL, ViDA, D2d); questo non contraddice la correzione della carenza grave. Popolazione: Adulti con livelli sufficienti di 25(OH)D; vedi anche soggetti con carenza grave (n=Oltre 30.000 partecipanti negli RCT citati) · Tipo: Revisione - umano · Esito: Prevenzione del cancro, eventi cardiovascolari, cadute, diabete tipo 2 · Direzione: nessun effetto dimostrabile nei soggetti con livelli sufficienti · Limiti o rischi: Revisione; le analisi post hoc sono citate come suggerimenti; gli studi di randomizzazione mendeliana non indicano effetti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31405892",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Association between vitamin D supplementation and mortality: systematic review and meta-analysis.",
+       "anno": 2019,
+       "nota": "Nella metanalisi di 52 RCT, la supplementazione di vitamina D non ha ridotto la mortalità totale, ma ha ridotto in modo significativo il rischio di morte per cancro (RR 0,84). Popolazione: Adulti della popolazione generale (non selezionati per cancro) (n=52 trial, 75.454 partecipanti) · Tipo: Revisione sistematica e metanalisi di RCT - umano · Esito: Mortalità totale (RR 0,98; IC 95% da 0,95 a 1,02); mortalità per cancro (RR 0,84; IC 95% da 0,74 a 0,95) · Direzione: beneficio sulla mortalità per cancro; nessun effetto sulla mortalità totale · Limiti o rischi: Esito per causa di morte, non primario; popolazione generale; il record PubMed riporta una notifica di correzione (BMJ 2020, PMID 32963015) da verificare. · Avvertenza: nel record PubMed c'è una notifica di correzione (BMJ 2020, PMID 32963015), non ancora letta. · Seconda rilettura: Il record PubMed riporta una notifica di correzione (BMJ 2020, PMID 32963015) non letta. La nota lo dichiara come da verificare, ma il contenuto della correzione non è stato controllato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38467003",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Long-Term Effect of Randomization to Calcium and Vitamin D Supplementation on Health in Older Women : Postintervention Follow-up of a Randomized Clinical Trial.",
+       "anno": 2024,
+       "nota": "Nel follow-up post-trial WHI su donne in postmenopausa (calcio più vitamina D3 400 UI), dopo circa 22 anni la supplementazione ha ridotto la mortalità per cancro (HR 0,93) e aumentato quella cardiovascolare (HR 1,06), senza effetto sulla mortalità totale. Popolazione: 36.282 donne in postmenopausa senza storia di tumore della mammella o del colon-retto (n=36.282) · Tipo: Analisi post hoc di follow-up post-intervento di RCT - umano · Esito: Mortalità per cancro (HR 0,93; IC 95% da 0,87 a 0,99); mortalità cardiovascolare (HR 1,06); mortalità totale (HR 1,00) · Direzione: beneficio sulla mortalità per cancro (calcio + vitamina D combinati) · Limiti o rischi: Calcio e vitamina D non separabili; esito post hoc; dati CVD solo su un sottoinsieme; popolazione non oncologica al basale. · Seconda rilettura: Il record riporta due notifiche di correzione del 2024 (PMID 39038295 e 39159462) che la nota non cita. I dati numerici (HR 0,93 mortalità per cancro; HR 1,06 CVD; HR 1,00 totale; 36.282 donne; 22,3 anni) corrispondono all'abstract."
+      }
+     ]
+    },
+    {
+     "nome": "Omega-3",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30415637",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Marine n-3 Fatty Acids and Prevention of Cardiovascular Disease and Cancer.",
+       "anno": 2019,
+       "nota": "Nel grande RCT VITAL (1 g/die di omega-3 marini), in popolazione generale, l'integrazione non ha ridotto l'incidenza di cancro invasivo (HR 1,03). Popolazione: 25.871 adulti statunitensi della popolazione generale (non pazienti oncologici) (n=25.871) · Tipo: RCT fattoriale 2x2 - umano · Esito: Cancro invasivo: 820 casi nel gruppo omega-3 vs 797 nel placebo (HR 1,03; IC 95% da 0,93 a 1,13) · Direzione: nessun effetto · Limiti o rischi: Popolazione generale; prevenzione primaria; non valuta pazienti con cancro."
+      },
+      {
+       "tipo": "PMID",
+       "id": "35888685",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Nutritional Interventions to Improve Cachexia Outcomes in Cancer-A Systematic Review.",
+       "anno": 2022,
+       "nota": "Negli RCT di cachessia oncologica citati da una revisione, l'EPA (omega-3) è tra gli interventi associati a un aumento significativo del peso corporeo. Popolazione: Pazienti oncologici con cachessia (n=4 RCT con aumento significativo del peso) · Tipo: Revisione sistematica - umano · Esito: Aumento del peso corporeo · Direzione: beneficio sul peso (non su sopravvivenza) · Limiti o rischi: L'esito è il peso corporeo; la revisione non riporta dati di sopravvivenza nell'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36602129",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "[Immunonutrition, evidence and experiences].",
+       "anno": 2023,
+       "nota": "Le formule di immunonutrizione, che includono anche omega-3, hanno ridotto le complicanze postoperatorie in pazienti chirurgici oncologici; il beneficio non è attribuibile agli omega-3 da soli. Popolazione: Pazienti chirurgici con tumori testa-collo, gastrici ed esofagei (n=Non applicabile) · Tipo: Revisione - umano · Esito: Fistole postoperatorie, complicanze infettive, durata del ricovero · Direzione: beneficio della formula composta · Limiti o rischi: Gli omega-3 sono un componente insieme ad arginina, glutammina e nucleotidi: non si può isolare il loro effetto. · Verifica: Lo stato è PARZIALE perché l'abstract non isola l'effetto degli omega-3."
+      }
+     ]
+    },
+    {
+     "nome": "Integratori antiossidanti durante chemioterapia/radioterapia (rischi di interazione)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26503419",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Efficacy and Interaction of Antioxidant Supplements as Adjuvant Therapy in Cancer Treatment: A Systematic Review.",
+       "anno": 2016,
+       "nota": "Una revisione sistematica di RCT sugli antiossidanti in aggiunta a chemioterapia o radioterapia conclude che non è possibile stabilire se gli antiossidanti modifichino l'esito del trattamento o alleviino gli effetti avversi; il danno resta incerto, salvo per i fumatori in radioterapia. Popolazione: Pazienti oncologici in chemioterapia o radioterapia (n=49 studi inclusi) · Tipo: Revisione sistematica di RCT - umano · Esito: Efficacia sul trattamento, effetti avversi, interazioni · Direzione: incerto (danno non chiarito, salvo fumatori in radioterapia) · Limiti o rischi: Eterogeneità degli studi; la conclusione non è univoca."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37760056",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Antioxidant Use after Diagnosis of Head and Neck Squamous Cell Carcinoma (HNSCC): A Systematic Review of Application during Radiotherapy and in Second Primary Cancer Prevention.",
+       "anno": 2023,
+       "nota": "Una revisione sistematica sul tumore della testa e del collo conclude che nessuno degli antiossidanti testati ha prevenuto un secondo tumore primario; possono essere utili solo per ridurre gli effetti collaterali della radioterapia. Popolazione: Pazienti con tumore della testa e del collo (n=Non indicata nell'abstract) · Tipo: Revisione sistematica - umano · Esito: Prevenzione di secondi tumori primari; effetti collaterali della radioterapia · Direzione: nessun effetto preventivo; possibile beneficio sugli effetti collaterali · Limiti o rischi: Revisione; la numerosità e la qualità degli studi non sono riportate nell'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37321210",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Safety and efficacy of Vitamin C, Vitamin E, and selenium supplementation in the oncology setting: A systematic review.",
+       "anno": 2024,
+       "nota": "Una revisione sistematica sulla vitamina C, la vitamina E e il selenio in oncologia riporta esiti generalmente favorevoli per la riduzione degli effetti avversi, con pochi eventi avversi; servono RCT più ampi. Popolazione: Pazienti oncologici (n=24 articoli) · Tipo: Revisione sistematica - umano · Esito: Efficacia terapeutica e riduzione degli effetti avversi della chemioterapia o radioterapia · Direzione: beneficio sugli effetti avversi, con qualità metodologica variabile · Limiti o rischi: Gli autori stessi chiedono RCT più grandi; molti studi valutano efficacia terapeutica (15), non solo tossicità. · Seconda rilettura: La nota dice «qualità metodologica variabile». L'abstract riporta un punteggio medio MMAT di 4,2 e parla di qualità alta degli studi inclusi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "16484715",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Should patients undergoing chemotherapy and radiotherapy be prescribed antioxidants?",
+       "anno": 2006,
+       "nota": "Un commento critico a una comunicazione contro gli antiossidanti in chemioterapia sostiene che la maggior parte dei dati suggerisce un effetto sinergico o innocuo degli antiossidanti ad alto dosaggio con la chemioterapia, e che un rifiuto generale non è giustificato. Popolazione: Pazienti oncologici in chemioterapia e radioterapia (n=Non applicabile) · Tipo: Commento critico (opinione, non revisione sistematica) - umano e preclinico · Esito: Sicurezza ed efficacia degli antiossidanti in chemioterapia · Direzione: nessun danno (secondo l'autore) · Limiti o rischi: Opinione critica a un articolo precedente; cita dati di laboratorio e studi di chemioprevenzione; l'autore dichiara un conflitto di interesse non valutabile dall'abstract. · Verifica: Va letta come opinione, non come prova: è la controparte della voce precedente."
+      },
+      {
+       "tipo": "PMID",
+       "id": "35653117",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Long-term Outcomes of Adding Lutein/Zeaxanthin and ω-3 Fatty Acids to the AREDS Supplements on Age-Related Macular Degeneration Progression: AREDS2 Report 28.",
+       "anno": 2022,
+       "nota": "Nello studio AREDS2 (popolazione con degenerazione maculare, non oncologica), il beta-carotene è stato associato a un aumento del rischio di tumore del polmone a 10 anni (OR 1,82), non osservato con luteina/zeaxantina. Popolazione: 3.882 partecipanti con degenerazione maculare intermedia (non oncologici) (n=3.882 partecipanti; 6.351 occhi) · Tipo: Follow-up epidemiologico di RCT - umano · Esito: Tumore del polmone a 10 anni: OR 1,82 (IC 95% da 1,06 a 3,12) per il beta-carotene; OR 1,15 per luteina/zeaxantina · Direzione: danno (segnale per il beta-carotene) · Limiti o rischi: Popolazione non oncologica; l'esito tumore del polmone è secondario nel disegno dello studio; la dieta dei partecipanti non è dettagliata nell'abstract. · Seconda rilettura: La nota dice che il tumore del polmone è un esito secondario del disegno. L'abstract lo elenca tra gli esiti principali, insieme alla progressione della DMLE tardiva. I numeri (OR 1,82 per beta-carotene; 1,15 per luteina/zeaxantina; 3.882 partecipanti) corrispondono."
+      }
+     ]
+    },
+    {
+     "nome": "Fibre / alcol / carne lavorata ed esiti nei sopravvissuti",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41267017",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Combined association between phenotypic age acceleration and dietary fiber intake with mortality in middle-aged and elderly cancer survivors.",
+       "anno": 2025,
+       "nota": "Nei sopravvissuti al cancro (NHANES 2003-2018), una fibra alimentare bassa è associata a più alta mortalità totale (HR 1,31) e per cancro (HR 1,59), in modo osservazionale. Popolazione: 2.958 sopravvissuti al cancro di età ≥ 40 anni (n=2.958; 915 decessi) · Tipo: Studio osservazionale su dati di indagine nazionale (NHANES) - umano · Esito: Mortalità totale (HR 1,31; IC 95% da 1,05 a 1,63); mortalità per cancro (HR 1,59; IC 95% da 1,11 a 2,27) · Direzione: beneficio associato alla fibra (osservazionale) · Limiti o rischi: Osservazionale; fibra da due richiami di 24 ore; il dato non dimostra causalità."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37447293",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association of Dietary Fiber, Composite Dietary Antioxidant Index and Risk of Death in Tumor Survivors: National Health and Nutrition Examination Survey 2001-2018.",
+       "anno": 2023,
+       "nota": "Nei sopravvissuti a un tumore (NHANES 2001-2018), una maggiore fibra alimentare è associata a minore mortalità totale e per tumore; l'associazione è osservazionale. Popolazione: 2.077 sopravvissuti a un tumore (n=2.077) · Tipo: Studio osservazionale su dati di indagine nazionale (NHANES) - umano · Esito: Mortalità totale e per tumore (associazione inversa) · Direzione: beneficio associato (osservazionale) · Limiti o rischi: Osservazionale; l'abstract non riporta gli HR per la fibra; l'indice antiossidante composito è collegato ma distinto."
+      },
+      {
+       "tipo": "PMID",
+       "id": "35954465",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association between Dietary Fiber Intake and Mortality among Colorectal Cancer Survivors: Results from the Newfoundland Familial Colorectal Cancer Cohort Study and a Meta-Analysis of Prospective Studies.",
+       "anno": 2022,
+       "nota": "Nei pazienti con tumore del colon-retto di una coorte, il secondo quartile di fibra ha ridotto la mortalità totale (HR 0,58) e per tumore (HR 0,42); la metanalisi stima una riduzione di circa il 16% della mortalità totale per ogni 10 g/die di fibra. Popolazione: 504 pazienti con tumore del colon-retto (coorte NFCCS) più tre coorti nella metanalisi (n=504 nella coorte) · Tipo: Coorte prospettica e metanalisi di studi prospettici - umano · Esito: Mortalità totale (HR 0,58 per il secondo quartile) e per tumore del colon-retto (HR 0,42) · Direzione: beneficio associato (osservazionale) · Limiti o rischi: Osservazionale; il beneficio per il tumore del colon-retto sembra fermarsi a circa 22 g/die secondo la metanalisi dose-risposta."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31569808",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Dietary Fiber, Whole Grains, and Head and Neck Cancer Prognosis: Findings from a Prospective Cohort Study.",
+       "anno": 2019,
+       "nota": "In 463 pazienti con tumore della testa e del collo arruolati prima del trattamento, una maggiore fibra alimentare prima della terapia è associata a minore mortalità totale (HR 0,37); i cereali integrali non mostrano associazioni significative. Popolazione: 463 pazienti con tumore della testa e del collo, assunzione misurata prima di qualsiasi terapia (n=463; 121 decessi) · Tipo: Studio di coorte prospettico - umano · Esito: Mortalità totale (HR 0,37; IC 95% da 0,14 a 0,95); ricorrenza · Direzione: beneficio associato (osservazionale) · Limiti o rischi: Pochi eventi; osservazionale; l'intervallo di confidenza è ampio."
+      },
+      {
+       "tipo": "PMID",
+       "id": "23816965",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association between red and processed meat intake and mortality among colorectal cancer survivors.",
+       "anno": 2013,
+       "nota": "In 2.315 pazienti con tumore del colon-retto, una alta assunzione di carni rosse e lavorate prima della diagnosi è associata a più alta mortalità totale (RR 1,29) e, se l'alta assunzione persiste anche dopo la diagnosi, a più alta mortalità per tumore del colon-retto (RR 1,79). Popolazione: 2.315 pazienti con tumore del colon-retto (n=2.315; 966 decessi) · Tipo: Studio di coorte osservazionale - umano · Esito: Mortalità totale (RR 1,29; IC 95% da 1,05 a 1,59); mortalità per tumore del colon-retto con alta assunzione costante prima e dopo la diagnosi (RR 1,79; IC 95% da 1,11 a 2,89) · Direzione: danno associato (osservazionale) · Limiti o rischi: Osservazionale; il consumo dopo la diagnosi, da solo, non era associato a mortalità."
+      },
+      {
+       "tipo": "PMID",
+       "id": "21430298",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Dietary fiber, carbohydrates, glycemic index, and glycemic load in relation to breast cancer prognosis in the HEAL cohort.",
+       "anno": 2011,
+       "nota": "Nelle donne sopravvissute al tumore della mammella (coorte HEAL), la fibra alimentare è associata in modo inverso a mortalità e recidiva, ma l'associazione non è statisticamente significativa. Popolazione: 688 sopravvissute al tumore della mammella (stadio 0-IIIA) (n=688; 106 decessi totali) · Tipo: Coorte prospettica - umano · Esito: Mortalità totale (HRR 0,53 e 0,75; IC non significativi); mortalità per tumore della mammella (HRR 0,68; non significativo) · Direzione: incerto (tendenza inversa non significativa) · Limiti o rischi: Risultati non significativi; un effetto soglia intorno a 9 g/die; gli autori chiedono altri studi. · Verifica: Lo stato è PARZIALE: l'abstract dichiara che l'associazione non è significativa."
+      }
+     ]
+    },
+    {
+     "nome": "Durata e qualità del sonno ed esiti nel cancro",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37179438",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sleep and cancer recurrence and survival in patients with resected Stage III colon cancer: findings from CALGB/SWOG 80702 (Alliance).",
+       "anno": 2023,
+       "nota": "In pazienti con cancro del colon in stadio III, durate molto lunghe (9 ore o più) e molto brevi (5 ore o meno) si associano a esiti peggiori; l'adeguatezza del sonno autoriferita e la sonnolenza diurna non mostrano correlazioni significative. Popolazione: Pazienti adulti con cancro del colon in stadio III resecato (CALGB/SWOG 80702) (n=1175) · Tipo: Studio prospettico osservazionale (analisi di un trial randomizzato di chemioterapia adiuvante, questionario a 14-16 mesi) · Esito: Sopravvivenza libera da malattia (DFS) e sopravvivenza globale (OS) · Direzione: danno (sia sonno molto lungo sia molto breve) · Limiti o rischi: Sonno autoriferito in un solo momento (14-16 mesi dopo la randomizzazione); analisi osservazionale su dati di un trial; possibile confondimento residuo. Non dimostra causalità."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34187783",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sleep and physical activity in relation to all-cause, cardiovascular disease and cancer mortality risk.",
+       "anno": 2022,
+       "nota": "Nella popolazione generale del Regno Unito, la combinazione di sonno sfavorevole e assenza di attività fisica moderata-intensa si associa a una mortalità per cancro più alta rispetto a sonno sano e attività fisica elevata. Popolazione: Adulti della coorte UK Biobank, non selezionati per cancro (esito: mortalità per cancro totale e polmonare) (n=380055) · Tipo: Studio di coorte prospettico (UK Biobank) · Esito: Mortalità per cancro totale (HR 1,45; IC95% 1,18-1,77 per sonno scarso + nessun MVPA vs sonno sano + PA alta); mortalità per cancro del polmone HR 1,91 (1,30-2,81) · Direzione: danno · Limiti o rischi: Non ci sono pazienti oncologici: l'esito è la mortalità per cancro nella popolazione generale. Punteggio del sonno composito e attività autoriferita. Osservazionale, non causale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34435311",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Sleep duration and health outcomes: an umbrella review.",
+       "anno": 2022,
+       "nota": "Una durata del sonno non appropriata (troppo breve o troppo lunga) si associa a un rischio più alto di varie malattie, tra cui il cancro del polmone. Popolazione: Adulti della popolazione generale; 69 metanalisi incluse, con 11 esiti oncologici (n=69 metanalisi (numero di partecipanti non riportato nell'abstract)) · Tipo: Umbrella review (revisione di metanalisi) · Esito: Rischio di malattie (per il cancro: cancro del polmone tra gli esiti con rischio più alto) · Direzione: danno · Limiti o rischi: Popolazione generale, non pazienti oncologici; esito è l'insorgenza, non la sopravvivenza. Gli autori indicano che molte associazioni derivano da studi osservazionali. · Seconda rilettura: (a) La nota dice «cancro del polmone tra gli esiti con rischio più alto»: l'abstract elenca il cancro del polmone tra gli esiti associati, senza indicare una gradazione. (b) La frase «molte associazioni derivano da studi osservazionali» non è nell'abstract. (c) La conclusione dell'abstract riguarda i disturbi non oncologici, non il cancro."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36813984",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Obstructive Sleep Apnea and Colorectal Cancer: A Systematic Review and Meta-Analysis.",
+       "anno": 2023,
+       "nota": "Nei pazienti con cancro, l'apnea ostruttiva del sonno non mostra un'associazione chiara con il rischio di cancro colorettale. Popolazione: Pazienti con apnea ostruttiva del sonno, esito: insorgenza di cancro colorettale (n=5651662 (4 studi)) · Tipo: Revisione sistematica e metanalisi (4 studi osservazionali) · Esito: OR complessivo di cancro colorettale nei pazienti con apnea: 1,49 (IC95% 0,75-2,97); I² 95% · Direzione: incerto (nessuna associazione dimostrata) · Limiti o rischi: Solo 4 studi osservazionali; eterogeneità molto alta (I² 95%); l'esposizione è un disturbo respiratorio, non la durata del sonno; esito è l'insorgenza, non la sopravvivenza. · Seconda rilettura: La frase principale dice «Nei pazienti con cancro». La popolazione dello studio è costituita da pazienti con apnea ostruttiva del sonno e l'esito è l'insorgenza di cancro colorettale. Il campo Popolazione è corretto; la frase principale no."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39999435",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Digital Therapeutics-Based Cardio-Oncology Rehabilitation for Lung Cancer Survivors: Randomized Controlled Trial.",
+       "anno": 2025,
+       "nota": "In donne con cancro del polmone non a piccole cellule in stadio precoce, un programma di teleriabilitazione cardiologica digitale migliora la qualità della vita e riduce la disfunzione diurna, che è un esito secondario legato al sonno. Popolazione: Sopravvissuti a cancro del polmone non a piccole cellule in stadio precoce, operati 1-2 mesi prima (n=47 randomizzati, 40 completati) · Tipo: RCT (trial randomizzato, registrato in ChiCTR2200064000) · Esito: Capacità cardiopolmonare, qualità della vita; disfunzione diurna (esito secondario legato al sonno) · Direzione: beneficio (su esiti secondari) · Limiti o rischi: Il sonno non è l'esito principale; campione piccolo; 15% di abbandoni; intervento di esercizio, non di sonno. · Verifica: Il dato sul sonno è secondario e riguarda la disfunzione diurna, non la durata del sonno. Utile per il pilastro M4 (esercizio), non per la sopravvivenza. · Seconda rilettura: La nota dice «In donne con cancro del polmone». L'abstract non indica il sesso dei partecipanti; il MeSH riporta sia uomini sia donne. Il resto (47 randomizzati, 40 completati, miglioramenti secondari, daytime dysfunction) corrisponde."
+      }
+     ]
+    },
+    {
+     "nome": "Insonnia nei pazienti oncologici: CBT-I (RCT)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40369457",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of cognitive-behavioral therapy for insomnia compared with controls among cancer survivors: a systematic review and meta-analysis of randomized trials.",
+       "anno": 2025,
+       "nota": "Nei sopravvissuti al cancro con insonnia, la terapia cognitivo-comportamentale (CBT-I) migliora l'insonnia rispetto ai controlli, ma l'effetto medio è inferiore alla soglia di beneficio clinicamente rilevante. Popolazione: Sopravvissuti adulti al cancro con insonnia clinicamente significativa (94% donne, soprattutto cancro del seno) (n=19 RCT, 1803 partecipanti) · Tipo: Revisione sistematica e metanalisi di RCT (PROSPERO CRD42022332584) · Esito: Indice di gravità dell'insonnia (ISI) a fine intervento: differenza media -4,4 punti (IC95% -5,3 a -3,5) · Direzione: beneficio (modesto, sotto la soglia clinica) · Limiti o rischi: Certezza delle prove da bassa a molto bassa (eterogeneità, rischio di bias di performance, di pubblicazione e di riporto). Miglioramenti di fatica, qualità di vita e diario del sonno non raggiungono le soglie cliniche."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38781520",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Interventions for insomnia in cancer patients and survivors-a comprehensive systematic review and meta-analysis.",
+       "anno": 2024,
+       "nota": "In pazienti oncologici e sopravvissuti con insonnia, la CBT-I risulta il trattamento con l'evidenza più forte tra quelli valutati; ha effetti su insonnia, fatica, sintomi depressivi e ansia. Popolazione: Pazienti oncologici in trattamento attivo e sopravvissuti adulti con insonnia (n=61 RCT, 6528 partecipanti) · Tipo: Revisione sistematica e metanalisi a rete di RCT (approccio frequentista e bayesiano) · Esito: Gravità dell'insonnia: CBT-I g=0,86 (IC95% 0,57-1,15) a fine intervento; g=0,55 (0,18-0,92) al follow-up · Direzione: beneficio · Limiti o rischi: Gli autori notano che altri interventi (luce bianca, melatonina, esercizio, mindfulness) hanno prove meno convincenti. Eterogeneità tra popolazioni oncologiche. Le conclusioni valgono per l'insonnia, non per la sopravvivenza."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39594805",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Psychological Interventions for Insomnia in Patients with Cancer: A Scoping Review.",
+       "anno": 2024,
+       "nota": "Nelle revisioni di interventi psicologici per l'insonnia nei pazienti oncologici, la CBT è l'intervento più efficace; anche le forme digitali e minime hanno efficacia, ma la CBT condotta da un professionista risulta la più efficace. Popolazione: Pazienti con vari tipi di cancro e insonnia (n=21 studi) · Tipo: Scoping review di RCT e studi di non inferiorità (PEDro: qualità da buona a eccellente) · Esito: Gravità dell'insonnia e interventi psicologici a confronto · Direzione: beneficio · Limiti o rischi: Scoping review: non calcola una dimensione d'effetto complessiva; eterogeneità di misure e trattamenti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38777285",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Tai Chi compared with cognitive behavioral therapy and the reversal of systemic, cellular and genomic markers of inflammation in breast cancer survivors with insomnia: A randomized clinical trial.",
+       "anno": 2024,
+       "nota": "In sopravvissute al cancro del seno con insonnia, sia la CBT-I sia il Tai Chi riducono i marcatori di infiammazione per 15 mesi; il Tai Chi riduce di più l'IL-6 plasmatica. Popolazione: Sopravvissute al cancro del seno con insonnia (n=90 (45 Tai Chi, 45 CBT-I)) · Tipo: RCT (follow-up di 15 mesi; analisi di biomarcatori di una coorte già riportata) · Esito: Marcatori di infiammazione: PCR, IL-6, TNF, profilo CTRA · Direzione: beneficio (su biomarcatori, non su esiti clinici) · Limiti o rischi: Esiti intermedi (biomarcatori), non clinici né di sopravvivenza. Il confronto diretto tra i due interventi è sul sottoinsieme dei biomarcatori."
+      }
+     ]
+    },
+    {
+     "nome": "Ritmi circadiani, lavoro a turni notturni e cancro",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32093096",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Shift Work and Prostate Cancer: An Updated Systematic Review and Meta-Analysis.",
+       "anno": 2020,
+       "nota": "Nella metanalisi del 2020, il lavoro a turni notturni non risulta associato in modo chiaro al rischio di cancro della prostata; l'associazione non si conferma nemmeno negli studi di coorte e in quelli di alta qualità. Popolazione: Uomini, popolazione generale (rischio di cancro della prostata) (n=18 studi) · Tipo: Revisione sistematica e metanalisi (studi di coorte e caso-controllo) · Esito: Incidenza di cancro della prostata: OR complessivo 1,07 (IC95% 0,99-1,15); solo coorti 1,03 (0,96-1,10); studi di alta qualità 0,99 (0,89-1,08) · Direzione: nessun effetto / incerto · Limiti o rischi: È stato rilevato un bias di pubblicazione; esposizioni misurate in modo non omogeneo; l'associazione complessiva non è confermata dai dati attuali."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34409980",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Night shift work and breast cancer risk: a meta-analysis of observational epidemiological studies.",
+       "anno": 2021,
+       "nota": "Nella metanalisi del 2021, il lavoro notturno si associa a un rischio più alto di cancro al seno negli studi caso-controllo, ma non negli studi di coorte, né negli studi di durata superiore a 20 anni. Popolazione: Donne, popolazione generale (rischio di cancro al seno) (n=32 studi (13 caso-controllo, 4 caso-controllo annidati, 15 coorti)) · Tipo: Metanalisi di studi osservazionali (caso-controllo, caso-controllo annidati, coorti) · Esito: Rischio di cancro al seno: OR/RR/HR complessivo 1,11 (IC95% 1,04-1,20); caso-controllo 1,34 (1,17-1,53); coorti 0,98 (0,93-1,03); oltre 20 anni 1,03 (0,95-1,11) · Direzione: incerto (danno nei caso-controllo, nessun effetto nelle coorti) · Limiti o rischi: Eterogeneità alta (I² 72,4%); gli studi caso-controllo tendono a sovrastimare; gli autori danno più peso alle coorti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32029836",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Shift work and risk of skin cancer: A systematic review and meta-analysis.",
+       "anno": 2020,
+       "nota": "Nella metanalisi del 2020, il lavoro a turni è associato a un rischio più alto di melanoma, con un aumento di circa il 2% per ogni anno di turni; non risulta un'associazione con il carcinoma squamoso della pelle. Popolazione: Popolazione generale (tumori cutanei) (n=9 studi, 3579147 partecipanti, 17308 casi di tumore cutaneo) · Tipo: Revisione sistematica e metanalisi (9 studi) · Esito: Melanoma RR 1,10 (IC95% 1,05-1,16); carcinoma basocellulare RR 0,90 (0,88-0,93); carcinoma squamoso nessuna associazione; dose-risposta RR 1,02 per anno (1,00-1,03) · Direzione: danno (per il melanoma); diminuzione per il carcinoma basocellulare · Limiti o rischi: Gli autori indicano che servono altri studi e chiariscono i meccanismi; esposizione al lavoro a turni misurata in modo non uniforme; il dato sul carcinoma basocellulare va interpretato con cautela."
+      },
+      {
+       "tipo": "PMID",
+       "id": "28214594",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Association between light at night, melatonin secretion, sleep deprivation, and the internal clock: Health impacts and mechanisms of circadian disruption.",
+       "anno": 2017,
+       "nota": "Secondo questa revisione, la IARC ha classificato il lavoro a turni nel gruppo 2A (probabile cancerogeno per l'uomo), perché comporta una disorganizzazione circadiana. Popolazione: Lavoratori a turni e notturni; studi epidemiologici soprattutto su infermiere (n=non riportata) · Tipo: Revisione narrativa · Esito: Rischio di cancro (in particolare del seno) e altre malattie legate alla disorganizzazione circadiana · Direzione: danno (indiretto, dalla letteratura citata) · Limiti o rischi: Revisione narrativa: non è una valutazione IARC. La classificazione è citata dall'abstract; non ho riletto la monografia IARC, quindi risulta non verificata. Il dato di incidenza superiore del 50-100% viene dai lavori citati dagli autori. · Verifica: Riferimento IARC: non verificata alla fonte primaria (monografia IARC non riletta)."
+      }
+     ]
+    },
+    {
+     "nome": "Ritmo circadiano riposo-attività e sopravvivenza nel cancro (avanzato)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36450759",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Blunted rest-activity circadian rhythm increases the risk of all-cause, cardiovascular disease and cancer mortality in US adults.",
+       "anno": 2022,
+       "nota": "Nella popolazione generale degli Stati Uniti, un ritmo riposo-attività più smorzato si associa a un rischio più alto di mortalità per cancro, con HR tra 0,61 e 0,79 per quartili crescenti di ampiezza relativa. Popolazione: Adulti statunitensi della popolazione generale (non pazienti oncologici) (n=7252 (674 decessi)) · Tipo: Studio di coorte (NHANES 2011-2014 collegato al registro dei decessi) · Esito: Mortalità per cancro e totale: più ampiezza relativa associata a minor rischio (HR 0,61-0,79) · Direzione: danno (per ampiezza ridotta) · Limiti o rischi: Popolazione generale, non pazienti oncologici; campione di un solo ciclo NHANES; esito di mortalità per cancro basato sui decessi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37148892",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association between accelerometer-measured amplitude of rest-activity rhythm and future health risk: a prospective cohort study of the UK Biobank.",
+       "anno": 2023,
+       "nota": "Nella popolazione generale del Regno Unito, un'ampiezza bassa del ritmo riposo-attività si associa a un rischio più alto di insorgenza di cancro (HR 1,08) e di mortalità per cancro (HR 1,32). Popolazione: Popolazione generale UK Biobank, 43-79 anni (persone senza diagnosi di cancro all'ingresso) (n=92614) · Tipo: Studio di coorte prospettico (UK Biobank, accelerometria) · Esito: Insorgenza di cancro HR 1,08 (IC95% 1,01-1,16); mortalità per cancro HR 1,32 (1,13-1,55); mortalità totale HR 1,54 (1,40-1,70) · Direzione: danno · Limiti o rischi: Popolazione generale; l'esito è insorgenza, non sopravvivenza nel cancro avanzato; osservazionale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40930750",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Wearable device-measured circadian rest-activity rhythm with mortality risk in patients with cancer.",
+       "anno": 2025,
+       "nota": "In una coorte di pazienti oncologici del Regno Unito, i disturbi dell'ampiezza e della frammentazione del ritmo riposo-attività si associano a un rischio più alto di mortalità totale, per cancro e cardiovascolare. Popolazione: Pazienti con cancro di vari tipi, UK Biobank (cancro avanzato non specificato) (n=7456 (934 decessi)) · Tipo: Studio di coorte prospettico (UK Biobank, accelerometria) · Esito: Mortalità totale HR 1,30-2,00; mortalità per cancro HR 1,46-1,83; mortalità cardiovascolare HR 1,73-2,66 · Direzione: danno · Limiti o rischi: Osservazionale: il ritmo può essere un marcatore di malattia, non una causa. Stadio del tumore non specificato. Mediana di follow-up 9 anni. · Seconda rilettura: La nota scrive «cancro avanzato non specificato», che si contraddice. L'abstract parla di pazienti con cancro di vari tipi e non indica lo stadio; «avanzato» non compare."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40815894",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Longitudinal investigation of sleep and circadian rest-activity rhythms in non-small cell lung cancer patients during immunotherapy and associations with fatigue, depression, and perceived stress.",
+       "anno": 2025,
+       "nota": "In 49 pazienti con NSCLC avanzato all'inizio dell'immunoterapia, la robustezza ridotta del ritmo riposo-attività si associa a più affaticamento; il ritmo non migliora in modo significativo nei primi cinque mesi; non sono riportati dati di sopravvivenza. Popolazione: Pazienti con NSCLC avanzato che iniziano immunoterapia con inibitori dei checkpoint (n=49) · Tipo: Studio prospettico longitudinale (sonno, actigrafia, questionari) · Esito: Robustezza del ritmo riposo-attività e fatica (p=0,021); durata del sonno 5,8 ore/notte al basale; insonnia clinica nel 49% · Direzione: danno (su sintomi, non su sopravvivenza) · Limiti o rischi: Campione piccolo; nessun esito di sopravvivenza; miglioramento del ritmo non significativo; osservazione nei primi 5 mesi di terapia. · Verifica: Dato su sintomi, non su sopravvivenza: l'affermazione sulla sopravvivenza non è sostenuta da questo studio."
+      }
+     ]
+    },
+    {
+     "nome": "Esposizione alla luce e luce notturna ed esiti oncologici",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34656111",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Light at night and risk of breast cancer: a systematic review and dose-response meta-analysis.",
+       "anno": 2021,
+       "nota": "Nella revisione sistematica e dose-risposta del 2021, l'esposizione alla luce notturna è associata a un rischio più alto di cancro al seno (RR 1,11), in particolare nelle donne in premenopausa; la relazione è lineare fino a un certo livello di esposizione (solo per la luce esterna). Popolazione: Donne, popolazione generale (rischio di cancro al seno; non pazienti) (n=17 studi (10 coorti, 7 caso-controllo)) · Tipo: Revisione sistematica e metanalisi dose-risposta (17 studi) · Esito: Rischio di cancro al seno: RR 1,11 (IC95% 1,07-1,15); premenopausa 1,16 (1,04-1,28); postmenopausa 1,07 (1,02-1,13) · Direzione: danno · Limiti o rischi: Esposizione valutata in modo non uniforme; la curva dose-risposta è fatta solo sugli studi della luce esterna; osservazionale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38106885",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Light at night exposure and risk of breast cancer: a meta-analysis of observational studies.",
+       "anno": 2023,
+       "nota": "Nella metanalisi del 2023, l'esposizione alla luce notturna si associa a un rischio più alto di cancro al seno (RR 1,12), con il valore più alto nelle donne asiatiche. Popolazione: Donne, popolazione generale (rischio di cancro al seno; non pazienti) (n=21 studi, 734372 partecipanti) · Tipo: Metanalisi di studi osservazionali (13 caso-controllo, 8 coorti) · Esito: Rischio di cancro al seno: RR 1,12 (IC95% 1,06-1,17); I² 31,3%; donne asiatiche RR 1,24 (1,15-1,34) · Direzione: danno · Limiti o rischi: Osservazionale; gli autori segnalano che servono studi di qualità più alta e il controllo di altri fattori ambientali. Le analisi per stile di vita non hanno trovato risultati significativi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "26375320",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of artificial light at night on human health: A literature review of observational and experimental studies applied to exposure assessment.",
+       "anno": 2015,
+       "nota": "Secondo questa revisione, diversi studi osservazionali indicano che la luce notturna esterna e la luce artificiale notturna sono fattori di rischio per il cancro al seno e alterano la melatonina e il ritmo circadiano; la revisione non è quantitativa. Popolazione: Popolazione generale esposta alla luce artificiale notturna (n=85 articoli) · Tipo: Revisione della letteratura (85 articoli, osservazionali e sperimentali) · Esito: Rischio di cancro al seno e disturbi del sonno (in rassegna) · Direzione: danno (dalla letteratura citata) · Limiti o rischi: Revisione della letteratura, non sistematica né quantitativa; la ricerca si ferma al 2014; le prove di sperimentazione sull'uomo sono limitate. · Verifica: Dato da revisione narrativa: nessuna dimensione dell'effetto complessiva. · Seconda rilettura: Lieve. La frase «le prove di sperimentazione sull'uomo sono limitate» non è nell'abstract, che riassume 85 articoli osservazionali e sperimentali senza giudicarne la forza."
+      }
+     ]
+    },
+    {
+     "nome": "Tempo all'aperto, natura e forest bathing ed esiti",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41803118",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Residential green space, air pollution, and related metabolites in association with depression among cancer survivors.",
+       "anno": 2026,
+       "nota": "In 21507 sopravvissuti al cancro del Regno Unito, un'alta esposizione al verde residenziale si associa a un rischio più basso di depressione (circa il 16% in meno); l'associazione è più forte nelle sopravvissute al cancro del seno. Popolazione: Sopravvissuti al cancro, UK Biobank (n=21507 (follow-up mediano 12,39 anni)) · Tipo: Studio di coorte prospettico (UK Biobank) · Esito: Incidenza di depressione: rischio più basso del 15,8% (IC95% 4,0-26,1%) per il verde nel terzile più alto vs più basso; del 18,2% per l'ambiente naturale · Direzione: beneficio · Limiti o rischi: Osservazionale: il verde può essere legato a un reddito più alto o a una vita più attiva; esito è la depressione, non la sopravvivenza; i ruoli dei metaboliti sono stimati in modo indiretto."
+      },
+      {
+       "tipo": "PMID",
+       "id": "17903349",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Forest bathing enhances human natural killer activity and expression of anti-cancer proteins.",
+       "anno": 2007,
+       "nota": "In 12 uomini sani, una gita di due giorni nei boschi aumenta l'attività delle cellule NK e il loro numero, oltre alle proteine anti-tumorali intracellulari; non si tratta di pazienti oncologici. Popolazione: 12 uomini sani di 37-55 anni, Tokyo (n=12) · Tipo: Studio prospettico su volontari sani (prima e dopo la gita) · Esito: Attività delle cellule NK (aumento di circa il 50% in 11 soggetti su 12); numero di cellule NK; perforina, granulisina, granzime · Direzione: beneficio (su marcatori immunitari) · Limiti o rischi: Campione molto piccolo, nessun gruppo di controllo esterno (il confronto è con un giorno di lavoro normale); nessun esito clinico, né sul cancro né sulla salute; effetti a breve termine. · Seconda rilettura: Lieve. La nota scrive «una gita di due giorni»; l'abstract descrive un viaggio di tre giorni e due notti, con cammino nel primo e nel secondo giorno. Il resto (12 uomini sani, NK circa +50% in 11 su 12) corrisponde."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36328581",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of forest environment (Shinrin-yoku/Forest bathing) on health promotion and disease prevention -the Establishment of \"Forest Medicine\".",
+       "anno": 2022,
+       "nota": "Secondo gli autori di una rassegna sulla medicina forestale, lo shinrin-yoku aumenta l'attività NK, riduce i marcatori dello stress e migliora il sonno; l'effetto preventivo sul cancro è ipotizzato, non dimostrato. Popolazione: Popolazione generale (prevalentemente giapponese) (n=non riportata) · Tipo: Rassegna narrativa scritta dal gruppo che ha prodotto gli studi (medicina forestale) · Esito: Attività NK, pressione, cortisolo e ormoni dello stress, sonno, umore (dalla letteratura del gruppo) · Direzione: beneficio (dichiarato dagli autori) · Limiti o rischi: Rassegna non sistematica scritta da chi ha condotto gli studi (conflitto di interesse non valutato); la lista di effetti è una sintesi degli autori, non una metanalisi; nessun RCT in pazienti oncologici citato nell'abstract. · Verifica: L'affermazione sulla prevenzione è un'ipotesi degli autori."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36767741",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Nature-Based Interventions and Exposure among Cancer Survivors: A Scoping Review.",
+       "anno": 2023,
+       "nota": "In sopravvissuti al cancro (12 studi, 2786 partecipanti), gli interventi basati sulla natura sono associati a miglioramenti di ansia, depressione, sonno, stress, fatica e dolore; la revisione non è quantitativa. Popolazione: Sopravvissuti a cancro di vari tipi e stadi (n=12 studi, 2786 partecipanti) · Tipo: Scoping review (PRISMA-ScR) · Esito: Ansia, depressione, sonno, stress, fatica, dolore (miglioramenti riportati) · Direzione: beneficio (incerto per ampiezza) · Limiti o rischi: Scoping review: disegni di studio diversi, nessuna metanalisi, nessuna dimensione d'effetto; la forza delle prove è bassa. · Verifica: Utile come mappa delle prove in pazienti, non come prova di efficacia. · Seconda rilettura: Lieve. Le frasi «la forza delle prove è bassa» e «nessuna metanalisi» non sono nell'abstract, che descrive una scoping review PRISMA-ScR di 12 studi con 2786 sopravvissuti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "25160991",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Nature-based experiences and health of cancer survivors.",
+       "anno": 2014,
+       "nota": "Una rassegna narrativa di 16 articoli sulle esperienze in natura nei sopravvissuti al cancro riporta benefici su qualità della vita, attenzione e ansia; i disegni di studio sono eterogenei e le prove sono deboli. Popolazione: Sopravvissuti a cancro (seno, bambini e adolescenti) (n=16 articoli) · Tipo: Rassegna narrativa (16 articoli) · Esito: Qualità della vita, ansia, attenzione (dalla rassegna) · Direzione: beneficio (incerto) · Limiti o rischi: Rassegna narrativa del 2014, prove deboli; nessuna valutazione della qualità degli studi. · Verifica: Revisione datata; utile solo come contesto. · Seconda rilettura: Lieve. La frase «prove deboli» non è nell'abstract, che riporta benefici su qualità della vita, attenzione e ansia da 16 articoli con disegni eterogenei."
+      }
+     ]
+    },
+    {
+     "nome": "Stress psicologico cronico ed esiti nel cancro (interventi di riduzione: mindfulness, RCT)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31745237",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Depression and anxiety in relation to cancer incidence and mortality: a systematic review and meta-analysis of cohort studies.",
+       "anno": 2020,
+       "nota": "Nei pazienti oncologici, la depressione e l'ansia (come misure di stress psicologico) si associano a un rischio più alto di mortalità per cancro (RR 1,21) e di mortalità totale (RR 1,24); la relazione potrebbe essere in parte di causalità inversa. Popolazione: Pazienti oncologici e popolazione generale (51 coorti) (n=51 coorti, 2611907 partecipanti) · Tipo: Revisione sistematica e metanalisi di studi di coorte · Esito: Mortalità per cancro RR 1,21 (IC95% 1,16-1,26); mortalità totale nei pazienti oncologici RR 1,24 (1,13-1,35); incidenza RR 1,13 (1,06-1,19) · Direzione: danno · Limiti o rischi: Gli autori segnalano la possibile causalità inversa e un'eterogeneità sostanziale; depressione e ansia sono misure del disagio, non lo stress cronico in senso stretto."
+      },
+      {
+       "tipo": "PMID",
+       "id": "41387699",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Mediators of the association between psychological distress and mortality in people diagnosed with cancer.",
+       "anno": 2025,
+       "nota": "Nelle persone che vivono con un cancro (UK Biobank e coorte finlandese), il disagio psicologico si associa a un rischio più alto di mortalità totale (RR 1,54) e per cancro (RR 1,57); l'infiammazione sistemica spiega fino al 18,6% di questa associazione. Popolazione: Persone che vivono con e oltre il cancro (LWBC) (n=13349 (UK Biobank) + 5739 (replica finlandese)) · Tipo: Studio multi-coorte (UK Biobank, con replica nello studio finlandese Public Sector) · Esito: Mortalità totale RR 1,54 (IC95% 1,37-1,74); mortalità per cancro RR 1,57 (1,37-1,79); mediazione dell'infiammazione fino al 18,6% · Direzione: danno · Limiti o rischi: Osservazionale; la mediazione è stimata, non dimostrata; il comportamento (dieta, alcol, BMI) non spiega l'associazione; lo stadio attenua il legame fino al 25%."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38740994",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association between pretreatment emotional distress and immune checkpoint inhibitor response in non-small-cell lung cancer.",
+       "anno": 2024,
+       "nota": "Nei pazienti con NSCLC avanzato in prima linea con inibitori dei checkpoint, il disagio emotivo al basale si associa a una sopravvivenza libera da progressione più breve (7,9 vs 15,5 mesi) e a una sopravvivenza globale più breve. Popolazione: Pazienti con NSCLC avanzato in prima linea con inibitori dei checkpoint (n=227 (111 con disagio emotivo)) · Tipo: Studio prospettico osservazionale (coorte 1 dello studio STRESS-LUNG) · Esito: PFS mediana 7,9 vs 15,5 mesi, HR 1,73 (IC95% 1,23-2,43); OS a 2 anni 46,5% vs 64,9%, HR 1,82 (1,12-2,97) · Direzione: danno · Limiti o rischi: Osservazionale: non dimostra causalità; il disagio è misurato con questionari; gli autori notano un'associazione con il cortisolo ematico (analisi esplorativa)."
+      },
+      {
+       "tipo": "PMID",
+       "id": "36728535",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association Between Distress at Diagnosis and Disease-free Survival Among Patients With Resectable Colon Cancer: A Large Cohort Study.",
+       "anno": 2023,
+       "nota": "Nei pazienti operati per cancro del colon resecabile, il disagio grave (punteggio ≥8) al momento della diagnosi si associa a una sopravvivenza libera da malattia peggiore (HR 1,84), più evidente nello stadio IV. Popolazione: Pazienti con cancro del colon resecabile, screening del disagio alla diagnosi (affiliazioni di un unico ospedale) (n=1362) · Tipo: Studio di coorte retrospettivo · Esito: Sopravvivenza libera da malattia: HR 1,84 (IC95% 1,03-3,29) per disagio grave; stadio IV HR 2,53 (1,02-6,25) · Direzione: danno · Limiti o rischi: Studio retrospettivo; il disagio è misurato con un solo strumento (termometro del disagio); gli stadi avanzati hanno pochi casi; possibile confondimento."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39651486",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Cancer and Stress: Understanding the Connections and Interventions.",
+       "anno": 2025,
+       "nota": "Una rassegna narrativa indica che la gestione del disagio (mindfulness, yoga, immaginazione guidata, qigong) migliora la qualità della vita; l'effetto sugli esiti oncologici non è ancora dimostrato. Popolazione: Pazienti oncologici (n=non riportata) · Tipo: Rassegna narrativa · Esito: Qualità della vita (dalla rassegna); esiti oncologici non dimostrati · Direzione: beneficio (su qualità della vita); incerto per gli esiti oncologici · Limiti o rischi: Rassegna narrativa, non sistematica; cita linee guida (NCCN, ASCO, SIO) ma non le valuta in dettaglio."
+      },
+      {
+       "tipo": "PMID",
+       "id": "35457366",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Mindfulness Stress Management for Female Cancer Survivors Facing the Uncertainty of Disease Progression: A Randomized Controlled Study.",
+       "anno": 2022,
+       "nota": "In 60 sopravvissute al cancro, un programma di mindfulness di 12 settimane riduce la paura della recidiva e migliora la qualità della vita rispetto al gruppo di controllo; non si misurano esiti di sopravvivenza o di progressione. Popolazione: Sopravvissute al cancro (soprattutto del seno, in incertezza di progressione) (n=60) · Tipo: RCT (due gruppi, pre-post; 60 partecipanti) · Esito: Paura della recidiva e qualità della vita (differenze significative a T1 e T2) · Direzione: beneficio (su esiti psicologici) · Limiti o rischi: Campione piccolo; esiti soggettivi; nessun esito clinico, né sopravvivenza né progressione; il disegno pre-post limita la forza della prova. · Seconda rilettura: Il sottotitolo «soprattutto del seno» non compare nell'abstract, che parla di sopravvissute al cancro in generale."
+      }
+     ]
+    },
+    {
+     "nome": "Supporto sociale ed esiti",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34806126",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Social Support is Associated with Survival in Patients Diagnosed with Gastrointestinal Cancer.",
+       "anno": 2022,
+       "nota": "In pazienti con cancro gastrointestinale, un supporto sociale percepito più basso si associa a una sopravvivenza peggiore nell'analisi multivariata (HR 0,441). Popolazione: Pazienti con cancro gastrointestinale (n=568) · Tipo: Studio di coorte (questionari e analisi di sopravvivenza) · Esito: Sopravvivenza: supporto sociale più basso associato a sopravvivenza peggiore (HR 0,441; IC95% 0,233-0,833; p=0,012) · Direzione: danno (con supporto più basso) · Limiti o rischi: Un solo centro (Pittsburgh); questionari autoriferiti; possibile confondimento residuo. L'abstract non spiega chiaramente la direzione del confronto dell'HR: va riletto il testo completo. · Seconda rilettura: Il dato «un solo centro (Pittsburgh)» non compare nell'abstract. La direzione dell'HR 0,441 non è specificata (l'abstract non dice se si riferisce a morte o a sopravvivenza): la nota la presenta come certa."
+      },
+      {
+       "tipo": "PMID",
+       "id": "20668659",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Social relationships and mortality risk: a meta-analytic review.",
+       "anno": 2010,
+       "nota": "Nella popolazione generale, le relazioni sociali forti si associano a una sopravvivenza più alta (OR 1,50), con effetto più forte per le misure di integrazione sociale complessa; l'abstract non specifica il cancro. Popolazione: Popolazione generale (148 studi); cause di morte incluse, tra cui il cancro (non specificato nell'abstract) (n=148 studi, 308849 partecipanti) · Tipo: Metanalisi di studi di coorte e trasversali · Esito: Mortalità/sopravvivenza: OR 1,50 (IC95% 1,42-1,59); integrazione sociale complessa OR 1,91 (1,63-2,23) · Direzione: beneficio (relazioni sociali forti) · Limiti o rischi: Non specifica il cancro nell'abstract; l'OR è stato riportato come probabilità di sopravvivenza; le misure di relazione sociale sono eterogenee. · Verifica: Prova indiretta: non è specifica per il cancro. Usare solo come contesto generale. · Seconda rilettura: «Popolazione generale» non è corretto: la metanalisi include studi con diverse condizioni di salute iniziali (moderatore esplicito nell'abstract). Il cancro non è specificato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31270761",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Social determinants of breast cancer risk, stage, and survival.",
+       "anno": 2019,
+       "nota": "Una revisione del 2019 sui determinanti sociali del cancro del seno indica che la mancanza di supporto sociale e l'isolamento contribuiscono allo stadio alla diagnosi e alla sopravvivenza, insieme ad altri fattori come povertà e discriminazione. Popolazione: Donne con cancro del seno (n=non riportata) · Tipo: Revisione (tipo di articolo: metanalisi/revisione) · Esito: Stadio alla diagnosi e sopravvivenza (dalla revisione) · Direzione: danno (dalla mancanza di supporto) · Limiti o rischi: Il supporto sociale è uno tra molti determinanti; i dati non sono quantitativi nell'abstract; non isola l'effetto del solo supporto. · Verifica: Il supporto sociale non è misurato da solo."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32314192",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Social determinants of colorectal cancer risk, stage, and survival: a systematic review.",
+       "anno": 2020,
+       "nota": "Una revisione sistematica sui determinanti sociali del cancro colorettale indica che la mancanza di supporto sociale e l'isolamento hanno un ruolo nello stadio alla diagnosi e nella sopravvivenza. Popolazione: Pazienti con cancro colorettale (n=non riportata) · Tipo: Revisione sistematica (ricerca bibliografica su PubMed e CINAHL, senza protocollo dichiarato nell'abstract) · Esito: Stadio alla diagnosi e sopravvivenza (dalla revisione) · Direzione: danno (dalla mancanza di supporto) · Limiti o rischi: Nessuna metanalisi; il supporto sociale è uno tra più determinanti; l'abstract non riporta numeri. · Verifica: Il dato è qualitativo."
+      }
+     ]
+    },
+    {
+     "nome": "Grounding / earthing (contatto con la terra)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30448083",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The Effects of Grounding (Earthing) on Bodyworkers' Pain and Overall Quality of Life: A Randomized Controlled Trial.",
+       "anno": 2019,
+       "nota": "In un piccolo RCT su massaggiatori (non pazienti oncologici), la messa a terra durante il lavoro e il sonno si associa a meno dolore, meno affaticamento e migliore umore nel periodo di messa a terra. Popolazione: 16 massaggiatori professionisti; nessun paziente oncologico (n=16) · Tipo: RCT umano (stepped wedge, doppio cieco, piccolo) · Esito: Dolore, funzione fisica, affaticamento, umore, energia (questionari) durante la messa a terra rispetto al non essere a terra · Direzione: beneficio · Limiti o rischi: Campione molto piccolo; popolazione non oncologica; autori e centro coinvolti nella promozione dell'earthing; effetti a breve termine. · Verifica: Solo indirettamente pertinente: non è su cancro. Prova debole."
+      },
+      {
+       "tipo": "PMID",
+       "id": "22291721",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Earthing: health implications of reconnecting the human body to the Earth's surface electrons.",
+       "anno": 2012,
+       "nota": "Una revisione narrativa di autori che promuovono l'earthing riporta benefici su sonno e dolore; le prove citate non sono valutate in modo sistematico. Popolazione: Non specificata (sintesi generale) · Tipo: Revisione narrativa · Esito: Sonno, dolore, infiammazione (sintesi della letteratura) · Direzione: incerto · Limiti o rischi: Non è una revisione sistematica; gli autori sono sostenitori dell'earthing; nessuna valutazione di qualità delle fonti nell'abstract. · Verifica: Ipotesi generale, non sul cancro."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31831261",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Integrative and lifestyle medicine strategies should include Earthing (grounding): Review of research evidence and clinical observations.",
+       "anno": 2020,
+       "nota": "Una revisione di autori che promuovono l'earthing riferisce circa 20 studi con miglioramenti fisiologici in condizioni di messa a terra; i dettagli dei singoli studi non sono nell'abstract. Popolazione: Non specificata · Tipo: Revisione (non sistematica) · Esito: Infiammazione, dolore, stress, sonno (dichiarati dagli autori) · Direzione: incerto · Limiti o rischi: Revisione non sistematica con autori promotori; cita 'circa 20 studi' senza elenco nell'abstract; prove piccole e di bassa qualità. · Verifica: Non include dati oncologici."
+      },
+      {
+       "tipo": "PMID",
+       "id": "21469913",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Earthing the human body influences physiologic processes.",
+       "anno": 2011,
+       "nota": "Uno studio di piccole dimensioni su persone sane ha osservato variazioni di alcuni parametri del sangue (ferro, calcio, fosfato) durante il riposo notturno con messa a terra; non sono riportati esiti clinici. Popolazione: Adulti sani e alcuni con diabete (per la glicemia); nessun paziente oncologico (n=84) · Tipo: RCT umano (doppio cieco, piccolo, più esperimenti) · Esito: Ferro, calcio, fosfato, elettroliti, ormoni tiroidei, glicemia, risposta a vaccino (cinque esperimenti con n da 12 a 84) · Direzione: incerto · Limiti o rischi: Esperimenti di piccole dimensioni, più endpoint senza correzione dichiarata nell'abstract; nessun esito clinico; autori promotori. · Verifica: Dati fisiologici, non clinici. · Seconda rilettura: L'abstract non descrive uno studio randomizzato né in doppio cieco: dice solo che i soggetti sono divisi in due gruppi. La «n=84» è la numerosità del singolo esperimento più grande, non il totale: i cinque esperimenti hanno 84, 28, 12, 12 e 32 partecipanti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "22757749",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Earthing (grounding) the human body reduces blood viscosity-a major factor in cardiovascular disease.",
+       "anno": 2013,
+       "nota": "In 10 adulti sani, due ore di messa a terra hanno aumentato la carica superficiale dei globuli rossi e ridotto il loro aggregamento in un test di laboratorio. Popolazione: 10 adulti sani; nessun paziente oncologico (n=10) · Tipo: Studio clinico (sperimentale, piccolo) · Esito: Potenziale zeta e aggregazione dei globuli rossi (marcatore di laboratorio) · Direzione: beneficio · Limiti o rischi: Marcatore intermedio, non esito clinico; campione minimo; autori promotori; nessun controllo randomizzato dichiarato. · Verifica: Prova indiretta, non oncologica."
+      },
+      {
+       "tipo": "PMID",
+       "id": "25848315",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The effects of grounding (earthing) on inflammation, the immune response, wound healing, and prevention and treatment of chronic inflammatory and autoimmune diseases.",
+       "anno": 2015,
+       "nota": "Una revisione sull'infiammazione riferisce che la messa a terra modifica globuli bianchi e marcatori infiammatori e riduce il dolore in modelli sperimentali; gli autori segnalano che il tempo e il grado di messa a terra degli animali può influenzare gli esiti di studi su infiammazione, guarigione e tumorigenesi. Popolazione: Animali da esperimento e sintesi di dati umani limitati · Tipo: Revisione con dati animali e ipotesi meccanicistiche · Esito: Globuli bianchi, citochine, dolore dopo lesione muscolare sperimentale · Direzione: incerto · Limiti o rischi: Gli autori propongono ipotesi non verificate; nessuna valutazione sistematica; la menzione di tumorigenesi è un'indicazione metodologica, non un risultato sul cancro. · Verifica: Nessuno studio su pazienti oncologici trovato con le query. Da qui l'indicazione che i dati sul cancro mancano."
+      }
+     ]
+    },
+    {
+     "nome": "Microbiota intestinale e risposta agli inibitori dei checkpoint",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35228751",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Cross-cohort gut microbiome associations with immune checkpoint inhibitor response in advanced melanoma.",
+       "anno": 2022,
+       "nota": "In cinque coorti osservazionali di melanoma avanzato, il microbiota intestinale prima della terapia si associa alla risposta agli inibitori dei checkpoint, ma i segnali non sono riproducibili tra coorti e nessuna specie è un marcatore affidabile. Popolazione: Pazienti con melanoma cutaneo avanzato, naïve a ICI, più 147 campioni da studi precedenti (n=165) · Tipo: Studio osservazionale multicoorte umano con metagenomica · Esito: Tasso di risposta obiettiva e sopravvivenza libera da progressione con ICI · Direzione: incerto · Limiti o rischi: Riproducibilità limitata tra coorti; campioni combinati da studi diversi; correlazione, non causa."
+      },
+      {
+       "tipo": "PMID",
+       "id": "33303685",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Fecal microbiota transplant promotes response in immunotherapy-refractory melanoma patients.",
+       "anno": 2021,
+       "nota": "In 10 pazienti con melanoma metastatico resistente all'anti-PD-1, il trapianto di microbiota fecale seguito da una nuova terapia anti-PD-1 ha prodotto tre risposte cliniche (due parziali, una completa). Popolazione: Pazienti con melanoma metastatico refrattario all'anti-PD-1 (n=10) · Tipo: Studio di fase 1 umano (sicurezza e fattibilità) · Esito: Risposte cliniche e cambiamenti nelle cellule immunitarie del tumore e dell'intestino · Direzione: beneficio · Limiti o rischi: Fase 1, 10 pazienti, nessun gruppo di controllo; sicurezza e fattibilità come obiettivo principale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39793444",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Gut microbiome and immune checkpoint inhibitor toxicity.",
+       "anno": 2025,
+       "nota": "In una coorte prospettica di pazienti oncologici trattati con anti-PD-1 con o senza anti-CTLA-4, una maggiore presenza di batteri patogeni prima della terapia e una riduzione dei Ruminococcaceae durante la terapia si associano a eventi avversi immuno-correlati gravi. Popolazione: 195 pazienti oncologici trattati con ICI (n=195) · Tipo: Studio prospettico di coorte umano · Esito: Eventi avversi immuno-correlati gravi (tossicità), non l'efficacia · Direzione: danno · Limiti o rischi: Associazione, non causa; il dato riguarda la tossicità e non la risposta alla terapia."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37138075",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Targeting PD-L2-RGMb overcomes microbiome-related immunotherapy resistance.",
+       "anno": 2023,
+       "nota": "Nei topi, il microbiota intestinale riduce l'espressione di PD-L2 e della via PD-L2-RGMb; bloccare questa via supera la resistenza all'anti-PD-1 in più modelli murini, inclusi topi colonizzati con feci di un paziente non responder. Popolazione: Topi (germ-free, trattati con antibiotici, colonizzati) · Tipo: Studio sperimentale animale (topi) · Esito: Risposta antitumorale nei modelli murini · Direzione: beneficio · Limiti o rischi: Solo animale: nessun dato umano nell'abstract; il blocco della via PD-L2-RGMb non è testato sull'uomo."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38490195",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Microbial metabolite enhances immunotherapy efficacy by modulating T cell stemness in pan-cancer.",
+       "anno": 2024,
+       "nota": "Nei pazienti la presenza di Lactobacillus johnsonii si correla con la risposta agli inibitori dei checkpoint; nei topi, la sua integrazione con un metabolita (IPA) migliora l'efficacia dell'anti-PD-1. Popolazione: Pazienti (dati pan-cancro, non specificati nell'abstract) e topi con tumore · Tipo: Studio misto: correlazione umana e sperimentazione animale · Esito: Risposta all'immunoterapia; funzione dei linfociti T CD8 · Direzione: beneficio · Limiti o rischi: Prove umane solo come correlazione; l'efficacia della supplementazione è dimostrata nei topi; numerosità umana non riportata nell'abstract. · Verifica: La parte sulla supplementazione è solo animale."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40639377",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Exercise-induced microbiota metabolite enhances CD8 T cell antitumor immunity promoting immunotherapy efficacy.",
+       "anno": 2025,
+       "nota": "Nei topi con melanoma, l'esercizio fisico aumenta il metabolita microbico formato, che potenzia i linfociti CD8 e l'efficacia dell'inibitore dei checkpoint. Popolazione: Topi con melanoma · Tipo: Studio sperimentale animale (topi) con melanoma · Esito: Efficacia dell'inibitore dei checkpoint; attività dei linfociti Tc1 · Direzione: beneficio · Limiti o rischi: Solo preclinico; l'abstract non riporta dati umani. · Seconda rilettura: La nota dice «l'abstract non riporta dati umani», ma l'abstract indica il formato di origine microbica umana come possibile biomarcatore di immunità antitumorale. Il dato è esplorativo, non un risultato clinico."
+      }
+     ]
+    },
+    {
+     "nome": "Probiotici, prebiotici e fibre: esiti nei pazienti oncologici",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34896904",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Probiotic supplement attenuates chemotherapy-related cognitive impairment in patients with breast cancer: a randomised, double-blind, and placebo-controlled trial.",
+       "anno": 2022,
+       "nota": "In donne con tumore della mammella in chemioterapia adiuvante, un probiotico assunto durante la terapia si associa a una minore incidenza di disturbi cognitivi legati alla chemioterapia. Popolazione: Pazienti con tumore della mammella stadio I-III in chemioterapia adiuvante (n=159) · Tipo: RCT umano, doppio cieco, con componente preclinica · Esito: Incidenza di disturbi cognitivi legati alla chemioterapia · Direzione: beneficio · Limiti o rischi: Singolo centro (registro cinese); parte dei meccanismi è stata studiata nei ratti; durata breve."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39715143",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Probiotics prevent pegylated liposomal doxorubicin-associated hand-foot syndrome and oral mucositis of breast cancer patients following surgery and chemotherapy: a randomized placebo-controlled trial.",
+       "anno": 2025,
+       "nota": "In pazienti con tumore della mammella trattati con chemioterapia liposomale, un probiotico durante la chemioterapia si associa a minore incidenza e gravità di sindrome mano-piede e mucosite orale. Popolazione: Pazienti con tumore della mammella stadio I-III in chemioterapia con doxorubicina liposomale · Tipo: RCT umano, controllato con placebo · Esito: Incidenza e gravità di sindrome mano-piede e mucosite orale · Direzione: beneficio · Limiti o rischi: Numerosità non riportata nell'abstract letto; i meccanismi (metaboliti plasmatici) sono studiati nei ratti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40633539",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Perioperative administration of CBM588 in colorectal cancer radical surgery: A single-center, randomized controlled trial.",
+       "anno": 2025,
+       "nota": "In pazienti con tumore del colon-retto sottoposti a chirurgia, la somministrazione perioperatoria del probiotico CBM588 si associa a un recupero più rapido della funzione intestinale e a un minor rischio di complicanze infettive. Popolazione: Pazienti con tumore del colon-retto sottoposti a chirurgia radicale · Tipo: RCT umano di fase 4, aperto (non cieco) · Esito: Tempo al primo flatus e ripresa della defecazione (primario); complicanze infettive e cellule T circolanti (secondari) · Direzione: beneficio · Limiti o rischi: Singolo centro; studio aperto (non in cieco); numerosità non riportata nell'abstract letto."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34941392",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Dietary fiber and probiotics influence the gut microbiome and melanoma immunotherapy response.",
+       "anno": 2021,
+       "nota": "In pazienti con melanoma trattati con inibitori dei checkpoint, un'assunzione più alta di fibre alimentari si associa a una sopravvivenza libera da progressione più lunga; nei topi, una dieta povera di fibre o i probiotici riducono la risposta. Popolazione: 128 pazienti con melanoma in trattamento con ICI (n=128) · Tipo: Studio osservazionale umano (128 pazienti) più esperimenti sui topi · Esito: Sopravvivenza libera da progressione · Direzione: beneficio · Limiti o rischi: Studio osservazionale; la dieta è autoriferita; effetto dei probiotici nell'uomo indicato solo come minore beneficio nella sottoanalisi. · Seconda rilettura: La frase «effetto dei probiotici nell'uomo come minore beneficio nella sottoanalisi» non compare nell'abstract. L'abstract dice che il beneficio della fibra è più marcato in chi non assumeva probiotici; «dieta autoriferita» non è riportato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31340751",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "A randomized double-blind placebo-controlled trial of probiotics in post-surgical colorectal cancer.",
+       "anno": 2019,
+       "nota": "In pazienti con tumore del colon-retto dopo chirurgia, un probiotico con sei ceppi di Lactobacillus e Bifidobacterium è risultato sicuro e ha ridotto alcune citochine infiammatorie, ma non l'IFN-gamma. Popolazione: 52 pazienti con tumore del colon-retto dopo chirurgia (n=52) · Tipo: RCT umano, doppio cieco, controllato con placebo · Esito: Sicurezza e citochine infiammatorie (IL-6, IL-17A, IL-22 ecc.) · Direzione: beneficio · Limiti o rischi: Esito di marcatori, non clinico; campione piccolo; registrazione retrospettiva (NCT03782428 riportato nell'abstract). · Seconda rilettura: Il codice NCT03782428 e la «registrazione retrospettiva» non compaiono nell'abstract. Per indicazione di Roberto i trial con codice NCT non devono comparire nella sezione."
+      },
+      {
+       "tipo": "PMID",
+       "id": "41379184",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "EFFICACY OF PROBIOTICS IN PREVENTING CHEMOTHERAPY-INDUCED DIARRHEA IN GASTROINTESTINAL CANCER PATIENTS.",
+       "anno": 2025,
+       "nota": "In pazienti oncologici con diarrea da chemioterapia (tumori gastrointestinali), un probiotico non ha dato una riduzione statisticamente significativa rispetto al placebo. Popolazione: Pazienti con tumore gastrointestinale in chemioterapia · Tipo: RCT umano, controllato con placebo · Esito: Episodi di diarrea nei 90 giorni (8 nel gruppo probiotico, 9 nel placebo; P=0.639) · Direzione: nessun effetto · Limiti o rischi: Numerosità non riportata nell'abstract letto; nessuna infezione da ceppi probiotici rilevata nello studio. · Seconda rilettura: La nota dice «numerosità non riportata nell'abstract», ma l'abstract riporta 28 pazienti randomizzati 1:1."
+      }
+     ]
+    },
+    {
+     "nome": "Probiotici in pazienti fragili o immunodepressi: rischi",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27081478",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Probiotics in critically ill children.",
+       "anno": 2016,
+       "nota": "I probiotici possono raramente causare batteriemia, fungemia e sepsi, soprattutto in pazienti gravi o immunocompromessi. Popolazione: Bambini in terapia intensiva; non pazienti oncologici specificamente · Tipo: Revisione (rivista da esperti) · Esito: Sicurezza: batteriemia, fungemia, sepsi · Direzione: danno · Limiti o rischi: Evento raro; dati su bambini in terapia intensiva, non su pazienti oncologici; l'autore riconosce che l'uso di routine non è supportato. · Verifica: Il rischio è dichiarato in una revisione, non in uno studio sui pazienti oncologici."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34946221",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Probiotics: Should All Patients Take Them?",
+       "anno": 2021,
+       "nota": "Sono documentati casi di sepsi, batteriemia, endocardite, fungemia causati da ceppi probiotici, soprattutto in pazienti ad alto rischio. Popolazione: Pazienti gravi e ospedalizzati; non specifica oncologici · Tipo: Revisione · Esito: Infezioni da ceppi probiotici · Direzione: danno · Limiti o rischi: Revisione narrativa; casi descritti, non frequenza stimata nell'abstract. · Verifica: Rischio reale ma non quantificato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37544356",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Probiotic-related Clostridium butyricum bacteremia: a case report and literature review.",
+       "anno": 2023,
+       "nota": "Sono descritti tre casi di batteriemia da Clostridium butyricum associati all'assunzione di probiotici; nella revisione della letteratura del gruppo, nove casi su undici di batteriemia da C. butyricum erano legati ai probiotici. Popolazione: Tre casi clinici; pazienti con instabilità clinica (n=3) · Tipo: Case report e revisione della letteratura · Esito: Batteriemia da Clostridium butyricum · Direzione: danno · Limiti o rischi: Tre casi e una revisione: non stimano la frequenza; il dato su 'nove casi su undici' è nell'abstract ma non è verificato su testo completo. · Verifica: Rilevante per CBM588 (Clostridium butyricum), usato nel voce su chirurgia colorettale: il rischio va considerato."
+      }
+     ]
+    },
+    {
+     "nome": "Antibiotici e esiti dell'immunoterapia",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31513236",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association of Prior Antibiotic Treatment With Survival and Response to Immune Checkpoint Inhibitor Therapy in Patients With Cancer.",
+       "anno": 2019,
+       "nota": "In una coorte prospettica multicentrica di pazienti oncologici, gli antibiotici assunti prima dell'inizio dell'inibitore dei checkpoint si associano a esiti peggiori; quelli assunti durante la terapia no. Popolazione: 196 pazienti oncologici trattati con ICI nella pratica clinica (n=196) · Tipo: Coorte prospettica multicentrica umana · Esito: Sopravvivenza globale e risposta all'ICI · Direzione: danno · Limiti o rischi: Limitato dalla numerosità, dall'area geografica e dall'assenza di analisi del microbiota (dichiarato dagli autori)."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40507352",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impaired Overall Survival of Melanoma Patients Due to Antibiotic Use Prior to Immune Checkpoint Inhibitor Therapy: Systematic Review and Meta-Analysis.",
+       "anno": 2025,
+       "nota": "Una metanalisi di sette coorti retrospettive di melanoma (5213 pazienti) indica che l'uso di antibiotici prima dell'inibitore dei checkpoint si associa a un aumento di mortalità del 26-55%. Popolazione: Pazienti con melanoma cutaneo trattati con ICI (7 coorti, n=5213) (n=5213) · Tipo: Revisione sistematica e metanalisi di coorti retrospettive · Esito: Sopravvivenza globale · Direzione: danno · Limiti o rischi: Coorti retrospettive: associazione, non causa; non distingue sempre il tipo di antibiotico nell'abstract."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31694714",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Antibiotic therapy and outcome from immune-checkpoint inhibitors.",
+       "anno": 2019,
+       "nota": "La revisione dei meccanismi sostiene che gli antibiotici ad ampio spettro potrebbero ridurre la risposta all'inibitore dei checkpoint tramite la perturbazione del microbiota, ma il meccanismo non è dimostrato. Popolazione: Pazienti oncologici trattati con ICI (sintesi) · Tipo: Revisione · Esito: Risposta e sopravvivenza (sintesi di studi) · Direzione: danno · Limiti o rischi: Revisione: meccanismo ipotetico; gli autori chiedono studi prospettici."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40478177",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Combination therapy with levofloxacin and the probiotic Clostridium butyricum MIYAIRI 588 enhances immune checkpoint inhibitor efficacy.",
+       "anno": 2025,
+       "nota": "Nei topi con tumore del colon (CT26), la combinazione di levofloxacina e del probiotico CBM588 migliora l'effetto dell'anti-PD-1, mentre un cocktail di antibiotici ad ampio spettro riduce l'effetto antitumorale; la stessa combinazione peggiora una colite sperimentale. Popolazione: Topi BALB/c con tumore CT26 · Tipo: Studio sperimentale animale (topi) · Esito: Efficacia anti-PD-1; sopravvivenza dei topi; colite (DSS) · Direzione: incerto · Limiti o rischi: Solo animale; la combinazione peggiora la colite sperimentale; non è un dato sull'uomo."
+      },
+      {
+       "tipo": "PMID",
+       "id": "42458796",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Antibiotic Use and Immune Checkpoint Inhibition in Head and Neck Squamous Cell Carcinoma.",
+       "anno": 2026,
+       "nota": "In pazienti con carcinoma a cellule squamose della testa e del collo trattati con inibitori dei checkpoint, l'esposizione agli antibiotici si associa a una sopravvivenza globale più breve. Popolazione: 316 pazienti con carcinoma squamoso della testa e del collo ricorrente o metastatico (n=316) · Tipo: Studio retrospettivo umano · Esito: Sopravvivenza globale (HR 1.53, IC 95% 1.15-2.04) · Direzione: danno · Limiti o rischi: Retrospettivo; l'uso di antibiotici è confuso con altri fattori (performance status, PD-L1, sito); autori chiedono studi meccanicistici. · Seconda rilettura: L'abstract non dice che l'esposizione agli antibiotici è «confusa» con performance status, PD-L1 e sito: dice che nell'analisi multivariata sono fattori indipendenti il sito orale, ECOG 2-4, PD-L1 CPS<1 e il numero di classi di antibiotici. L'esposizione in sé non compare tra i fattori indipendenti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "40875069",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Impact of antibiotic use on survival in patients with advanced non-small cell lung cancer treated with immune checkpoint inhibitor and chemotherapy.",
+       "anno": 2025,
+       "nota": "In una coorte multicentrica retrospettiva di NSCLC avanzato trattato con inibitore dei checkpoint più chemioterapia, l'uso di antibiotici si associa a PFS e OS più brevi; l'effetto non è stato osservato nei pazienti che assumevano probiotici, ma la differenza tra gruppi non è significativa. Popolazione: Pazienti con NSCLC avanzato trattati con ICI più chemioterapia · Tipo: Studio multicentrico retrospettivo umano · Esito: PFS mediana 7.1 vs 8.4 mesi; OS mediana 18.0 vs 23.8 mesi (con antibiotici vs senza) · Direzione: danno · Limiti o rischi: Retrospettivo; l'effetto 'attenuato dai probiotici' ha p non significativi (PFS p=0.355; OS p=0.179) nell'abstract. · Verifica: La parte sui probiotici non è statisticamente significativa: non è una prova che i probiotici proteggano."
+      }
+     ]
+    },
+    {
+     "nome": "Recupero, fatica correlata al cancro, esercizio fisico",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "23152233",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise for the management of cancer-related fatigue in adults.",
+       "anno": 2012,
+       "nota": "Per la fatica correlata al cancro, l'esercizio aerobico è considerato utile durante e dopo la terapia, soprattutto nei tumori solidi; per altri tipi di esercizio le prove sono insufficienti. Popolazione: Adulti con cancro durante o dopo la terapia (n=4068) · Tipo: Revisione Cochrane con metanalisi di RCT · Esito: Fatica correlata al cancro · Direzione: beneficio · Limiti o rischi: Revisione aggiornata al 2011 (dato meno recente); beneficio meno chiaro nei tumori ematologici."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39643115",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of exercise for patients with advanced lung cancer and cancer-related fatigue: A systematic review and meta-analysis.",
+       "anno": 2025,
+       "nota": "In pazienti con tumore del polmone avanzato, l'esercizio riduce la fatica correlata al cancro, ma non ha effetto significativo su sonno, ansia o depressione; la qualità delle prove è bassa. Popolazione: Adulti con tumore del polmone avanzato · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Fatica correlata al cancro; sonno, ansia, depressione · Direzione: beneficio · Limiti o rischi: Qualità delle prove bassa (GRADE, dichiarata); rischio di bias moderato; pochi studi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "28253393",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Comparison of Pharmaceutical, Psychological, and Exercise Treatments for Cancer-Related Fatigue: A Meta-analysis.",
+       "anno": 2017,
+       "nota": "Una metanalisi di RCT in pazienti oncologici indica che esercizio fisico e interventi psicologici riducono la fatica correlata al cancro durante e dopo la terapia, con effetti maggiori dei farmaci disponibili. Popolazione: Adulti con cancro · Tipo: Metanalisi di RCT · Esito: Fatica correlata al cancro (effetto medio ponderato) · Direzione: beneficio · Limiti o rischi: Eterogeneità degli studi; gli autori suggeriscono l'esercizio come prima scelta, ma non è una indicazione di cura. · Seconda rilettura: «Gli autori suggeriscono l'esercizio come prima scelta» non compare nell'abstract, che dice solo che esercizio e interventi psicologici sono efficaci e migliori dei farmaci."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38754041",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Management of Fatigue in Adult Survivors of Cancer: ASCO-Society for Integrative Oncology Guideline Update.",
+       "anno": 2024,
+       "nota": "Le linee guida ASCO-SIO sulla fatica in sopravvissuti al cancro raccomandano esercizio, terapia cognitivo-comportamentale e mindfulness; yoga, agopressione e moxibustione 'possono anche essere raccomandate'. Popolazione: Sopravvissuti al cancro (n=113) · Tipo: Linea guida con revisione sistematica di 113 RCT · Esito: Fatica correlata al cancro · Direzione: beneficio · Limiti o rischi: Linea guida con prove eterogenee; per molte terapie integrative l'evidenza è insufficiente (dichiarato dagli autori). · Seconda rilettura: I 113 sono gli RCT della revisione sistematica, non i pazienti: la voce «Popolazione: sopravvissuti (n=113)» è errata."
+      },
+      {
+       "tipo": "PMID",
+       "id": "37696693",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of exercise training on cancer patients undergoing neoadjuvant treatment: A systematic review.",
+       "anno": 2023,
+       "nota": "In pazienti oncologici sottoposti a terapia neoadiuvante, l'esercizio migliora la forma fisica, la forza e la qualità della vita, ma le prove su fatica e sonno sono scarse. Popolazione: Pazienti oncologici in trattamento neoadiuvante · Tipo: Revisione sistematica (RCT e studi pre-post) · Esito: Capacità cardiorespiratoria, forza, composizione corporea, qualità di vita; fatica e sonno · Direzione: incerto · Limiti o rischi: Scarsità di RCT; molti studi senza confronto tra gruppi (dichiarato). · Seconda rilettura: Il limite «molti studi senza confronto tra gruppi» non è nell'abstract (che parla di RCT, quasi-sperimentali e pre-post). Il dato su fatica e sonno è riportato correttamente come scarso."
+      }
+     ]
+    },
+    {
+     "nome": "Sovrallenamento, riposo e sonno",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39080238",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Influence of Regular Physical Activity on Sleep.",
+       "anno": 2024,
+       "nota": "L'attività fisica regolare si associa a un sonno migliore nelle persone sane; nei pazienti oncologici le prove sono insufficienti, tranne che per le pazienti con tumore della mammella. Le prove sul sonno durante periodi di sovrallenamento negli atleti sono insufficienti per concludere. Popolazione: Adulti sani e vari gruppi clinici (tra cui sopravvissute al tumore della mammella) · Tipo: Capitolo di revisione · Esito: Qualità del sonno · Direzione: incerto · Limiti o rischi: Prove insufficienti per la maggior parte dei tumori; sovrallenamento trattato solo come lacuna."
+      },
+      {
+       "tipo": "PMID",
+       "id": "39871014",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Physiology and Pathophysiology of Marathon Running: A narrative Review.",
+       "anno": 2025,
+       "nota": "Una revisione narrativa sulla maratona riferisce che, subito dopo la gara, si osservano immunosoppressione transitoria e alterazioni ormonali che di solito si normalizzano entro una settimana; per il sovrallenamento in senso stretto non viene riportato un dato su pazienti oncologici. Popolazione: Maratoneti sani (non pazienti oncologici) · Tipo: Revisione narrativa · Esito: Effetti acuti su organi e sistemi (immunità, ormoni, sonno) · Direzione: incerto · Limiti o rischi: Popolazione sana; revisione narrativa; la riduzione del rischio di alcuni tumori è riportata come dato generale, non su pazienti. · Verifica: Non tratta il sovrallenamento in pazienti oncologici: dato indiretto."
+      }
+     ]
+    },
+    {
+     "nome": "Massaggio, yoga, tai chi in oncologia",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37417622",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Massage therapy can effectively relieve cancer pain: A meta-analysis.",
+       "anno": 2023,
+       "nota": "Una metanalisi di RCT (13 studi, circa 1000 pazienti) indica che il massaggio riduce il dolore da cancro; l'effetto è stato riportato in ematologia, mammella e apparato digerente. Popolazione: Pazienti oncologici con dolore da cancro (n=1000) · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Dolore da cancro · Direzione: beneficio · Limiti o rischi: Studi con qualità variabile (il rischio di bias non è riportato nell'abstract); sicurezza descritta come priva di eventi avversi nei 4 studi che li riportavano."
+      },
+      {
+       "tipo": "PMID",
+       "id": "32803533",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Manual lymphatic drainage treatment for lymphedema: a systematic review of the literature.",
+       "anno": 2021,
+       "nota": "Nel linfedema correlato al tumore, il drenaggio linfatico manuale (una forma di massaggio) ha risultati contrastanti; una revisione sistematica chiede altri studi. Popolazione: Persone a rischio di linfedema o con linfedema (in maggioranza donne con tumore della mammella) (n=869) · Tipo: Revisione sistematica · Esito: Volume del linfedema · Direzione: incerto · Limiti o rischi: Studi con limiti metodologici (dichiarato); risultati contrastanti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "30955106",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Qigong or Tai Chi in Cancer Care: an Updated Systematic Review and Meta-analysis.",
+       "anno": 2019,
+       "nota": "Una metanalisi su qigong e tai chi in sopravvissuti al cancro riporta effetti significativi su fatica e qualità del sonno; per ansia, stress, depressione e qualità di vita i risultati non sono significativi. Popolazione: Sopravvissuti al cancro · Tipo: Revisione sistematica e metanalisi · Esito: Fatica, sonno, ansia, stress, depressione, qualità di vita · Direzione: beneficio · Limiti o rischi: Gli autori chiedono più studi con follow-up più lungo e controlli più attivi."
+      },
+      {
+       "tipo": "PMID",
+       "id": "34952171",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Psychological and Non-Pharmacologic Treatments for Pain in Cancer Patients: A Systematic Review and Meta-Analysis.",
+       "anno": 2022,
+       "nota": "Una metanalisi di interventi psicologici e non farmacologici per il dolore in oncologia trova effetti moderati nel complesso, ma lo yoga non ha mostrato effetti positivi sul dolore. Popolazione: Pazienti oncologici con dolore · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Dolore da cancro · Direzione: nessun effetto · Limiti o rischi: Pochi studi per alcune categorie (k=5 al follow-up); risultati non del tutto coerenti (dichiarato dagli autori)."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38060250",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effectiveness of Aerobic Exercise and Tai Chi Interventions on Sleep Quality in Patients With Advanced Lung Cancer: A Randomized Clinical Trial.",
+       "anno": 2024,
+       "nota": "In pazienti con tumore del polmone avanzato, il tai chi ha migliorato la qualità del sonno rispetto al gruppo di controllo, più dell'esercizio aerobico; l'abstract riporta anche un effetto sulla sopravvivenza che va verificato nel testo completo. Popolazione: 226 pazienti con tumore del polmone avanzato (Hong Kong) (n=226) · Tipo: RCT umano, valutatore in cieco · Esito: Qualità del sonno (primario); tono circadiano, stress psicologico, funzione fisica, sopravvivenza (secondari) · Direzione: beneficio · Limiti o rischi: Singolo paese; sopravvivenza non verificata nel testo completo; numerosità per gruppo ridotta. · Seconda rilettura: «Più dell'esercizio aerobico» non è un confronto diretto nell'abstract: entrambi i gruppi migliorano rispetto al controllo; l'effetto del tai chi è numericamente maggiore (T1: −4,21 vs −2,72), ma senza test diretto riportato."
+      },
+      {
+       "tipo": "PMID",
+       "id": "28501804",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Exercise and other non-pharmaceutical interventions for cancer-related fatigue in patients during or after cancer treatment: a systematic review incorporating an indirect-comparisons meta-analysis.",
+       "anno": 2018,
+       "nota": "Lo yoga ha un effetto moderato sulla fatica correlata al cancro in una rete di confronti (l'intervallo di confidenza tocca lo zero durante il trattamento); per il dolore, lo yoga non ha mostrato effetti positivi. Popolazione: Pazienti oncologici durante o dopo la terapia · Tipo: Revisione sistematica con metanalisi a confronti indiretti · Esito: Fatica correlata al cancro (SMD) · Direzione: beneficio · Limiti o rischi: Confronti indiretti: meno affidabili dei diretti; rischio di bias valutato con PEDro. · Verifica: Per lo yoga sulla fatica l'intervallo di confidenza tocca lo zero; sul dolore vedi voce successiva (34952171). · Seconda rilettura: La frase sul dolore («lo yoga non ha mostrato effetti positivi») non è in questo abstract: appartiene alla voce 34952171. Questa voce riguarda la fatica correlata al cancro."
+      }
+     ]
+    },
+    {
+     "nome": "Cessazione del fumo ed esiti nel cancro",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37145597",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Prediagnosis Smoking Cessation and Overall Survival Among Patients With Non-Small Cell Lung Cancer.",
+       "anno": 2023,
+       "nota": "In pazienti con tumore polmonare non a piccole cellule, smettere di fumare prima della diagnosi si associa a una minore mortalità dopo la diagnosi; fumare dopo la diagnosi si associa a una mortalità più alta. Popolazione: 5594 pazienti con NSCLC (Boston Lung Cancer Survival Cohort) (n=5594) · Tipo: Studio di coorte umano · Esito: Sopravvivenza globale dopo la diagnosi (ex fumatori HR 1.26; fumatori attuali HR 1.68 rispetto ai non fumatori) · Direzione: beneficio · Limiti o rischi: Osservazionale: il fumo è autoriferito e può essere confuso con altri fattori; l'associazione col tempo dalla cessazione è riportata come HR 0.96 per log2 anni."
+      },
+      {
+       "tipo": "PMID",
+       "id": "38462148",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impact of smoking cessation duration on lung cancer mortality: A systematic review and meta-analysis.",
+       "anno": 2024,
+       "nota": "Una metanalisi di 24 studi (circa 970000 persone) associa smettere di fumare prima e per più tempo a una minore mortalità per tumore del polmone; per chi smette al momento della diagnosi, i rapporti di sopravvivenza globale a 1-5 anni riportati (RR 0.80-0.93) indicano un effetto più piccolo e meno costante. Popolazione: Persone che hanno smesso di fumare; alcuni già con diagnosi di tumore al momento della cessazione (n=969560) · Tipo: Revisione sistematica e metanalisi di studi osservazionali · Esito: Mortalità per tumore del polmone (RR per durata della cessazione); sopravvivenza globale a 1, 2, 3, 5 anni per chi smette alla diagnosi (RR 0.80, 0.89, 0.93, 0.85) · Direzione: beneficio · Limiti o rischi: Studi osservazionali; eterogeneità tra popolazioni; per la sopravvivenza dopo la diagnosi gli effetti sono più piccoli e meno costanti."
+      },
+      {
+       "tipo": "PMID",
+       "id": "31693173",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Prediagnosis and postdiagnosis smoking and survival following diagnosis with ovarian cancer.",
+       "anno": 2020,
+       "nota": "In donne con tumore ovarico stadio I-III, fumare prima e dopo la diagnosi si associa a una mortalità più alta; chi ha continuato a fumare dopo la diagnosi ha circa il 40% di mortalità in più rispetto ai non fumatori. Popolazione: 1279 donne con tumore ovarico epiteliale invasivo stadio I-III (n=1279) · Tipo: Due coorti prospettiche umane (Nurses' Health Study e NHSII) · Esito: Mortalità specifica per tumore ovarico (HR per fumo prima e dopo la diagnosi) · Direzione: danno · Limiti o rischi: Coorti osservazionali; il fumo è autoriferito; fumo post-diagnosi riportato in un sottogruppo con mediana di 11 mesi dalla diagnosi."
+      }
+     ]
+    }
+   ],
+   "lacune": [
+    "3. Miochine/mioline e cancro: prove umane su pazienti oncologici (irisina o IL-6 muscolare misurate in pazienti con cancro, con esito clinico) NON TROVATE con le query provate (myokine AND cancer AND exercise). Presenti solo revisioni e studi animali o indiretti, riportati come PARZIALE.",
+    "1 - Dieta mediterranea: nessun RCT con esito di sopravvivenza in pazienti con cancro trovato tra i risultati; le prove sono revisioni o coorti sulla popolazione generale.",
+    "2 - Perdita di peso e sopravvivenza nel cancro della mammella: non ci sono ancora risultati di trial completati; il trial BWEL è in corso.",
+    "3 - Digiuno e sopravvivenza: nessun RCT umano con esiti di sopravvivenza trovato.",
+    "4 - Dieta chetogenica e sopravvivenza: nessun RCT con gruppo di confronto e sopravvivenza come esito primario; solo studi di fase 1 e RCT piccoli su marcatori.",
+    "5 - Linea guida ESPEN oncologica sulle proteine: NON TROVATA. Trovate solo linee guida ESPEN sulla chirurgia.",
+    "6 - Vitamina D: nessun RCT con sopravvivenza come esito primario in pazienti oncologici; i dati sono su popolazione generale (mortalità per cancro) e su esiti intermedi (pCR).",
+    "7 - Omega-3: nessun RCT in pazienti oncologici con esiti clinici di sopravvivenza trovato; i trial principali riguardano la popolazione generale.",
+    "8 - Antiossidanti in chemioterapia: nessun RCT primario con esito di sopravvivenza trovato; solo revisioni e opinioni. Anomalia: la scoping review PMID 39717397 raccomanda di sconsigliarli, non coerente con il suo risultato sintetico.",
+    "9 - Alcol nei sopravvissuti: query eseguita, risultati specifici sull'alcolo non letti; nessuna voce inclusa.",
+    "4 - Sopravvivenza nel cancro avanzato con ritmo riposo-attività: nessuno studio trovato che la misuri direttamente. Trovati solo studi su tumori misti (UK Biobank, NHANES) e uno su NSCLC avanzato con esito di sintomi.",
+    "6 - Forest bathing / shinrin-yoku in pazienti oncologici: nessun RCT o coorte trovato. Le prove su pazienti sono una scoping review (36767741), una rassegna narrativa (25160991) e un'associazione con il verde in sopravvissuti (41803118).",
+    "7 - Interventi di riduzione dello stress (mindfulness) con esiti di sopravvivenza o progressione: non trovati. Gli RCT trovati misurano solo esiti psicologici (35457366).",
+    "1 - Grounding/earthing e cancro: nessuno studio su pazienti oncologici o su rischio di cancro. Le query hanno dato solo un editoriale non pertinente e revisioni o piccoli studi non oncologici. Dato non disponibile.",
+    "1 - Grounding/earthing su sonno, dolore e infiammazione: solo revisioni non sistematiche e piccoli RCT su persone sane o massaggiatori. Prove deboli e di bassa qualità; nessun RCT su pazienti oncologici trovato.",
+    "5b - Sovrallenamento in pazienti oncologici: nessuna prova trovata; la query 'overtraining AND cancer' ha restituito solo lavori non pertinenti. Solo indirettamente coperto da 39871014 e 39080238.",
+    "3b - Probiotici in immunodepressi con cancro: rischi trovati solo in revisioni e case report (non in RCT oncologici). Non si può quantificare la frequenza di batteriemia in questa popolazione.",
+    "4 - Antibiotici e risposta all'immunoterapia: le prove sono quasi tutte retrospettive; nessuno studio randomizzato trovato con le query eseguite."
+   ]
+  }
+ ],
+ "modello_didattico": {
+  "titolo": "Modello a comparti (stock-and-flow) della resistenza adattiva",
+  "avviso": "SOLO DIDATTICO. È una metafora formalizzata da Gemini (il cancro come essere vivente sul pianeta): non descrive pazienti, non è stato confrontato con dati reali e i valori numerici del codice sono inventati per l'esempio. Non è una prova scientifica e non va letto come tale.",
+  "origine": "Conversazione con Gemini: equazioni e codice riportati come sono, senza modifiche.",
+  "comparti": [
+   {
+    "simbolo": "S_t",
+    "nome": "Substrato rigenerativo",
+    "unita": "unità di capacità",
+    "ruolo": "Risorsa/suolo/ecosistema; rigenera e sostiene il flusso"
+   },
+   {
+    "simbolo": "D_t",
+    "nome": "Debito differito",
+    "unita": "unità di ripristino",
+    "ruolo": "Manutenzione rimandata, passività non contabilizzate"
+   },
+   {
+    "simbolo": "C_{t,i}",
+    "nome": "Massa clonale $i$",
+    "unita": "capacità estrattiva",
+    "ruolo": "Sub-sistema $i$ (es. filiera ad alta intensità, polo agile)"
+   },
+   {
+    "simbolo": "R_{t,i} \\in [0,1]",
+    "nome": "Resistenza adattiva $i$",
+    "unita": "adimensionale",
+    "ruolo": "Grado di immunità a tasse, standard o vincoli tecnologici"
+   },
+   {
+    "simbolo": "I_t",
+    "nome": "Infrastruttura di ciclo chiuso",
+    "unita": "capacità di recupero",
+    "ruolo": "Reti di riuso, rigenerazione e sostituzione reale"
+   },
+   {
+    "simbolo": "P_t",
+    "nome": "Pressione di contenimento",
+    "unita": "intensità (0–1+)",
+    "ruolo": "Leva combinata (prezzo/regola/standard) applicata al sistema"
+   }
+  ],
+  "equazioni_latex": [
+   "S_{t+1} = S_t + r S_t \\left(1 - \\frac{S_t}{K}\\right) - E_t - \\gamma_D D_t + \\phi_I I_t",
+   "D_{t+1} = (1 - \\delta_D) D_t + \\alpha_D E_t (1 - \\tau_t) - \\beta_D \\text{Garanzie}_t",
+   "E_t = \\sum_{i=1}^{N} C_{t,i} \\, u_{t,i} \\, \\Phi(S_t, I_t)",
+   "P_{\\text{eff}, t, i} = P_t \\cdot \\left(1 - \\sigma\\big(R_{t,i} - \\theta_{\\text{res}, i}\\big)\\right), \\quad \\sigma(x) = \\frac{1}{1 + e^{-k x}}",
+   "C_{t+1, i} = C_{t, i} \\cdot \\Big(1 + \\lambda_i \\big(\\pi_{t,i} - \\kappa_i P_{\\text{eff}, t, i}\\big) - \\mu_{\\text{shock}, t, i}\\Big) + M_{t, i}",
+   "R_{t+1, i} = \\text{clip}_{[0,1]}\\Big(R_{t,i} + \\alpha_R \\, P_t (1 - P_{\\text{eff}, t, i}) \\, \\mathbb{I}(P_t > \\theta_{\\text{ind}, i}) - \\delta_R R_{t,i}\\Big)"
+  ],
+  "codice_python": "import numpy as np\n\ndef simula(steps=200, P_base=0.35, tetto_E=None, cap_I=0.05):\n    S, D, I = 80.0, 10.0, 5.0\n    C = np.array([30.0, 15.0])       # [polo estrattivo, unità agile]\n    R = np.array([0.15, 0.25])       # resistenza iniziale\n    theta_res = np.array([0.45, 0.35])\n    theta_ind = 0.20\n\n    hist = []\n    for _ in range(steps):\n        # Pressione efficace con soglia sigmoide\n        sigma = 1.0 / (1.0 + np.exp(-8.0 * (R - theta_res)))\n        P_eff = P_base * (1.0 - sigma)\n\n        # Estrazione con eventuale tetto fisico\n        E_raw = np.sum(C * 0.4) * (S / 100.0)\n        E = min(E_raw, tetto_E) if tetto_E is not None else E_raw\n\n        # Aggiornamento comparti\n        S = max(0.0, S + 0.08 * S * (1.0 - S / 100.0) - E - 0.05 * D + 0.2 * I)\n        D = max(0.0, 0.95 * D + 0.15 * E)\n        I = max(0.0, 0.98 * I + cap_I * P_base * 10.0)\n\n        # Selezione clonale e resistenza (dosaggio sub-letale alimenta R)\n        pi = 0.12 * (S / 100.0)\n        C = np.maximum(0.1, C * (1.0 + 0.4 * (pi - 0.25 * P_eff)))\n        ind = 1.0 if P_base > theta_ind else 0.0\n        R = np.clip(R + 0.03 * P_base * (1.0 - P_eff) * ind - 0.015 * R, 0.0, 1.0)\n\n        hist.append((S, D, I, C.sum(), R.mean()))\n    return np.array(hist)"
+ },
+ "trial": [
+  {
+   "farmaco_id": "propranolol",
+   "titolo_registro": "Propranolol With Tislelizumab Plus GC in Neoadjuvant Bladder UC",
+   "stato": "arruolamento su invito",
+   "fase": "1",
+   "condizioni": [
+    "Bladder Urothelial Carcinoma",
+    "Lymph Node Metastasis"
+   ],
+   "esiti_primari": [
+    "Incidence of Dose-Limiting Toxicities (DLTs)"
+   ],
+   "sponsor": "Sun Yat-Sen Memorial Hospital of Sun Yat-Sen University",
+   "ultimo_aggiornamento": "2026-04-22",
+   "confronto_con_gemini": "Gemini scriveva «attivo» e come esito «valutazione clinica neoadiuvante»: il registro dice «arruolamento su invito», fase 1, esito primario = tossicità limitante la dose.",
+   "fonti": [
+    {
+     "tipo": "NCT",
+     "id": "NCT07353294",
+     "verificata": true,
+     "esito": "confermata",
+     "nota": "Rilette su ClinicalTrials.gov il 2026-12-20: esiste ed è su questo tema; i dettagli qui sopra sono quelli del registro."
+    }
+   ]
+  },
+  {
+   "farmaco_id": "propranolol",
+   "titolo_registro": "Naltrexone and Propranolol Combined With Immunotherapy",
+   "stato": "in arruolamento",
+   "fase": "1",
+   "condizioni": [
+    "Advanced Melanoma"
+   ],
+   "esiti_primari": [
+    "Safety as assessed by Common Terminology Criteria for Adverse Events (CTCAE) v5.0",
+    "Dose-limiting toxicity of naltrexone in combination with propranolol and ipilimumab plus nivolumab",
+    "Recommended phase 2 dose of naltrexone in combination with propranolol and ipilimumab plus nivolumab"
+   ],
+   "sponsor": "Sarah Weiss",
+   "ultimo_aggiornamento": "2025-09-18",
+   "confronto_con_gemini": "Gemini scriveva «aggiornato nov 2026»: l'ultimo aggiornamento nel registro è del 2025-09-18. Fase 1.",
+   "fonti": [
+    {
+     "tipo": "NCT",
+     "id": "NCT05968690",
+     "verificata": true,
+     "esito": "confermata",
+     "nota": "Rilette su ClinicalTrials.gov il 2026-12-20: esiste ed è su questo tema; i dettagli qui sopra sono quelli del registro."
+    }
+   ]
+  },
+  {
+   "farmaco_id": "propranolol",
+   "titolo_registro": "Immune Checkpoint Inhibitors With or Without Propranolol Hydrochloride In Patients With Urothelial Carcinoma",
+   "stato": "attivo, non in arruolamento",
+   "fase": "2",
+   "condizioni": [
+    "Locally Advanced Bladder Urothelial Carcinoma",
+    "Locally Advanced Renal Pelvis Urothelial Carcinoma",
+    "Locally Advanced Ureter Urothelial Carcinoma"
+   ],
+   "esiti_primari": [
+    "Incidence of adverse events"
+   ],
+   "sponsor": "Emory University",
+   "ultimo_aggiornamento": "2026-02-19",
+   "confronto_con_gemini": "Gemini scriveva «chiusura dic 2026»: il registro indica fine primaria stimata 2025-10-15 e stato «attivo, non in arruolamento». Fase 2; esito primario = eventi avversi.",
+   "fonti": [
+    {
+     "tipo": "NCT",
+     "id": "NCT04848519",
+     "verificata": true,
+     "esito": "confermata",
+     "nota": "Rilette su ClinicalTrials.gov il 2026-12-20: esiste ed è su questo tema; i dettagli qui sopra sono quelli del registro."
+    }
+   ]
+  },
+  {
+   "farmaco_id": "propranolol",
+   "titolo_registro": "Ph2, Study to Assess the Safety and Efficacy of GPC 100 and Propranolol With and Without G-CSF for the Mobilization of Stem Cells in Patients With Multiple Myeloma Undergoing Autologous Stem Cell Transplant",
+   "stato": "concluso",
+   "fase": "2",
+   "condizioni": [
+    "Multiple Myeloma"
+   ],
+   "esiti_primari": [
+    "Proportion of Participants That Achieve >=2 x 10^6 CD34+ Cells/kg in 2 Leukapheresis Sessions"
+   ],
+   "sponsor": "GPCR Therapeutics, Inc.",
+   "ultimo_aggiornamento": "2026-11-19",
+   "confronto_con_gemini": "Gemini scriveva «fase II randomizzata, sicurezza ed efficacia»: il registro dice fase 2, stato concluso; l'esito primario è la raccolta di cellule staminali CD34+ (≥2×10^6/kg in due sedute), in mieloma multiplo.",
+   "fonti": [
+    {
+     "tipo": "NCT",
+     "id": "NCT05561751",
+     "verificata": true,
+     "esito": "confermata",
+     "nota": "Rilette su ClinicalTrials.gov il 2026-12-20: esiste ed è su questo tema; i dettagli qui sopra sono quelli del registro."
+    }
+   ]
+  },
+  {
+   "farmaco_id": "mebendazole",
+   "titolo_registro": "Mebendazole in Newly Diagnosed High-Grade Glioma Patients Receiving Temozolomide",
+   "stato": "concluso",
+   "fase": "1",
+   "condizioni": [
+    "Newly Diagnosed High-Grade Glioma"
+   ],
+   "esiti_primari": [
+    "maximum tolerated dose (MTD) of mebendazole"
+   ],
+   "sponsor": "Sidney Kimmel Comprehensive Cancer Center at Johns Hopkins",
+   "ultimo_aggiornamento": "2021-05-07",
+   "confronto_con_gemini": "Fase 1 conclusa; esito primario = dose massima tollerata. Dose, dal registro: compresse masticabili da 500 mg per bocca tre volte al giorno, in cicli di 28 giorni. La dose di Gemini («fino a 200 mg/kg/die») NON è confermata per questo studio: il registro non la riporta (il testo cita «200 mg/day» in un altro contesto, un paziente senza altre cure). Gemini probabilmente l'ha confusa con lo studio pediatrico.",
+   "fonti": [
+    {
+     "tipo": "NCT",
+     "id": "NCT01729260",
+     "verificata": true,
+     "esito": "confermata",
+     "nota": "Rilette su ClinicalTrials.gov il 2026-12-20: esiste ed è su questo tema; i dettagli qui sopra sono quelli del registro."
+    }
+   ]
+  },
+  {
+   "farmaco_id": "mebendazole",
+   "titolo_registro": "A Phase I Study of Mebendazole for the Treatment of Pediatric Gliomas",
+   "stato": "attivo, non in arruolamento",
+   "fase": "1/2",
+   "condizioni": [
+    "Pilomyxoid Astrocytoma",
+    "Pilocytic Astrocytoma",
+    "Glioma, Astrocytic"
+   ],
+   "esiti_primari": [
+    "Maximally tolerated dose of mebendazole in combination with vincristine, carboplatin, and temozolomide",
+    "Maximally tolerated dose of mebendazole in combination with bevacizumab and irinotecan."
+   ],
+   "sponsor": "Julie Krystal",
+   "ultimo_aggiornamento": "2026-08-06",
+   "confronto_con_gemini": "Fase 1/2, gliomi pediatrici, in corso senza arruolamento. Dose, dal registro: aumento a gruppi di tre pazienti da 50 a 100 a 200 mg/kg/die, divisi in due somministrazioni (come scritto nel registro): corrisponde a ciò che diceva Gemini. Bracci: glioma di basso grado (mebendazolo con carboplatino, vincristina, temozolomide) e di alto grado/pontino (con bevacizumab e irinotecan).",
+   "fonti": [
+    {
+     "tipo": "NCT",
+     "id": "NCT01837862",
+     "verificata": true,
+     "esito": "confermata",
+     "nota": "Rilette su ClinicalTrials.gov il 2026-12-20: esiste ed è su questo tema; i dettagli qui sopra sono quelli del registro."
+    }
+   ]
+  }
+ ],
+ "avvertenze": [
+  {
+   "testo": "Lo studio sulla combinazione ivermectina–mebendazolo in 197 pazienti con cancro (Hulscher e coll.) è stato RITIRATO dalla rivista: PubMed riporta la ritrattazione (Anticancer Res 2026 Oct) e due «espressioni di preoccupazione» precedenti. Non è usato come prova. Nota: Gemini lo descriveva come «retrospettivo»; PubMed lo indica come coorte osservazionale prospettica.",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "42203321",
+     "verificata": true,
+     "esito": "confermata",
+     "titolo": "RETRACTED: Real-world Clinical Outcomes of Ivermectin and Mebendazole in Cancer Patients: Results from a Prospective Observational Cohort.",
+     "anno": 2026,
+     "nota": "Riletto su PubMed: articolo ritirato."
+    }
+   ]
+  },
+  {
+   "testo": "Lo «studio AML anziani» (mebendazolo + citarabina a basso dosaggio, ≥70 anni, 50 pazienti, «ClinicalTrials.eu») citato da Gemini non è stato trovato su PubMed né ha un identificativo: resta fuori. Su PubMed esiste solo una ricerca preclinica su leucemia mieloide acuta con mebendazolo e albendazolo (topi, cellule), non sull'uomo.",
+   "fonti": [
+    {
+     "tipo": "PMID",
+     "id": "43093432",
+     "verificata": true,
+     "esito": "confermata",
+     "titolo": "Integrative Transcriptomic Drug Repurposing Identifies Albendazole and Mebendazole as Anti-Leukemic Candidates in Acute Myeloid Leukemia.",
+     "anno": 2026,
+     "nota": "Riletto su PubMed: studio sperimentale (cellule e xenotrapianti nel topo), non clinico."
+    }
+   ]
   }
  ]
 }

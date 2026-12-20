@@ -12,10 +12,10 @@ Aggiornato: 2026-12-20
 - Ogni fonte PMID è stata riletta su PubMed (abstract) in un primo giro da sotto-agenti e, per i punti chiave, da me; una seconda rilettura indipendente è stata fatta sulle frasi scritte nel match. Esito e correzioni: vedi DECISIONI.md.
 - `scripts/referti.py` segna per ogni PMID lo stato del referto in «Revisioni scientifiche» (lettura dell'indice, nessuna modifica a quel repository).
 
-- Sezione «Piano» (prova): quattro pilastri da Gemini, farmaci del PDF per bersaglio, etichette verificato / non verificato.
+- Sezione «Piano»: quattro pilastri da Gemini, farmaci del PDF per bersaglio con etichette verificato / non verificato; 6 trial riletti sul registro; modello didattico dichiarato; M4 con 32 temi e 156 fonti PubMed riletti due volte.
 
 ## Manca
-- Piano: M4 senza contenuti; meccanismi e trial della conversazione non verificati; scegliere se estendere i bersagli cercati per meccanismo.
+- Piano: i meccanismi della conversazione (M1–M3) non sono verificati su fonti; le note di correzione di alcune fonti di M4 non sono state lette; testi completi non letti (solo abstract).
 - Altre patologie: si fanno su richiesta di Roberto.
 - Indirizzo pubblico dei referti di Revisioni scientifiche: «da definire» (compare per ogni PMID).
 - NCT00869206 e NCT00321464 non riletti su ClinicalTrials.gov: non compaiono tra le fonti.

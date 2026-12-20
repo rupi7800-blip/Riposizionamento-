@@ -48,3 +48,10 @@
 - I farmaci sono abbinati dal PDF per sovrapposizione di bersagli (simboli scelti per ogni meccanismo, scritti in `piano.json`); più quelli citati da Gemini. Dove il PDF non ha un bersaglio adatto (evasione immunitaria, selezione clonale, M4) non è stato aggiunto nulla.
 - «Verificato» = il farmaco ha almeno una fonte riletta in un match (calcolato dall'app); «non verificato» altrimenti. Non vuol dire che il farmaco funzioni.
 - Esclusi, su scelta di Roberto («procedi con le tue proposte»): i trial NCT della conversazione (da rileggere su ClinicalTrials.gov), il modello matematico e il codice Python. M4 senza farmaci né contenuti: da scrivere con Roberto.
+
+## 2026-12-20 (Piano: trial, modello didattico, pilastro M4)
+- Scelte di Roberto: controllare e aggiungere i trial; aggiungere il modello matematico dichiarandolo; aggiungere M4 con integrazione, alimentazione, stile di vita, sonno, aria aperta, grounding, esercizio fisico.
+- Trial: riletti su ClinicalTrials.gov (host consentito da Roberto) gli otto codici; esistono tutti. Nella pagina, per ciascuno, che cosa differisce da ciò che diceva Gemini. Dosi di mebendazolo: per NCT01729260 «fino a 200 mg/kg/die» NON è confermata (registro: compresse da 500 mg tre volte al giorno); per NCT01837862 la scala 50–100–200 mg/kg/die è quella del registro. Studio ritirato (PMID 42203321) tenuto come avvertenza, non come prova. Studio AML anziani: non trovato, fuori.
+- Modello a comparti e codice Python: nel sito come «solo didattico», copiati senza modifiche.
+- M4: 32 temi, 156 fonti cercate su PubMed da sotto-agenti Haiku e rilette una seconda volta da altri tre. Le fonti con dettagli non confermati dall'abstract sono «verificata solo in parte» con la nota di rilettura. Escluse: un editoriale senza abstract (39801944) e una scoping review incoerente (39717397). Dove le prove mancano (grounding in pazienti, miochine in pazienti, forest bathing in pazienti…) lo dice la sezione «Cosa non abbiamo trovato».
+- Non sono state lette le note di correzione di alcune pubblicazioni (segnalate nel record PubMed): i verdetti su quelle fonti sono provvisori.

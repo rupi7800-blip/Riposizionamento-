@@ -63,5 +63,9 @@ ok(piano.formato === 'piano-v1' && piano.codice && piano.avviso && piano.origine
 ok(piano.moduli.length === 4 && piano.moduli.every(x => /^M\d$/.test(x.id) && x.nome && x.analogia && x.meccanismi.length && x.leve_ospite.length), 'piano: quattro moduli completi');
 ok(piano.moduli.every(x => x.meccanismi.every(y => y.testo && (y.citati || []).every(c => ids.has(c)))), 'piano: i farmaci citati esistono nella lista');
 ok(piano.moduli.every(x => x.meccanismi.every(y => (y.bersagli_pdf || []).length === 0 || (y.bersagli_pdf || []).some(b => simboli.has(b)))), 'piano: almeno un bersaglio cercato esiste nel PDF per ogni meccanismo');
+const m4 = piano.moduli.find(x => x.id === 'M4');
+ok((m4.temi || []).length > 0 && m4.temi.every(t => t.nome && t.fonti.length && t.fonti.every(fonteOk)), 'piano M4: temi con fonti ben formate');
+ok(m4.temi.every(t => t.fonti.every(s => s.tipo === 'PMID' && /^\d+$/.test(s.id) && s.nota && ['confermata', 'parziale'].includes(s.esito))), 'piano M4: ogni fonte ha PMID, esito e nota');
+ok((piano.trial || []).every(t => ids.has(t.farmaco_id) && t.fonti.every(s => s.tipo === 'NCT' && /^NCT\d{8}$/.test(s.id) && fonteOk(s))), 'piano: trial con codice NCT valido e farmaco esistente');
 console.log(errori ? `\n${errori} errori` : `\nTutto a posto (${m.length} match)`);
 process.exit(errori ? 1 : 0);

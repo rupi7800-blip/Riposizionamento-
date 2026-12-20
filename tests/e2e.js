@@ -40,6 +40,8 @@ const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2
   ok(pg.includes('ONC-SYS-04') && ['M1 ·', 'M2 ·', 'M3 ·', 'M4 ·'].every(t => pg.includes(t)), 'piano: quattro pilastri mostrati');
   ok(pg.includes('verificato') && pg.includes('non verificato') && pg.includes('citato da Gemini'), 'piano: etichette verificato / non verificato e origine Gemini');
   ok(await p.locator('a[href="#/farmaco/propranolol"]').count() >= 1, 'piano: link alla scheda del propranololo');
+  ok(pg.includes('Studi clinici citati') && pg.includes('NCT07353294') && pg.includes('Modello a comparti') && pg.includes('SOLO DIDATTICO'), 'piano: trial dal registro e modello didattico dichiarato');
+  ok(pg.includes('Grounding') && pg.includes('Cosa non abbiamo trovato') && pg.includes('Seconda rilettura'), 'piano: pilastro M4 con temi, lacune e note di rilettura');
   await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/piano.png' });
   await p.goto(base + '#/patologie'); await p.waitForSelector('h1');
   ok((await p.content()).includes('Carcinoma mammario con metastasi ossee'), 'patologie: il match reale è elencato');

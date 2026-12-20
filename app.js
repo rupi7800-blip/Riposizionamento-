@@ -282,7 +282,23 @@ function vistaPiano() {
           mec.nota && h('p', {}, mec.nota),
           (mec.bersagli_pdf || []).length > 0 && h('p', { class: 'tenue' }, 'Bersagli cercati nel PDF: ' + mec.bersagli_pdf.join(', ')),
           l.length ? h('ul', {}, l.map(riga)) : h('p', { class: 'tenue' }, 'Nessun farmaco del PDF abbinato.')); }),
+      ...(mod.temi || []).map(t => h('details', {}, h('summary', {}, `${t.nome} (${t.fonti.length} fonti)`), fonti(t.fonti))),
+      (mod.lacune || []).length ? h('details', {}, h('summary', {}, `Cosa non abbiamo trovato (${mod.lacune.length})`), h('ul', {}, mod.lacune.map(l => h('li', {}, l)))) : null,
       h('p', {}, h('strong', {}, 'Leve dell\u2019ospite: '), mod.leve_ospite.join(', ')))),
+    (piano.avvertenze || []).length ? h('div', { class: 'riquadro avviso' }, h('h2', {}, 'Avvertenze sulle fonti della conversazione'), ...piano.avvertenze.map(a => h('div', {}, h('p', {}, a.testo), fonti(a.fonti)))) : null,
+    (piano.trial || []).length ? h('div', {}, h('h2', {}, 'Studi clinici citati (riletti sul registro)'),
+      h('p', { class: 'tenue' }, 'Dati presi da ClinicalTrials.gov. Il registro dice che lo studio esiste e che cosa prevede: non dice se il farmaco funziona.'),
+      ...piano.trial.map(t => { const f = indice.get(t.farmaco_id); return h('div', { class: 'riquadro' },
+        h('h3', {}, t.titolo_registro), f && h('p', {}, 'Farmaco: ', h('a', { href: '#/farmaco/' + encodeURIComponent(f.id) }, f.farmaco)),
+        h('p', { class: 'tenue' }, `Fase ${t.fase} · ${t.stato} · aggiornato il ${t.ultimo_aggiornamento} · promotore: ${t.sponsor}`),
+        h('p', {}, 'Condizioni: ' + t.condizioni.join('; ')), h('p', {}, 'Esito primario: ' + t.esiti_primari.join(' | ')),
+        t.confronto_con_gemini && h('p', { class: 'tenue' }, 'Rispetto alla conversazione: ' + t.confronto_con_gemini), fonti(t.fonti)); })) : null,
+    piano.modello_didattico ? h('div', { class: 'riquadro' }, h('h2', {}, piano.modello_didattico.titolo),
+      h('div', { class: 'riquadro avviso' }, piano.modello_didattico.avviso), h('p', { class: 'tenue' }, piano.modello_didattico.origine),
+      h('details', {}, h('summary', {}, 'Comparti, equazioni e codice (solo didattico)'),
+        h('ul', {}, piano.modello_didattico.comparti.map(c => h('li', {}, `${c.simbolo} · ${c.nome} (${c.unita}): ${c.ruolo}`))),
+        h('p', { class: 'tenue' }, 'Equazioni (testo LaTeX):'), h('pre', {}, piano.modello_didattico.equazioni_latex.join('\n\n')),
+        h('p', { class: 'tenue' }, 'Codice Python:'), h('pre', {}, piano.modello_didattico.codice_python))) : null,
     h('p', { class: 'tenue' }, 'Sono ipotesi di ricerca da verificare, non indicazioni di cura.'));
 }
 

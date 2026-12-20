@@ -415,6 +415,14 @@
         "stato": "nessuna_anomalia_rilevata",
         "slug": "PMID-19442620"
        }
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT00869206",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Acido zoledronico, metastasi ossee da mammella, prostata o mieloma (registro)",
+       "nota": "Riletto su ClinicalTrials.gov il 2026-12-20: fase 3 conclusa (Alliance), esito primario = percentuale con almeno un evento scheletrico a 2 anni; è il registro dello studio PMID 28030702."
       }
      ],
      "pagine_revisionate": [
@@ -1499,6 +1507,14 @@
         "stato": "non_analizzabile",
         "slug": "PMID-31806543"
        }
+      },
+      {
+       "tipo": "NCT",
+       "id": "NCT00321464",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Denosumab contro acido zoledronico, metastasi ossee da mammella (registro)",
+       "nota": "Letto su ClinicalTrials.gov il 2026-12-20: fase 3 conclusa (Amgen), esito primario = tempo al primo evento scheletrico (non inferiorità)."
       }
      ]
     }
@@ -2726,7 +2742,7 @@
     "I bisfosfonati sono già lo standard nella patologia: non sono riposizionamento. Il denosumab non è nel PDF.",
     "Fonti della piattaforma NON corrispondenti dopo rilettura (non usate come prova): PMID 36658425 (riguarda IACS-010759, non atovaquone); 37473966 (tumore gastrico, non melanoma); 37308430 (tumore dell'esofago, non mammella); 26067033 (aspirina e tumore del polmone, non mammella); 21147688 è uno studio randomizzato di 4 settimane su odanacatib contro acido zoledronico in 43 donne con metastasi ossee (esito: marcatore uNTx, −77% contro −73%), non ciò che le piattaforme attribuiscono; 28526959 riguarda 45 donne ER+ senza metastasi: il tamoxifene riduce DKK-1 del 35% a un anno e la sclerostina non cambia. Le piattaforme collegate sono in sola lettura e non sono state corrette.",
     "Gli abstract letti sono troncati in qualche caso (es. PMID 25732263: valore dell'ibandronato non leggibile).",
-    "NCT00869206 (citato accanto allo studio 28030702) e NCT00321464 non sono stati riletti su ClinicalTrials.gov: restano non verificati e non compaiono tra le fonti.",
+    "I registri NCT00869206 e NCT00321464 sono stati riletti su ClinicalTrials.gov (2026-12-20) e compaiono tra le fonti; i risultati degli studi li danno le pubblicazioni su PubMed, non il registro.",
     "Funghi: 11 fonti indicate nelle schede del Manuale di Micologia non corrispondono dopo rilettura (non riportate come prove): Auricularia polytricha PMID 20719324, Cerrena unicolor PMID 26998114, Cerrena unicolor PMID 26003302, Coprinus comatus PMID 36054821, Evernia prunastri PMID 39583657, Fomes fomentarius PMID 29717666, Inonotus hispidus PMID 37001769, Lactarius deliciosus PMID 41462652, Lentinus tuber-regium PMID 31926083, Fomitopsis betulina PMID 36430391, Pleurotus eryngii PMID 26794745. Nessuna scheda contiene passaggi sulle metastasi ossee. Il Manuale non è stato modificato.",
     "Seconda rilettura di naturali e funghi: molti dettagli delle schede (linee cellulari, dosi, specie) non sono nell'abstract e non sono stati verificati: le fonti relative sono segnate «verificata solo in parte». Il PMID 25336411 (Oligopin) riguarda Pycnogenol e non è usato; 41500478 ha titolo «liquiritigenina» ma abstract «liquiritina» (composto da decidere); 37075083 riguarda Pholiota adiposa, non Phellinus igniarius.",
     "Prodotti naturali e funghi: nessuna molecola ha dati umani su metastasi ossee; i dati sull'uomo sono su altri esiti (es. Oligopin: marcatori di turnover osseo in osteopenia, PMID 33250314; non sono dati su metastasi ossee). Sono presentati in sezione separata e non come cura.",
