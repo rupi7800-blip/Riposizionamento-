@@ -279,7 +279,7 @@ function vistaPiano() {
       h('h2', {}, `${mod.id} · ${mod.nome}`), h('p', { class: 'tenue' }, 'Analogia planetaria: ' + mod.analogia),
       mod.nota && h('p', {}, mod.nota),
       ...mod.meccanismi.map(mec => { const l = farmaciDel(mec);
-        return h('details', {}, h('summary', {}, `${mec.testo} (${l.length} farmaci del PDF, ${l.filter(x => x.ver.length).length} verificati)`),
+        return h('details', {}, h('summary', {}, (mec.bersagli_pdf || []).length || l.length ? `${mec.testo} (${l.length} farmaci del PDF, ${l.filter(x => x.ver.length).length} verificati)` : `${mec.testo} (nessun farmaco del PDF abbinato)`),
           mec.nota && h('p', {}, mec.nota),
           (mec.bersagli_pdf || []).length > 0 && h('p', { class: 'tenue' }, 'Bersagli cercati nel PDF: ' + mec.bersagli_pdf.join(', ')),
           l.length ? h('ul', {}, l.map(riga)) : h('p', { class: 'tenue' }, 'Nessun farmaco del PDF abbinato.')); }),
