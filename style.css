@@ -45,9 +45,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 .indietro{display:inline-block;margin-bottom:.4rem}
 .riquadro{background:#fff;border:1px solid var(--bordo);border-radius:12px;padding:.8rem 1rem;margin:.6rem 0}
 .riquadro.avviso{border-color:#f3d28a;background:#fffbeb}
-.fonti{display:flex;flex-wrap:wrap;gap:.35rem;margin:.3rem 0}
-.fonti a,.fonti span{font-size:.82rem;padding:.1rem .5rem;border-radius:6px;border:1px solid var(--bordo);background:#fff;text-decoration:none}
-.fonti span.nv{color:var(--avviso);border-color:#f3d28a;background:#fffbeb}
+.fonti{display:flex;flex-direction:column;gap:.3rem;margin:.3rem 0}
+.fonti>div,.fonti>a{font-size:.85rem;padding:.25rem .5rem;border-radius:6px;border:1px solid var(--bordo);background:#fff}
+.fonti>div.nv{color:var(--avviso);border-color:#f3d28a;background:#fffbeb}
+.fonti details{margin-top:.15rem}.fonti summary{cursor:pointer;color:var(--tenue)}
 .caricamento{color:var(--tenue)}
 @media (max-width:560px){main{padding:.7rem}.elenco{grid-template-columns:1fr}.tabella th{width:48%}}
 @media (prefers-reduced-motion:no-preference){.scheda{transition:box-shadow .15s}.scheda:hover{box-shadow:0 2px 10px rgba(15,118,110,.15)}}

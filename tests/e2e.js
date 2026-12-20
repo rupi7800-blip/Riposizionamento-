@@ -32,7 +32,7 @@ const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2
   ok((await p.content()).includes('DrugBank: «Not found» nel PDF'), 'Litio: avviso DrugBank «Not found» come nel PDF');
   ok((await p.content()).includes('non riporta bersagli'), 'Litio: avviso bersagli assenti, nessuno inventato');
   await p.goto(base + '#/patologie'); await p.waitForSelector('h1');
-  ok((await p.content()).includes('Nessun match ancora creato'), 'patologie: stato vuoto onesto');
+  ok((await p.content()).includes('Carcinoma mammario con metastasi ossee'), 'patologie: il match reale è elencato');
   await p.fill('input[aria-label=Patologia]', 'osteoporosi'); await p.click('text=Prepara la richiesta');
   ok((await p.inputValue('textarea')).includes('«osteoporosi»'), 'richiesta preparata con la patologia');
   await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/patologie.png' });

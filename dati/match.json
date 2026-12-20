@@ -1,5 +1,2741 @@
 {
-  "formato": "match-v1",
-  "nota": "Qui finiscono i match creati nella sessione con Roberto. Vuoto finché non ne viene creato uno.",
-  "match": []
+ "formato": "match-v1",
+ "nota": "Qui finiscono i match creati nella sessione con Roberto. Vuoto finché non ne viene creato uno.",
+ "match": [
+  {
+   "id": "carcinoma-mammario-metastasi-ossee",
+   "patologia": "Carcinoma mammario con metastasi ossee",
+   "data": "2026-12-20",
+   "sintesi": "I meccanismi centrali (circolo vizioso osso–tumore con RANKL, PTHrP e TGF-β; infiammazione COX-2/PGE2; segnale simpatico β-adrenergico; Src/ABL; IL-6, JAGGED1, CXCR4) incontrano la lista del PDF in tre modi: (A) bisfosfonati, già standard e documentati nell'uomo; (B) farmaci con un collegamento documentato ma solo sperimentale o su altri esiti; per metformina, vitamina D e omega-3 le prove sono negative, deboli o solo osservazionali; (C) farmaci con solo un bersaglio in comune (plerixafor, siltuximab, pirfenidone, fostamatinib, sirolimus), mai testati in questa patologia. Il PDF non contiene RANKL/RANK/OPG, quindi il bersaglio più importante non si abbina a nessun farmaco della lista. Sono ipotesi di ricerca, non indicazioni di cura.",
+   "meccanismi_patologia": [
+    {
+     "testo": "Circolo vizioso osso–tumore: le cellule tumorali nell'osso stimolano gli osteoclasti, il riassorbimento libera fattori (tra cui TGF-β) che favoriscono il tumore. La via RANKL/RANK è uno dei punti centrali: nel topo, il blocco di RANKL con OPG-Fc riduce le metastasi ossee.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "24147253",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Rassegna sul sistema RANKL/RANK nelle metastasi ossee (Yoneda e coll.)",
+       "anno": 2013,
+       "nota": "Riletta su PubMed: coerente con il testo qui scritto (rassegna, non studio originale).",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-24147253"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "18064531",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "OPG-Fc blocca RANKL nelle metastasi ossee di tumore mammario (Canon e coll.)",
+       "anno": 2008,
+       "nota": "Riletta su PubMed: studio sul topo, non sull'uomo.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-18064531"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "OncoPlatform",
+       "titolo": "Meccanismo «RANKL/RANK e metastasi ossee» (reports/src/rankl_rank_metastasi_ossee.json)",
+       "url": "https://github.com/rupi7800-blip/OncoPlatform/blob/main/reports/src/rankl_rank_metastasi_ossee.json"
+      },
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "testo": "PTHrP (proteina simile al paratormone) prodotta dalle cellule di carcinoma mammario stimola l'osteolisi; TGF-β liberato dall'osso ne aumenta la produzione. Il ruolo causale di PTHrP è dimostrato nel topo (MDA-MB-231); un anticorpo anti-PTHrP riduce le metastasi osteolitiche nei topi.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "8833902",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ruolo causale di PTHrP nelle metastasi ossee osteolitiche di MDA-MB-231 (Guise e coll.)",
+       "anno": 1996,
+       "nota": "Riletta su PubMed: studio sul topo.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-8833902"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "9916131",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "TGF-beta signaling blockade inhibits PTHrP secretion by breast cancer cells and bone metastases development.",
+       "anno": 1999,
+       "nota": "Il blocco è genetico (recettore mutato), non farmacologico: non riguarda il pirfenidone.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "11964407",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Transforming growth factor-beta stimulates parathyroid hormone-related protein and osteolytic metastases via Smad and mitogen-activated protein kinase signaling pathways.",
+       "anno": 2002,
+       "nota": "Studio preclinico. Nell'abstract, un anticorpo anti-PTHrP riduce le metastasi osteolitiche nei topi. Via p38 MAPK identificata come componente principale della segnalazione indipendente da Smad.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17938257",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Molecular biology of bone metastasis.",
+       "anno": 2007,
+       "nota": "Rassegna, non studio originale; non riporta numerosità.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "testo": "IL-8 e PTHrP: la piattaforma Galenic indica come secondo meccanismo l'asse IL-8/PTHrP nell'osteolisi. La fonte è una rassegna che propone un modello; il dato IL-8→RANKL viene da esperimenti in vitro: sostegno più debole dei precedenti.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "14600591",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "IL-8 e PTHrP nell'osteolisi da carcinoma mammario (Bendre e coll.)",
+       "anno": 2003,
+       "nota": "Riletta su PubMed: è una rassegna che propone un modello (non uno studio sperimentale); IL-8→RANKL da esperimenti in vitro.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-14600591"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "testo": "Infiammazione: COX-2/PGE2 aumenta l'espressione di RANKL e l'osteolisi; inibitori della COX e antagonisti del recettore EP4 la bloccano in laboratorio. L'IL-11 induce riassorbimento osseo con produzione di PGE2.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12559967",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "PGE2, COX-2 e RANKL nell'osteolisi (Ohshiba e coll.)",
+       "anno": 2003,
+       "nota": "Riletta su PubMed: l'indometacina e un antagonista EP4 bloccano l'osteolisi; sistema sperimentale, non umano.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "9572469",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Suppression of interleukin-11-mediated bone resorption by cyclooxygenases inhibitors.",
+       "anno": 1998,
+       "nota": "Corrisponde. Il sistema è una coltura di calvaria neonatale di topo (organo ex vivo), che l'abstract stesso chiama «in vitro». Tra gli agenti c'è il desametasone, che non è un FANS. DOI: 10.1002/(SICI)1097-4652(199806)175:3<247::AID-JCP2>3.0.CO;2-O",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "testo": "Sistema nervoso simpatico: l'attivazione dei recettori β-adrenergici (β2) negli osteoblasti aumenta RANKL e la colonizzazione ossea da parte delle cellule di carcinoma mammario nel topo; il propranololo la blocca. L'isoproterenolo (agonista β) aumenta VEGF-A negli osteoblasti e le lesioni metastatiche ossee nel topo.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "22815651",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Segnale β2-adrenergico, RANKL e colonizzazione ossea (Campbell e coll.)",
+       "anno": 2012,
+       "nota": "Riletta su PubMed: studio sul topo; il propranololo blocca l'effetto.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28300321",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Skeletal Colonization by Breast Cancer Cells Is Stimulated by an Osteoblast and β2AR-Dependent Neo-Angiogenic Switch.",
+       "anno": 2017,
+       "nota": "Isoproterenolo (agonista β) aumenta VEGF-A negli osteoblasti e le lesioni metastatiche ossee nel topo; il blocco di VEGF-A/VEGFR2 impedisce l'aumento indotto dall'isoproterenolo (non le riduce in assoluto). Il propranololo non è testato qui.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "20823155",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The sympathetic nervous system induces a metastatic switch in primary breast cancer.",
+       "anno": 2010,
+       "nota": "Stress neuroendocrino nel topo: circa 30 volte più metastasi; il propranololo inibisce la diffusione (non la annulla). L'esito misurato è la metastasi a linfonodi e polmone, NON ossea.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "testo": "Chinasi Src e ABL e dormienza: una firma di attivazione di Src è associata a metastasi ossee tardive e Src è critico per la sopravvivenza delle cellule nel midollo; il blocco di ABL (knockdown o inibitore specifico) riduce le metastasi osteolitiche nel topo.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19573813",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Latent bone metastasis in breast cancer tied to Src-dependent survival signals.",
+       "anno": 2009,
+       "nota": "Studio con firma di espressione genica (uomo, per l'associazione con metastasi ossee tardive) piu esperimenti su cellule e modelli sperimentali; l'abstract non dettaglia la coorte. Il collegamento a Src e quello del bersaglio indicato nel file del gruppo (Src nel fostamatinib). DOI: https://doi.org/10.1016/j.ccr.2009.05.017",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26838548",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "ABL kinases promote breast cancer osteolytic metastasis by modulating tumor-bone interactions through TAZ and STAT5 signaling.",
+       "anno": 2016,
+       "nota": "Studio preclinico. Il meccanismo passa per STAT5 e IL-6, ma l'inibitore testato è ABL-specifico, non anti-IL-6.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "testo": "IL-6, JAGGED1/Notch e CXCR4: studi sul topo e in vitro mostrano che JAGGED1 tumorale e il dialogo con gli osteoblasti (IL-6) alimentano le metastasi ossee; CXCL12/CXCR4 è coinvolto nella metastasi del carcinoma mammario (linfonodi e polmone nel topo; osso non descritto nell'abstract letto).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "21295524",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Tumor-derived JAGGED1 promotes osteolytic bone metastasis of breast cancer by engaging notch signaling in bone cells.",
+       "anno": 2011,
+       "nota": "Studio preclinico. L'abstract cita anche il gamma-secretasi inibitore, che non è un anti-IL-6.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "24676805",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Direct crosstalk between cancer and osteoblast lineage cells fuels metastatic growth in bone via auto-amplification of IL-6 and RANKL signaling pathways.",
+       "anno": 2014,
+       "nota": "Il blocco è con knockdown di IL-6 nelle cellule tumorali o con anticorpi anti-recettore IL-6, non con siltuximab (anti-IL-6 ligando).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "29300279",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Disease modifying actions of interleukin-6 blockade in a rat model of bone cancer pain.",
+       "anno": 2018,
+       "nota": "Modello di ratto con cellule di adenocarcinoma mammario di ratto (non umano). L'agente è TB-2-081, non siltuximab; il trattamento non altera la crescita del tumore ma il rimodellamento osseo e il dolore.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "11242036",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Involvement of chemokine receptors in breast cancer metastasis.",
+       "anno": 2001,
+       "nota": "Studio su cellule e topi, non sull'uomo. Nell'abstract, il blocco dell'interazione CXCL12/CXCR4 riduce la metastasi di cellule mammarie a linfonodi regionali e polmone nei topi. Il plerixafor non è citato nell'abstract.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-11242036"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    }
+   ],
+   "farmaci": [
+    {
+     "farmaco_id": "zolendronic-acid",
+     "gruppo": "A",
+     "stato": "Già standard nella patologia: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "FDPS",
+      "GGPS1"
+     ],
+     "motivo": "Bisfosfonato azotato: riduce le complicanze scheletriche nelle metastasi ossee del carcinoma mammario. I bersagli FDPS e GGPS1 sono quelli indicati nel PDF; il collegamento specifico FDPS → osteoclasti non è stato riletto in una fonte a parte.",
+     "evidenza": "Studi randomizzati sull'uomo, revisioni sistematiche e linee guida (vedi fonti); l'adiuvante in fase iniziale ha dati a parte.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "15738536",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Zoledronic acid significantly reduces skeletal complications compared with placebo in Japanese women with bone metastases from breast cancer: a randomized, placebo-controlled trial.",
+       "anno": 2005,
+       "nota": "Giappone e n=228 confermati dal titolo e dall'abstract.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-15738536"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "28030702",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of Longer-Interval vs Standard Dosing of Zoledronic Acid on Skeletal Events in Patients With Bone Metastases: A Randomized Clinical Trial.",
+       "anno": 2017,
+       "nota": "Non inferiorità dell'intervallo di 12 settimane (n=1822; popolazione mista: 855 mammella, 689 prostata, 278 mieloma). Il numero di registro NCT00869206 compare nell'abstract ma non è stato riletto sul registro.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-28030702"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "29082518",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bisphosphonates and other bone agents for breast cancer.",
+       "anno": 2017,
+       "nota": "Confermati RR, IC, numero di studi e di donne. Nella stessa revisione: nelle donne con carcinoma mammario in fase iniziale RR 0,86 (0,75-0,99) per metastasi ossee, 11 studi.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-29082518"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "25732263",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Systematic literature review and network meta-analysis comparing bone-targeted agents for the prevention of skeletal-related events in cancer patients with bone metastasis.",
+       "anno": 2015,
+       "nota": "Network meta-analisi di agenti diretti all'osso. Verificati i valori di pamidronato e zoledronato (OR 0,55 e 0,57); il valore dell'ibandronato non è leggibile nell'abstract ottenuto.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-25732263"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "29035643",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Role of Bone-Modifying Agents in Metastatic Breast Cancer: An American Society of Clinical Oncology-Cancer Care Ontario Focused Guideline Update.",
+       "anno": 2017,
+       "nota": "Linea guida ASCO-CCO 2017: la raccomandazione sull'acido zoledronico 4 mg (ogni 12 o ogni 3–4 settimane) è presente (confermata alla seconda rilettura).",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-29035643"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "26211824",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Adjuvant bisphosphonate treatment in early breast cancer: meta-analyses of individual patient data from randomised trials.",
+       "anno": 2015,
+       "nota": "18.766 donne e RR 0,83 per recidiva ossea confermati. Nell'abstract la riduzione di recidiva ossea è descritta come più netta rispetto agli altri esiti, che sono borderline.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "21995387",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Breast-cancer adjuvant therapy with zoledronic acid.",
+       "anno": 2011,
+       "nota": "HR 0,98 per la sopravvivenza libera da malattia confermato; 3360 pazienti randomizzate. Nessuna differenza significativa.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-21995387"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "19442620",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The bisphosphonate zoledronic acid decreases tumor growth in bone in mice with defective osteoclasts.",
+       "anno": 2009,
+       "nota": "Studio animale: nell'abstract il melanoma B16 è nei topi irradiati trapiantati con cellule di milza src−/−; i topi Tax+ sono un modello osteolitico diverso trattato con acido zoledronico. Non è carcinoma mammario; il farmaco della lista non è fostamatinib.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-19442620"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "OncoPlatform",
+       "titolo": "Meccanismo «RANKL/RANK e metastasi ossee» (reports/src/rankl_rank_metastasi_ossee.json)",
+       "url": "https://github.com/rupi7800-blip/OncoPlatform/blob/main/reports/src/rankl_rank_metastasi_ossee.json"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "pamidronic-acid",
+     "gruppo": "A",
+     "stato": "Già standard nella patologia: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "FDPS",
+      "GGPS1"
+     ],
+     "motivo": "Bisfosfonato azotato; riduce le complicanze scheletriche nelle metastasi ossee del carcinoma mammario (studio randomizzato e follow-up lungo).",
+     "evidenza": "Studi randomizzati sull'uomo.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "8965890",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Efficacy of pamidronate in reducing skeletal complications in patients with breast cancer and lytic bone metastases. Protocol 19 Aredia Breast Cancer Study Group.",
+       "anno": 1996,
+       "nota": "n=380 confermato (su 382 randomizzate). 43% vs 56% confermato. Pamidronato 90 mg mensile per 12 cicli.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-8965890"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "10699899",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pamidronate prevents skeletal complications and is effective palliative treatment in women with breast carcinoma and osteolytic bone metastases: long term follow-up of two randomized, placebo-controlled trials.",
+       "anno": 2000,
+       "nota": "È il follow-up combinato di due trial controllati (754 donne, fino a 24 mesi), non lo studio primario da 380 pazienti. Usato come riferimento di supporto.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-10699899"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "29082518",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bisphosphonates and other bone agents for breast cancer.",
+       "anno": 2017,
+       "nota": "Confermati RR, IC, numero di studi e di donne. Nella stessa revisione: nelle donne con carcinoma mammario in fase iniziale RR 0,86 (0,75-0,99) per metastasi ossee, 11 studi.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-29082518"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "OncoPlatform",
+       "titolo": "Meccanismo «RANKL/RANK e metastasi ossee» (reports/src/rankl_rank_metastasi_ossee.json)",
+       "url": "https://github.com/rupi7800-blip/OncoPlatform/blob/main/reports/src/rankl_rank_metastasi_ossee.json"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "ibandronic-acid",
+     "gruppo": "A",
+     "stato": "Standard per la classe dei bisfosfonati; per questo farmaco una sola prova randomizzata (nel PDF la sua indicazione è osteoporosi)",
+     "bersagli_in_comune": [
+      "FDPS",
+      "GGPS1"
+     ],
+     "motivo": "Bisfosfonato azotato; riduce gli eventi ossei nel carcinoma mammario con metastasi ossee (studio randomizzato; incluso in una network meta-analisi).",
+     "evidenza": "Studio randomizzato sull'uomo e meta-analisi.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12954579",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Intravenous ibandronate reduces the incidence of skeletal complications in patients with breast cancer and bone metastases.",
+       "anno": 2003,
+       "nota": "n=466 e -38% confermati. Il trial include anche il braccio da 2 mg.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-12954579"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "25732263",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Systematic literature review and network meta-analysis comparing bone-targeted agents for the prevention of skeletal-related events in cancer patients with bone metastasis.",
+       "anno": 2015,
+       "nota": "Network meta-analisi di agenti diretti all'osso. Verificati i valori di pamidronato e zoledronato (OR 0,55 e 0,57); il valore dell'ibandronato non è leggibile nell'abstract ottenuto.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-25732263"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "OncoPlatform",
+       "titolo": "Meccanismo «RANKL/RANK e metastasi ossee» (reports/src/rankl_rank_metastasi_ossee.json)",
+       "url": "https://github.com/rupi7800-blip/OncoPlatform/blob/main/reports/src/rankl_rank_metastasi_ossee.json"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "clodronic-acid",
+     "gruppo": "A",
+     "stato": "Già standard nell'indicazione (vedi PDF): non è un riposizionamento",
+     "bersagli_in_comune": [],
+     "motivo": "Bisfosfonato non azotato: in doppio cieco riduce le complicanze nelle metastasi ossee; in vitro il suo metabolita intracellulare inibisce la traslocasi ADP/ATP (il PDF indica SLC25A4, SLC25A5, SLC25A6, ma la fonte letta nomina la proteina e non i geni: corrispondenza da confermare, quindi nessun bersaglio dichiarato in comune).",
+     "evidenza": "Studi randomizzati sull'uomo (orale); meccanismo in vitro.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "8418243",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Double-blind controlled trial of oral clodronate in patients with bone metastases from breast cancer.",
+       "anno": 1993,
+       "nota": "n=173 e dose 1600 mg confermati.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-8418243"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "22704583",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Oral clodronate for adjuvant treatment of operable breast cancer (National Surgical Adjuvant Breast and Bowel Project protocol B-34): a multicentre, placebo-controlled, randomised trial.",
+       "anno": 2012,
+       "nota": "Il trial esiste e corrisponde (3323 donne randomizzate, clodronato 1600 mg). Risultato: nessuna differenza significativa nella sopravvivenza libera da malattia.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-22704583"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "11961144",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Clodronato e traslocasi ADP/ATP (Lehenkari e coll.)",
+       "anno": 2002,
+       "nota": "Riletta su PubMed: studio in vitro; l'inibizione della traslocasi è dovuta al metabolita intracellulare (AppCCl2p), il clodronato nativo non ha effetto immediato sui mitocondri; i simboli dei geni non sono nominati.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "OncoPlatform",
+       "titolo": "Meccanismo «RANKL/RANK e metastasi ossee» (reports/src/rankl_rank_metastasi_ossee.json)",
+       "url": "https://github.com/rupi7800-blip/OncoPlatform/blob/main/reports/src/rankl_rank_metastasi_ossee.json"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "propranolol",
+     "gruppo": "B",
+     "stato": "Collegamento documentato: ipotesi, non provato nell'uomo per le metastasi ossee",
+     "bersagli_in_comune": [
+      "ADRB1",
+      "ADRB2",
+      "ADRB3"
+     ],
+     "motivo": "I recettori β-adrenergici (β2) negli osteoblasti aumentano RANKL e la colonizzazione ossea nel topo, e il propranololo la blocca. Nell'uomo i dati sono su altri esiti: biomarcatori di metastasi nel tumore primario con propranololo (spesso con etodolac) e analisi di sopravvivenza osservazionali senza associazione significativa. Nessuno studio su metastasi ossee nell'uomo trovato.",
+     "evidenza": "Topo e in vitro per l'osso; piccoli studi clinici su biomarcatori; meta-analisi sul carcinoma mammario senza associazione significativa (per il carcinoma mammario: HR 0,90 (IC 95% 0,78–1,04, mortalità) e HR non significativo nell'analisi aggregata europea; una meta-analisi 2026 su tumori solidi in generale riporta invece HR 0,88 per la sopravvivenza globale; studi osservazionali con bias dichiarati).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "22815651",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Segnale β2-adrenergico, RANKL e colonizzazione ossea (Campbell e coll.)",
+       "anno": 2012,
+       "nota": "Riletta su PubMed: studio sul topo; il propranololo blocca l'effetto.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "20823155",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The sympathetic nervous system induces a metastatic switch in primary breast cancer.",
+       "anno": 2010,
+       "nota": "Stress neuroendocrino nel topo: circa 30 volte più metastasi; il propranololo inibisce la diffusione (non la annulla). L'esito misurato è la metastasi a linfonodi e polmone, NON ossea.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28300321",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Skeletal Colonization by Breast Cancer Cells Is Stimulated by an Osteoblast and β2AR-Dependent Neo-Angiogenic Switch.",
+       "anno": 2017,
+       "nota": "Isoproterenolo (agonista β) aumenta VEGF-A negli osteoblasti e le lesioni metastatiche ossee nel topo; il blocco di VEGF-A/VEGFR2 impedisce l'aumento indotto dall'isoproterenolo (non le riduce in assoluto). Il propranololo non è testato qui.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31754048",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Preoperative β-Blockade with Propranolol Reduces Biomarkers of Metastasis in Breast Cancer: A Phase II Randomized Trial.",
+       "anno": 2020,
+       "nota": "Numero e disegno corrispondono (propranololo preoperatorio, 7 giorni). Esiti: biomarcatori di metastasi nel tumore primario, non metastasi clinica. DOI: 10.1158/1078-0432.CCR-19-2641",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32533792",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Perioperative COX2 and β-adrenergic blockade improves biomarkers of tumor metastasis, immunity, and inflammation in colorectal cancer: A randomized controlled trial.",
+       "anno": 2020,
+       "nota": "Propranololo + etodolac perioperatori: lo studio è sul tumore COLORETTALE, non mammario; esito biomarcatori; ricorrenza a 3 anni non significativa (12,5% contro 33,3%; P=0,239).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28490464",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Perioperative COX-2 and β-Adrenergic Blockade Improves Metastatic Biomarkers in Breast Cancer Patients in a Phase-II Randomized Trial.",
+       "anno": 2017,
+       "nota": "Il n=38 e il carcinoma mammario sono corretti. Ma il trattamento era propranololo PIÙ etodolac (inibitore COX-2), con placebo: il record non è un test di solo propranololo. Esiti: biomarcatori, non sopravvivenza. DOI: 10.1158/1078-0432.CCR-17-0152",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26969754",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Propranolol Attenuates Surgical Stress-Induced Elevation of the Regulatory T Cell Response in Patients Undergoing Radical Mastectomy.",
+       "anno": 2016,
+       "nota": "Farmaci e chirurgia (mastectomia radicale) corrispondono. Esito: Tregs, non metastasi. Il numero dei pazienti non è nell'abstract. Il parecoxib non ha mostrato effetto da solo. DOI: 10.4049/jimmunol.1501677",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-26969754"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "12149137",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Psychosocial stress augments tumor development through beta-adrenergic activation in mice.",
+       "anno": 2002,
+       "nota": "Corrisponde all'affermazione. Il tumore studiato NON è il carcinoma mammario ma melanoma B16 e fibrosarcoma Meth A (topi). DOI: 10.1111/j.1349-7006.2002.tb01313.x",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32595275",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Chronic Stress Exposure Suppresses Mammary Tumor Growth and Reduces Circulating Exosome TGF-β Content via β-Adrenergic Receptor Signaling in MMTV-PyMT Mice.",
+       "anno": 2020,
+       "nota": "Il modello e il farmaco corrispondono. Attenzione: qui lo stress RIDUCE il carico tumorale e le metastasi polmonari non cambiano con lo stress; quindi il risultato va in direzione opposta alla narrazione «stress = più metastasi» del record 20823155. Il nadololo in topi non stressati ha aumentato le metastasi polmonari. DOI: 10.1177/1178223420931511",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38837086",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Beta-blocker use and breast cancer outcomes: a meta-analysis.",
+       "anno": 2024,
+       "nota": "Numeri corrispondenti. HR 0,90 non significativo (IC 0,78-1,04) e i 19 studi riguardano la mortalità per carcinoma mammario. Nell'abstract l'analisi dice «nessuna associazione». DOI: 10.1007/s10549-024-07263-4",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "27906047",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Propranolol and survival from breast cancer: a pooled analysis of European breast cancer cohorts.",
+       "anno": 2016,
+       "nota": "Numeri corrispondenti. L'HR non è significativo (IC include 1): nessuna associazione con la sopravvivenza. DOI: 10.1186/s13058-016-0782-5",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "41863389",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impact of beta-blockers on prognostic outcomes in solid cancers: a systematic review and meta-analysis.",
+       "anno": 2026,
+       "nota": "Numero 84 e sopravvivenza corrispondono. Il lavoro riguarda i tumori solidi in generale, non il solo carcinoma mammario. Studi osservazionali, con eterogeneità e rischio di bias dichiarati dagli stessi autori. DOI: 10.1093/jnci/djag082",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "etodolac",
+     "gruppo": "B",
+     "stato": "Collegamento documentato per la classe: ipotesi",
+     "bersagli_in_comune": [
+      "PTGS2"
+     ],
+     "motivo": "Etodolac inibisce PTGS2 (COX-2). Le fonti riguardano il percorso COX-2/PGE2→RANKL→osteolisi con altri inibitori (indometacina, NS-398) e antagonisti EP4: il farmaco etodolac non è nominato nelle fonti sull'osso, vale per classe e bersaglio.",
+     "evidenza": "In vitro/modelli sperimentali per l'osso. Con propranololo: studio clinico su biomarcatori nel tumore primario.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12559967",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "PGE2, COX-2 e RANKL nell'osteolisi (Ohshiba e coll.)",
+       "anno": 2003,
+       "nota": "Riletta su PubMed: indometacina e antagonista EP4 bloccano l'osteolisi; non nomina questo farmaco.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "9572469",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Suppression of interleukin-11-mediated bone resorption by cyclooxygenases inhibitors.",
+       "anno": 1998,
+       "nota": "Corrisponde. Il sistema è una coltura di calvaria neonatale di topo (organo ex vivo), che l'abstract stesso chiama «in vitro». Tra gli agenti c'è il desametasone, che non è un FANS. DOI: 10.1002/(SICI)1097-4652(199806)175:3<247::AID-JCP2>3.0.CO;2-O",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32533792",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Perioperative COX2 and β-adrenergic blockade improves biomarkers of tumor metastasis, immunity, and inflammation in colorectal cancer: A randomized controlled trial.",
+       "anno": 2020,
+       "nota": "Propranololo + etodolac perioperatori: lo studio è sul tumore COLORETTALE, non mammario; esito biomarcatori; ricorrenza a 3 anni non significativa (12,5% contro 33,3%; P=0,239).",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "celecoxib",
+     "gruppo": "B",
+     "stato": "Collegamento documentato per la classe: ipotesi",
+     "bersagli_in_comune": [
+      "PTGS2"
+     ],
+     "motivo": "Celecoxib inibisce PTGS2 (COX-2). Le fonti riguardano il percorso COX-2/PGE2→RANKL→osteolisi con altri inibitori (indometacina, NS-398) e antagonisti EP4: il farmaco celecoxib non è nominato nelle fonti sull'osso, vale per classe e bersaglio.",
+     "evidenza": "In vitro/modelli sperimentali per l'osso. Con propranololo: studio clinico su biomarcatori nel tumore primario.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12559967",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "PGE2, COX-2 e RANKL nell'osteolisi (Ohshiba e coll.)",
+       "anno": 2003,
+       "nota": "Riletta su PubMed: indometacina e antagonista EP4 bloccano l'osteolisi; non nomina questo farmaco.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "9572469",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Suppression of interleukin-11-mediated bone resorption by cyclooxygenases inhibitors.",
+       "anno": 1998,
+       "nota": "Corrisponde. Il sistema è una coltura di calvaria neonatale di topo (organo ex vivo), che l'abstract stesso chiama «in vitro». Tra gli agenti c'è il desametasone, che non è un FANS. DOI: 10.1002/(SICI)1097-4652(199806)175:3<247::AID-JCP2>3.0.CO;2-O",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32533792",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Perioperative COX2 and β-adrenergic blockade improves biomarkers of tumor metastasis, immunity, and inflammation in colorectal cancer: A randomized controlled trial.",
+       "anno": 2020,
+       "nota": "Propranololo + etodolac perioperatori: lo studio è sul tumore COLORETTALE, non mammario; esito biomarcatori; ricorrenza a 3 anni non significativa (12,5% contro 33,3%; P=0,239).",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "acetylsalicylic-acid",
+     "gruppo": "B",
+     "stato": "Collegamento documentato per la classe: ipotesi",
+     "bersagli_in_comune": [
+      "PTGS2"
+     ],
+     "motivo": "Acido acetilsalicilico inibisce PTGS2 (COX-2). Le fonti riguardano il percorso COX-2/PGE2→RANKL→osteolisi con altri inibitori (indometacina, NS-398) e antagonisti EP4: il farmaco acido acetilsalicilico non è nominato nelle fonti sull'osso, vale per classe e bersaglio.",
+     "evidenza": "In vitro/modelli sperimentali per l'osso. Osservazionale umano solo sul rischio di insorgenza del tumore, non sulle metastasi.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12559967",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "PGE2, COX-2 e RANKL nell'osteolisi (Ohshiba e coll.)",
+       "anno": 2003,
+       "nota": "Riletta su PubMed: indometacina e antagonista EP4 bloccano l'osteolisi; non nomina questo farmaco.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "9572469",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Suppression of interleukin-11-mediated bone resorption by cyclooxygenases inhibitors.",
+       "anno": 1998,
+       "nota": "Corrisponde. Il sistema è una coltura di calvaria neonatale di topo (organo ex vivo), che l'abstract stesso chiama «in vitro». Tra gli agenti c'è il desametasone, che non è un FANS. DOI: 10.1002/(SICI)1097-4652(199806)175:3<247::AID-JCP2>3.0.CO;2-O",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33741292",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Aspirin Use and Risk of Breast Cancer: A Meta-analysis of Observational Studies from 1989 to 2019.",
+       "anno": 2021,
+       "nota": "Numero e tipo di outcome corrispondono. L'esito è il RISCHIO DI INSORGENZA del tumore mammario, non metastasi ossee. DOI: 10.1016/j.clbc.2021.02.005",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "melatonin",
+     "gruppo": "B",
+     "stato": "Collegamento documentato in altri tumori: ipotesi",
+     "bersagli_in_comune": [],
+     "motivo": "Nei modelli sperimentali la melatonina interrompe gli osteoclasti e riduce RANKL prodotto da cellule tumorali tramite p38 MAPK. Le cellule tumorali della fonte sono di polmone e prostata, non di mammella. RANKL non è tra i bersagli del PDF: nessun bersaglio dichiarato in comune.",
+     "evidenza": "Topo e in vitro.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33452455",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Melatonin interrupts osteoclast functioning and suppresses tumor-secreted RANKL expression: implications for bone metastases.",
+       "anno": 2021,
+       "nota": "Corrisponde. Le cellule tumorali usate sono di polmone e prostata, non di mammella. DOI: 10.1038/s41388-020-01613-4",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-33452455"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "omega-3",
+     "gruppo": "B",
+     "stato": "Associazione osservazionale: ipotesi",
+     "bersagli_in_comune": [],
+     "motivo": "Livelli tissutali più bassi di omega-3 sono associati a metastasi ossee nelle donne premenopausali (n=261); nelle postmenopausali non è emersa associazione. È un'associazione, non prova di effetto del farmaco. Il PDF indica per omega-3 altri bersagli (PTGS2, PPARA, SREBF1…) ma nessun collegamento è stato letto in fonte: bersagli in comune non dichiarati.",
+     "evidenza": "Osservazionale sull'uomo.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33333962",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Low Levels of Omega-3 Long-Chain Polyunsaturated Fatty Acids Are Associated with Bone Metastasis Formation in Premenopausal Women with Breast Cancer: A Retrospective Study.",
+       "anno": 2020,
+       "nota": "Corrisponde (n=261, premenopausali). Nelle postmenopausali non è stata osservata associazione. Associazione, non causalità. DOI: 10.3390/nu12123832",
+       "referto": {
+        "stato": "anomalie_da_verificare",
+        "slug": "PMID-33333962"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "cholecalciferol",
+     "gruppo": "B",
+     "stato": "Supporto debole: ipotesi",
+     "bersagli_in_comune": [],
+     "motivo": "Vitamina D3 ad alta dose con bisfosfonati (fase 2, n=40, braccio singolo): nessun cambiamento dei marcatori di riassorbimento; 2 casi di iperparatiroidismo primario emersi. Lo studio VITAL (vitamina D, non omega-3) non ha mostrato riduzione del cancro invasivo. VDR è nel PDF ma nessun collegamento specifico letto: bersaglio in comune non dichiarato.",
+     "evidenza": "Fase 2 a braccio singolo e RCT di prevenzione (esito non specifico per metastasi ossee).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19918922",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "A phase 2 trial exploring the effects of high-dose (10,000 IU/day) vitamin D(3) in breast cancer patients with bone metastases.",
+       "anno": 2010,
+       "nota": "Uomo, studio di fase 2 a braccio singolo; 10.000 UI/die di vitamina D3 + calcio 1000 mg/die per 4 mesi. Riduzione significativa del numero di siti di dolore, ma nessun beneficio palliativo globale; lieve aumento significativo del calcio sierico; 2 casi di iperparatiroidismo primario emersi.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-19918922"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "30415629",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Vitamin D Supplements and Prevention of Cancer and Cardiovascular Disease.",
+       "anno": 2019,
+       "nota": "VITAL (n=25.871): lo studio è fattoriale (vitamina D e omega-3), ma questo articolo riporta solo vitamina D contro placebo: nessuna riduzione del cancro invasivo (HR 0,96; IC 0,88–1,06). Il risultato omega-3 non è in questo articolo.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-30415629"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "metformin",
+     "gruppo": "B",
+     "stato": "Esito negativo nella popolazione studiata",
+     "bersagli_in_comune": [],
+     "motivo": "Lo studio MA.32 (3649 pazienti con carcinoma mammario operabile ad alto rischio, non metastatico) non ha mostrato beneficio di metformina sulla sopravvivenza libera da malattia invasiva. Nessun collegamento con le metastasi ossee letto.",
+     "evidenza": "RCT sull'uomo, negativo; seconda fonte è una rassegna senza i dettagli.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35608580",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effect of Metformin vs Placebo on Invasive Disease-Free Survival in Patients With Breast Cancer: The MA.32 Randomized Clinical Trial.",
+       "anno": 2022,
+       "nota": "MA.32: 3649 pazienti con carcinoma mammario operabile ad alto rischio (non metastatico). Esito primario negativo: HR 1,01 (IC 95% 0,84–1,21). Grado 3 non ematologico più frequente con metformina (21,5% contro 17,5%).",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-35608580"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "38214418",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Targeting cancer and immune cell metabolism with the complex I inhibitors metformin and IACS-010759.",
+       "anno": 2024,
+       "nota": "Revisione. L'abstract non cita MA.32 né il numero 3649; conferma solo in generale che i trial clinici con metformina non hanno dato i risultati attesi. Il dettaglio numerico non è verificabile dall'abstract.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «carcinoma mammario con metastasi ossee» (data/patologie/carcinoma-mammario-metastasi-ossee.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "plerixafor",
+     "gruppo": "C",
+     "stato": "Solo sovrapposizione di bersaglio: il farmaco non è stato trovato testato in questa patologia.",
+     "bersagli_in_comune": [
+      "CXCR4"
+     ],
+     "motivo": "CXCR4 (bersaglio del PDF) è nella via CXCL12/CXCR4 della metastasi del carcinoma mammario nel topo. Il plerixafor è nominato solo nella rassegna del 2022 (insieme ad AMD3100), non negli studi originali letti. La rassegna descrive il dato clinico del plerixafor come discordante con il preclinico, senza numeri.",
+     "evidenza": "Preclinica (topo, in vitro); una fonte riguarda il tumore prostatico.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11242036",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Involvement of chemokine receptors in breast cancer metastasis.",
+       "anno": 2001,
+       "nota": "Studio su cellule e topi, non sull'uomo. Nell'abstract, il blocco dell'interazione CXCL12/CXCR4 riduce la metastasi di cellule mammarie a linfonodi regionali e polmone nei topi. Il plerixafor non è citato nell'abstract.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-11242036"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "11912162",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Use of the stromal cell-derived factor-1/CXCR4 pathway in prostate cancer metastasis to bone.",
+       "anno": 2002,
+       "nota": "Il lavoro riguarda il carcinoma prostatico, non quello mammario. Solo in vitro. Il dato di migrazione attraverso monostrati endoteliali è citato nell'abstract ma non quantificato.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "36058380",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Demystifying the CXCR4 conundrum in cancer biology: Beyond the surface signaling paradigm.",
+       "anno": 2022,
+       "nota": "Rassegna, non studio originale. È l'unica fonte letta che riporta un dato sull'uso clinico del plerixafor, e lo descrive come discordante con il preclinico; non riporta numerosità né studi specifici.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "siltuximab",
+     "gruppo": "C",
+     "stato": "Solo sovrapposizione di bersaglio: il farmaco non è stato trovato testato in questa patologia.",
+     "bersagli_in_comune": [
+      "IL6"
+     ],
+     "motivo": "IL-6 (bersaglio del PDF, siltuximab è anti-IL-6) alimenta le metastasi ossee nei modelli. Le fonti usano altri blocchi (knockdown, anticorpo anti-recettore, antagonista a piccola molecola TB-2-081, inibitore ABL), non il siltuximab; in un caso il trattamento non altera la crescita del tumore ma il rimodellamento osseo e il dolore.",
+     "evidenza": "Preclinica.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "24676805",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Direct crosstalk between cancer and osteoblast lineage cells fuels metastatic growth in bone via auto-amplification of IL-6 and RANKL signaling pathways.",
+       "anno": 2014,
+       "nota": "Il blocco è con knockdown di IL-6 nelle cellule tumorali o con anticorpi anti-recettore IL-6, non con siltuximab (anti-IL-6 ligando).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "29300279",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Disease modifying actions of interleukin-6 blockade in a rat model of bone cancer pain.",
+       "anno": 2018,
+       "nota": "Modello di ratto con cellule di adenocarcinoma mammario di ratto (non umano). L'agente è TB-2-081, non siltuximab; il trattamento non altera la crescita del tumore ma il rimodellamento osseo e il dolore.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "21295524",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Tumor-derived JAGGED1 promotes osteolytic bone metastasis of breast cancer by engaging notch signaling in bone cells.",
+       "anno": 2011,
+       "nota": "Studio preclinico. L'abstract cita anche il gamma-secretasi inibitore, che non è un anti-IL-6.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26838548",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "ABL kinases promote breast cancer osteolytic metastasis by modulating tumor-bone interactions through TAZ and STAT5 signaling.",
+       "anno": 2016,
+       "nota": "Studio preclinico. Il meccanismo passa per STAT5 e IL-6, ma l'inibitore testato è ABL-specifico, non anti-IL-6.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "pirfenidone",
+     "gruppo": "C",
+     "stato": "Solo sovrapposizione di bersaglio: il farmaco non è stato trovato testato in questa patologia.",
+     "bersagli_in_comune": [
+      "TGFB1"
+     ],
+     "motivo": "TGF-β è nel circolo vizioso osso–tumore (stimola PTHrP). Le fonti usano blocchi genetici o anticorpi anti-PTHrP, non il pirfenidone.",
+     "evidenza": "Preclinica e rassegne.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "9916131",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "TGF-beta signaling blockade inhibits PTHrP secretion by breast cancer cells and bone metastases development.",
+       "anno": 1999,
+       "nota": "Il blocco è genetico (recettore mutato), non farmacologico: non riguarda il pirfenidone.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "11964407",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Transforming growth factor-beta stimulates parathyroid hormone-related protein and osteolytic metastases via Smad and mitogen-activated protein kinase signaling pathways.",
+       "anno": 2002,
+       "nota": "Studio preclinico. Nell'abstract, un anticorpo anti-PTHrP riduce le metastasi osteolitiche nei topi. Via p38 MAPK identificata come componente principale della segnalazione indipendente da Smad.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17938257",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Molecular biology of bone metastasis.",
+       "anno": 2007,
+       "nota": "Rassegna, non studio originale; non riporta numerosità.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "fostamatinib",
+     "gruppo": "C",
+     "stato": "Solo sovrapposizione di bersaglio: il farmaco non è stato trovato testato in questa patologia. L'elenco dei bersagli nel PDF è quasi l'intero chinoma e contiene anche voci non umane (CPK1, pknB): un bersaglio in comune preso da lì ha poco valore, e nessuna fonte letta mostra inibizione di SRC/ABL1 da parte di fostamatinib a concentrazioni raggiungibili.",
+     "bersagli_in_comune": [
+      "SRC",
+      "ABL1"
+     ],
+     "motivo": "Il PDF elenca tra i bersagli del fostamatinib SRC e ABL1 (oltre a SYK, TGFBR1/2, CSF1R, MTOR e molti altri). Src e ABL sono implicati nelle metastasi ossee nei modelli. L'inibitore ABL testato è allosterico e specifico, non fostamatinib/R406. Per TGFBR1/2 e CSF1R nessuna fonte letta: non dichiarati.",
+     "evidenza": "Preclinica.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19573813",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Latent bone metastasis in breast cancer tied to Src-dependent survival signals.",
+       "anno": 2009,
+       "nota": "Studio con firma di espressione genica (uomo, per l'associazione con metastasi ossee tardive) piu esperimenti su cellule e modelli sperimentali; l'abstract non dettaglia la coorte. Il collegamento a Src e quello del bersaglio indicato nel file del gruppo (Src nel fostamatinib). DOI: https://doi.org/10.1016/j.ccr.2009.05.017",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26838548",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "ABL kinases promote breast cancer osteolytic metastasis by modulating tumor-bone interactions through TAZ and STAT5 signaling.",
+       "anno": 2016,
+       "nota": "Studio preclinico. Il meccanismo passa per STAT5 e IL-6, ma l'inibitore testato è ABL-specifico, non anti-IL-6.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "19442620",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The bisphosphonate zoledronic acid decreases tumor growth in bone in mice with defective osteoclasts.",
+       "anno": 2009,
+       "nota": "Studio animale: nell'abstract il melanoma B16 è nei topi irradiati trapiantati con cellule di milza src−/−; i topi Tax+ sono un modello osteolitico diverso trattato con acido zoledronico. Non è carcinoma mammario; il farmaco della lista non è fostamatinib.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-19442620"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "sirolimus",
+     "gruppo": "C",
+     "stato": "Solo sovrapposizione di bersaglio: il farmaco non è stato trovato testato in questa patologia.",
+     "bersagli_in_comune": [
+      "MTOR"
+     ],
+     "motivo": "La via Akt/mTOR è coinvolta nell'osteoclastogenesi indotta da cellule MDA-MB-231; la fonte studia il wedelolattone (prodotto naturale), non il sirolimus.",
+     "evidenza": "Solo in vitro.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25421824",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Wedelolactone inhibits breast cancer-induced osteoclastogenesis by decreasing Akt/mTOR signaling.",
+       "anno": 2015,
+       "nota": "Studio in vitro (osteoclasti da monociti umani CD14+ e linea MDA-MB-231); l'abstract non riporta dati animali ne sull'uomo. La molecola studiata e il wedelolattone (prodotto naturale), non il sirolimus: il PMID sostiene il legame con la via mTOR, non l'effetto del sirolimus. DOI: https://doi.org/10.3892/ijo.2014.2769",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-25421824"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Metastasi ossee del carcinoma mammario» (data/ricerche/metastasi-ossee-carcinoma-mammario.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      }
+     ]
+    }
+   ],
+   "non_collegati": [
+    {
+     "farmaco_id": "alendronic-acid",
+     "motivo": "Bisfosfonato: nessuno studio randomizzato trovato nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "risedronic-acid",
+     "motivo": "Bisfosfonato: nessuno studio randomizzato trovato nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "raloxifene",
+     "motivo": "Bersaglio ESR1/ESR2 in comune con la biologia del carcinoma mammario ER+, ma nessuno studio trovato su metastasi ossee. L'unica fonte letta riguarda gli inibitori dell'aromatasi, non i SERM: esclusa."
+    },
+    {
+     "farmaco_id": "bazedoxifene",
+     "motivo": "Come il raloxifene: nessuno studio trovato su metastasi ossee."
+    },
+    {
+     "farmaco_id": "tofacitinib",
+     "motivo": "JAK1/2/3: via IL-6/JAK, ma nessuno studio trovato del farmaco in questa patologia."
+    },
+    {
+     "farmaco_id": "mebendazole",
+     "motivo": "Bersagli TUBA1A/TUBB4B; gli studi trovati riguardano altri tumori (non mammella) o non corrispondevano alla fonte; nessun dato su metastasi ossee."
+    },
+    {
+     "farmaco_id": "albendazole",
+     "motivo": "Come il mebendazolo: nessun dato su mammella con metastasi ossee."
+    },
+    {
+     "farmaco_id": "atovaquone",
+     "motivo": "Solo in vitro su cellule MCF7 e staminali tumorali (IC50 circa 1 µM): non dati sull'osso. Una fonte indicata dalla piattaforma (PMID 36658425) riguarda un altro farmaco ed è esclusa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27136895",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Repurposing atovaquone: targeting mitochondrial complex III and OXPHOS to eradicate cancer stem cells.",
+       "anno": 2016,
+       "nota": "Solo in vitro (cellule MCF7 e loro cellule staminali tumorali, saggio delle mammosfere). Gli autori riportano che l'IC50 è >50 volte inferiore alla concentrazione sierica media; il dato clinico non è verificato. Nell'abstract l'atovaquone induce glicolisi aerobica (effetto Warburg) nelle MCF7: è la fonte che sostiene la voce 'compenso glicolitico'.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "farmaco_id": "ivermectin",
+     "motivo": "Sinergia solo in vitro su cellule di colon, non di mammella.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40425329",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Selective Synergy of Ivermectin Combined With Recombinant Methioninase Against Colon-Cancer Cells in Contrast to Normal Fibroblasts.",
+       "anno": 2025,
+       "nota": "Solo in vitro: cellule HCT-116 (colon) e fibroblasti Hs27. IC50 ivermectina 4,81 µM sulle cellule tumorali vs 8,67 µM sui fibroblasti (selettività di circa 1,8 volte). La sinergia è solo con rMETase e solo nelle cellule tumorali; nessuna sinergia sui fibroblasti. Colon, non mammario.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "farmaco_id": "calcitriol",
+     "motivo": "VDR in comune, ma non cercato singolarmente: vedi colecalciferolo."
+    },
+    {
+     "farmaco_id": "atorvastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "simvastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "lovastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "pravastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "rosuvastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "fluvastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    },
+    {
+     "farmaco_id": "pitavastatin",
+     "motivo": "HMGCR: nessuno studio trovato su statine nelle metastasi ossee da carcinoma mammario."
+    }
+   ],
+   "fuori_lista": [
+    {
+     "nome": "Denosumab (anti-RANKL)",
+     "motivo": "Non è nel PDF (nessun bersaglio RANKL/RANK/OPG nella lista), quindi non può essere abbinato. È il confronto standard con l'acido zoledronico.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "21060033",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Denosumab compared with zoledronic acid for the treatment of bone metastases in patients with advanced breast cancer: a randomized, double-blind study.",
+       "anno": 2010,
+       "nota": "HR 0,82 (0,71-0,95) confermato. Pazienti: denosumab n=1026, ZA n=1020. NCT00321464 non verificato: non compare nei metadati PubMed letti (serve il registro ClinicalTrials.gov, non ancora riletto).",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-21060033"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "21353695",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Denosumab versus zoledronic acid for treatment of bone metastases in men with castration-resistant prostate cancer: a randomised, double-blind study.",
+       "anno": 2011,
+       "nota": "Riguarda uomini con carcinoma prostatico resistente alla castrazione, non carcinoma mammario. Confronto denosumab contro acido zoledronico; l'abstract raccomanda calcio e vitamina D (HR 0,82 verificato).",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-21353695"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "21343556",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Randomized, double-blind study of denosumab versus zoledronic acid in the treatment of bone metastases in patients with advanced cancer (excluding breast and prostate cancer) or multiple myeloma.",
+       "anno": 2011,
+       "nota": "Non inferiorità HR 0,84 confermata. Studio non sulla sola mammella: esclude mammella e prostata.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-21343556"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "22975218",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Superiority of denosumab to zoledronic acid for prevention of skeletal-related events: a combined analysis of 3 pivotal, randomised, phase 3 trials.",
+       "anno": 2012,
+       "nota": "HR e sopravvivenza simile confermati. Combina i tre trial (mammella, prostata, altri solidi e mieloma).",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-22975218"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "26040499",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Adjuvant denosumab in breast cancer (ABCSG-18): a multicentre, randomised, double-blind, placebo-controlled trial.",
+       "anno": 2015,
+       "nota": "Dose 60 mg e associazione con inibitori dell'aromatasi confermate. Pazienti con tumore mammario precoce, non metastatico.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-26040499"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "31806543",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Adjuvant denosumab in early breast cancer (D-CARE): an international, multicentre, randomised, controlled, phase 3 trial.",
+       "anno": 2020,
+       "nota": "Studio randomizzato di fase III (D-CARE): il risultato primario è NEGATIVO, sopravvivenza libera da metastasi ossee HR 0,97 (IC 95% 0,82–1,14; p=0,70). Denosumab non è nel PDF.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-31806543"
+       }
+      }
+     ]
+    }
+   ],
+   "naturali": [
+    {
+     "nome": "AKBA (acido acetil-11-cheto-β-boswellico)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "16493072",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Acetyl-11-keto-beta-boswellic acid potentiates apoptosis, inhibits invasion, and abolishes osteoclastogenesis by suppressing NF-kappa B and NF-kappa B-regulated gene expression.",
+       "anno": 2006,
+       "nota": "Lo studio usa TNF come stimolo; \"non lega RANKL\" è una affermazione negativa della scheda che l'abstract non contraddice. L'assenza di legame con RANKL è un'affermazione negativa non confermata dall'abstract.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33611061",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Inhibitory effect of acetyl-11-keto-β-boswellic acid on titanium particle-induced bone loss by abrogating osteoclast formation and downregulating the ERK signaling pathway.",
+       "anno": 2021,
+       "nota": "Topi con osteolisi calvarica da titanio. Non metastasi.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Ibrido artemisinina–daumone",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30205376",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Artemisinin-Daumone Hybrid Inhibits Cancer Cell-Mediated Osteolysis by Targeting Cancer Cells and Osteoclasts.",
+       "anno": 2018,
+       "nota": "Studio preclinico (topi con cellule inoculate nella tibia e topi ovariectomizzati). Confermato anche \"più dell'artemisinina da sola\" nel topo.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-30205376"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "39965073",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "GPR37 Activation Alleviates Bone Cancer Pain via the Inhibition of Osteoclastogenesis and Neuronal Hyperexcitability.",
+       "anno": 2025,
+       "nota": "Topi con cancro osseo. Studio preclinico. Il file dice \"lega GPR37 (dichiarato)\": nell'abstract il legame è dichiarato come meccanismo.",
+       "referto": {
+        "stato": "anomalie_da_verificare",
+        "slug": "PMID-39965073"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "27789216",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Artesunate suppresses RANKL-induced osteoclastogenesis through inhibition of PLCγ1-Ca^2+^-NFATc1 signaling pathway and prevents ovariectomy-induced bone loss.",
+       "anno": 2017,
+       "referto": null
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Ashwagandha",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33359916",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Keeping abreast about ashwagandha in breast cancer.",
+       "anno": 2021,
+       "nota": "Revisione. \"Clinical studies\" citati nell'abstract; l'abstract non riporta dati su metastasi ossee. Trial passato sulla qualità di vita: \"A clinical trial has also been conducted in the past that suggested its potential in refining quality of life\".",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-33359916"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "42801725",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Prevention of Early Onset of Breast Cancer With Ashwagandha.",
+       "anno": 2026,
+       "nota": "Revisione. Nell'abstract la prevenzione della metastasi ossea è una proposta degli autori (\"conceptualizes ... prevention of bone metastasis of breast cancer\"), come dice la scheda.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-42801725"
+       }
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Berberina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42542055",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Berberine inhibits inflammatory bone resorption via bitter taste receptors.",
+       "anno": 2026,
+       "nota": "Seconda rilettura: Tas2r126 «could be activated by berberine» è nell'abstract. Il verbo «indurre» (aumento di espressione) non c'è: l'abstract parla di attivazione. La via è confermata. Ma l'abstract dice che Tas2r126 è \"activated by berberine\", non che la berberina lo \"induce\" (aumenta l'espressione): la parola «induce» non è nell'abstract letto.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-42542055"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "29055350",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Berberine alleviates oxidative stress in rats with osteoporosis through receptor activator of NF-kB/receptor activator of NF-kB ligand/osteoprotegerin (RANK/RANKL/OPG) pathway.",
+       "anno": 2017,
+       "nota": "Ratti OVX (Wistar femmine), 5-10-20 mg/kg.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Celastrolo",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37196541",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Celastrol as an emerging anticancer agent: Current status, challenges and therapeutic strategies.",
+       "anno": 2023,
+       "nota": "Seconda rilettura: Rassegna. Le vie e la tossicità/biodisponibilità sono nell'abstract; i «modelli cellulari» non sono specificati nell'abstract. Le vie sono confermate come bersagli nella revisione. \"In modelli cellulari\" non è scritto nell'abstract: l'abstract non specifica il tipo di modello. Confermati nell'abstract: effetti avversi, bassa biodisponibilità orale, finestra terapeutica stretta.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-37196541"
+       }
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Cissus quadrangularis",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30756174",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Modulation of bone turnover by Cissus quadrangularis after ovariectomy in rats.",
+       "anno": 2019,
+       "nota": "Ratti OVX (Sprague-Dawley).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "19736603",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Evidence-based assessment of antiosteoporotic activity of petroleum-ether extract of Cissus quadrangularis Linn. on ovariectomy-induced osteoporosis.",
+       "anno": 2009,
+       "nota": "Seconda rilettura: L'abstract dice che l'estratto agisce su ALP e TRAP e favorisce la formazione ossea, ma non dichiara esplicitamente un «aumento» di ALP. La riduzione di TRAP è confermata. \"Aumento di ALP\" non è scritto nell'abstract letto: l'ALP è solo misurata come marcatore.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Iniezione composta di Kushen (Compound Kushen Injection)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41045621",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Dual targeting of lipogenesis and PUFAs homeostasis by compound kushen injection suppresses breast cancer bone metastasis.",
+       "anno": 2025,
+       "nota": "Il metabolismo lipidico, HIF-1α/SREBP1 e PPARα corrispondono. Lo studio riguarda la FORMULAZIONE CKI (iniezione) e non singoli principi attivi: «Principi» nell'affermazione va precisato.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-41045621"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Curcumina endovena + paclitaxel",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32335356",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Efficacy and safety of curcumin in combination with paclitaxel in patients with advanced, metastatic breast cancer: A comparative, randomized, double-blind, placebo-controlled clinical trial.",
+       "anno": 2020,
+       "nota": "RCT umano, 150 donne con carcinoma mammario avanzato/metastatico (non specifico per metastasi ossee). ORR 51% vs 33% (p<0,01) confermato. La \"migliore performance fisica\" è autovalutata dalle pazienti.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-32335356"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "23745991",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Curcumin for radiation dermatitis: a randomized, double-blind, placebo-controlled clinical trial of thirty breast cancer patients.",
+       "anno": 2013,
+       "nota": "Esiti confermati (RDS 2,6 vs 3,4; desquamazione umida 28,6% vs 87,5%; 30 pazienti; RCT). Il meccanismo \"antinfiammatorio\" non è misurato nell'abstract: \"No significant differences were observed between arms for ... redness\".",
+       "referto": {
+        "stato": "anomalie_da_verificare",
+        "slug": "PMID-23745991"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "42454799",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Inhibition of membrane RANKL production in osteoblasts mediates curcumin-inhibited osteoclastogenesis.",
+       "anno": 2026,
+       "nota": "Verificati anche MMP14 e silenziamento. Titolo PubMed: \"Inhibition of membrane RANKL production in osteoblasts mediates curcumin-inhibited osteoclastogenesis\".",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37179010",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Curcumin suppresses RANKL-induced osteoclast precursor autophagy in osteoclastogenesis by inhibiting RANK signaling and downstream JNK-BCL2-Beclin1 pathway.",
+       "anno": 2024,
+       "nota": "Topi Tg-hRANKL (modello genetico). Studio preclinico.",
+       "referto": null
+      }
+     ],
+     "livello_galenic": "B (con paclitaxel EV) / B (orale, dermatite)"
+    },
+    {
+     "nome": "Difillina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "17576165",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Diphyllin, a novel and naturally potent V-ATPase inhibitor, abrogates acidification of the osteoclastic resorption lacunae and bone resorption.",
+       "anno": 2007,
+       "nota": "Studio in vitro su osteoclasti umani. \"Direttamente\" non è nelle frasi lette.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38909775",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Novel SERCA2 inhibitor Diphyllin displays anti-tumor effect in non-small cell lung cancer by promoting endoplasmic reticulum stress and mitochondrial dysfunction.",
+       "anno": 2024,
+       "nota": "Cancro polmonare, non osso.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "EGCG (epigallocatechina gallato)",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37043987",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of green tea extract epigallocatechin-3-gallate (EGCG) on orthodontic tooth movement and root resorption in rats.",
+       "anno": 2023,
+       "nota": "Ratti Wistar, modello di movimento ortodontico (non metastasi ossee).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33268671",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "(-)-Epigallocatechin-3-gallate inhibits RANKL-induced osteoclastogenesis via downregulation of NFATc1 and suppression of HO-1-HMGB1-RAGE pathway.",
+       "anno": 2020,
+       "nota": "Studio in vitro. HMGB1 compare nel titolo (\"suppression of HO-1-HMGB1-RAGE pathway\").",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Icariina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42398132",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Icariin alleviates ovariectomy-induced osteoporosis by promoting M2 macrophage polarization and suppressing osteoclast activation.",
+       "anno": 2026,
+       "nota": "Topi OVX. Studio preclinico. Titolo PubMed: \"Icariin alleviates ovariectomy-induced osteoporosis by promoting M2 macrophage polarization...\".",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "25985156",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Icariin protects against titanium particle-induced osteolysis and inflammatory response in a mouse calvarial model.",
+       "anno": 2015,
+       "nota": "Seconda rilettura: alcuni dettagli non sono confermati dall'abstract.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Kaempferide",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29192233",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Kaempferide Prevents Titanium Particle Induced Osteolysis by Suppressing JNK Activation during Osteoclast Formation.",
+       "anno": 2017,
+       "nota": "Topi (calvaria, da particelle di titanio) e colture.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "34627807",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Kaempferide enhances antioxidant capacity to promote osteogenesis through FoxO1/β-catenin signaling pathway.",
+       "anno": 2021,
+       "nota": "Studio in vitro (osteoblasti). La parola \"osteoclast\" non compare nell'abstract letto: la negazione della scheda è coerente.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Licorina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31687088",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Lycorine Attenuates Autophagy in Osteoclasts via an Axis of mROS/TRPML1/TFEB to Reduce LPS-Induced Bone Loss.",
+       "anno": 2019,
+       "nota": "Il file scrive \"Licorina\": in tutte le voci compare \"lycorine/Lycorine\".",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26238331",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Lycorine suppresses RANKL-induced osteoclastogenesis in vitro and prevents ovariectomy-induced osteoporosis and titanium particle-induced osteolysis in vivo.",
+       "anno": 2015,
+       "nota": "Nell'abstract la sigla è \"LY\" (lycorine).",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Estratto di liquirizia tostata",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "23401151",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The inhibitory effect of roasted licorice extract on human metastatic breast cancer cell-induced bone destruction.",
+       "anno": 2013,
+       "nota": "Corrisponde. Lo studio è su carcinoma mammario metastatico (MDA-MB-231) e osso.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-23401151"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "41500478",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Liquiritigenin suppresses osteoclastogenesis via multi-target mechanisms involving NF-κB/PI3K-AKT signaling pathways and metabolic reprogramming.",
+       "anno": 2026,
+       "nota": "Seconda rilettura: Incoerenza nel record PubMed: il titolo dice «Liquiritigenin», l'abstract dice «Liquiritin (LIQ)». Il file usa «Liquiritina». Il composto va deciso con Roberto. Attenzione al nome: il titolo PubMed dice \"Liquiritigenin suppresses osteoclastogenesis...\", mentre l'abstract letto parla di \"Liquiritin (LIQ)\". Il file usa \"Liquiritina\". Da decidere quale composto è (liquiritina o liquiritigenina).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "41308395",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Liquiritin targets NF-κB/MAPK signaling to attenuate osteoclastogenesis and triggers apoptosis through PPARγ activation.",
+       "anno": 2025,
+       "nota": "Topi OVX e colture. Titolo PubMed: \"Liquiritin targets NF-κB/MAPK ...\".",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "34777686",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Shenjinhuoxue Mixture Attenuates Inflammation, Pain, and Cartilage Degeneration by Inhibiting TLR-4 and NF-κB Activation in Rats with Osteoarthritis: A Synergistic Combination of Multitarget Active Phytochemicals.",
+       "anno": 2021,
+       "nota": "L'abstract studia la miscela SHM in ratti con osteoartrite: la LCA è un componente. Il legame è misurato con SPR.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-34777686"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "18539489",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Licochalcone A inhibits the formation and bone resorptive activity of osteoclasts.",
+       "anno": 2008,
+       "nota": "Studio in vitro. Anno 2008.",
+       "referto": null
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Estratto di buccia di uva muscadine",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26069256",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Muscadine grape skin extract can antagonize Snail-cathepsin L-mediated invasion, migration and osteoclastogenesis in prostate and breast cancer cells.",
+       "anno": 2015,
+       "nota": "Seconda rilettura: Meccanismo confermato. Nell'abstract non compaiono topi, xenotrapianti né in vivo: «topi nudi» non è supportato.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-26069256"
+       }
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Oligopin",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33250314",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Oligopin® Supplementation Mitigates Oxidative Stress in Postmenopausal Women with Osteopenia: A Randomized, Double-blind, Placebo-Controlled Trial.",
+       "anno": 2021,
+       "nota": "RCT umano (43 donne in postmenopausa con osteopenia). DISCREPANZA: la voce lo marca \"non osseo\", ma lo studio è su osteopenia e riporta marcatori di turnover osseo (OC/CTX-1) aumentati. Da decidere con Roberto.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Pinocembrina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38685969",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Therapeutic potential of a prominent dihydroxyflavanone pinocembrin for osteolytic bone disease: In vitro and in vivo evidence.",
+       "anno": 2024,
+       "nota": "Studio in vitro e in vivo (topi OVX). Titolo PubMed: \"Therapeutic potential of a prominent dihydroxyflavanone pinocembrin for osteolytic bone disease\".",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42047310",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bone-strengthening activity of pinocembrin in vitro and in vivo.",
+       "anno": 2026,
+       "nota": "Topi SAMP6 osteoporotici e colture. La via integrine è un'ipotesi suggerita dall'abstract.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Resveratrolo, curcumina, quercetina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36079777",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of Resveratrol, Curcumin and Quercetin Supplementation on Bone Metabolism-A Systematic Review.",
+       "anno": 2022,
+       "nota": "Seconda rilettura: Revisione sistematica di 36 lavori. L'abstract non dice se i lavori sono preclinici o umani. Revisione sistematica di 36 lavori. L'abstract non dice se i lavori sono preclinici o umani: la frase della scheda «prevalentemente preclinici/di laboratorio» non è nell'abstract letto.",
+       "referto": {
+        "stato": "anomalie_da_verificare",
+        "slug": "PMID-36079777"
+       }
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Punicalagina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32840273",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Punicalagin ameliorates wear-particle-induced inflammatory bone destruction by bi-directional regulation of osteoblastic formation and osteoclastic resorption.",
+       "anno": 2020,
+       "nota": "Topi con osteolisi da particelle di titanio (modello di osteolisi non tumorale).",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26048715",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Punicalagin attenuates osteoclast differentiation by impairing NFATc1 expression and blocking Akt- and JNK-dependent pathways.",
+       "anno": 2015,
+       "nota": "Studio in vitro (RAW-D e BMM).",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Quercetina",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32934346",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Quercetin prevents bone loss in hindlimb suspension mice via stanniocalcin 1-mediated inhibition of osteoclastogenesis.",
+       "anno": 2020,
+       "nota": "Topi (hindlimb suspension). Dosi 25, 50, 100 mg/kg confermate. Nell'abstract il RANKL riguarda solo le colture in vitro.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "24246038",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Quercetin inhibits inflammatory bone resorption in a mouse periodontitis model.",
+       "anno": 2013,
+       "nota": "Modello di periodontite (non metastasi). Topi.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Resveratrolo",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33583095",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Resveratrol-enhanced SIRT1-mediated osteogenesis in porous endplates attenuates low back pain and anxiety behaviors.",
+       "anno": 2021,
+       "nota": "Modello di dolore lombare (instabilità lombare), non metastasi ossee. Topi.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "29115382",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Resveratrol prevents osteoporosis by upregulating FoxO1 transcriptional activity.",
+       "anno": 2018,
+       "nota": "Nell'abstract, \"osteoproprotegrin\" è scritto così (refuso dell'originale). Ratti OVX.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Sulforafano",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38254735",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Harnessing Sulforaphane Potential as a Chemosensitizing Agent: A Comprehensive Review.",
+       "anno": 2024,
+       "nota": "Seconda rilettura: Revisione. L'abstract dice «ongoing preclinical and clinical investigations»; «prevalentemente preclinici» non è detto. Revisione (non studio primario). L'abstract cita \"ongoing preclinical and clinical investigations\": la frase della scheda \"dati prevalentemente preclinici\" non è esplicitata nell'abstract.",
+       "referto": {
+        "stato": "anomalie_da_verificare",
+        "slug": "PMID-38254735"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "33445451",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sulforaphane Inhibits Osteoclastogenesis via Suppression of the Autophagic Pathway.",
+       "anno": 2021,
+       "nota": "Studio in vitro e topi.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "16404151",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sulforaphane inhibits osteoclastogenesis by inhibiting nuclear factor-kappaB.",
+       "anno": 2005,
+       "nota": "Studio in vitro. Anno 2005.",
+       "referto": null
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Ugonin P",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40520001",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ugonin P mitigates osteolytic bone metastasis by suppressing MDK via upregulating miR-223-3p expression.",
+       "anno": 2025,
+       "nota": "Studio preclinico (cellule e topi). Titolo PubMed completo: \"Ugonin P mitigates osteolytic bone metastasis by suppressing MDK via upregulating miR-223-3p expression\".",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-40520001"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "37703658",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ugonin P inhibits lung cancer motility by suppressing DPP-4 expression via promoting the synthesis of miR-130b-5p.",
+       "anno": 2023,
+       "nota": "Cancro polmonare, non osso. Titolo PubMed: \"Ugonin P inhibits lung cancer motility by suppressing DPP-4 expression...\".",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-37703658"
+       }
+      }
+     ],
+     "livello_galenic": "C"
+    },
+    {
+     "nome": "Wedelolattone",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25421824",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Wedelolactone inhibits breast cancer-induced osteoclastogenesis by decreasing Akt/mTOR signaling.",
+       "anno": 2015,
+       "nota": "Studio in vitro (osteoclasti da monociti umani CD14+ e linea MDA-MB-231); l'abstract non riporta dati animali ne sull'uomo. La molecola studiata e il wedelolattone (prodotto naturale), non il sirolimus: il PMID sostiene il legame con la via mTOR, non l'effetto del sirolimus.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-25421824"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "27558652",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Wedelolactone enhances osteoblastogenesis by regulating Wnt/β-catenin signaling pathway but suppresses osteoclastogenesis by NF-κB/c-fos/NFATc1 pathway.",
+       "anno": 2016,
+       "nota": "Il titolo PubMed riguarda anche l'effetto sugli osteoblasti (Wnt/β-catenina), non riportato nella voce.",
+       "referto": null
+      }
+     ],
+     "livello_galenic": "C"
+    }
+   ],
+   "funghi": [
+    {
+     "nome": "Agaricus sylvaticus",
+     "slug": "agaricus-sylvaticus",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "23833361",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of Agaricus sylvaticus supplementation on nutritional status and adverse events of chemotherapy of breast cancer: a randomized, placebo-controlled, double-blind clinical trial.",
+       "anno": 2013,
+       "nota": "Studio randomizzato, controllato con placebo, in doppio cieco, su 46 donne con tumore del seno di stadio II-III in chemioterapia: integratore a 2,1 g al giorno o placebo. Nel gruppo con il fungo miglioramento dei parametri clinici e delle funzioni gastrointestinali; scarso appetito ridotto — Il riassunto descrive un RCT in doppio cieco con 46 pazienti; esiti clinici e nutrizionali. Nessun dato antitumorale.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Agaricus sylvaticus» (slug agaricus-sylvaticus): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Boletus edulis",
+     "slug": "boletus-edulis",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33507460",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "A novel acid polysaccharide from Boletus edulis: extraction, characteristics and antitumor activities in vitro.",
+       "anno": 2021,
+       "nota": "Peso molecolare circa 6,0 × 10^6 Da; contiene galattosio, glucosio, xilosio, mannosio, acido glucuronico e galatturonico. In vitro inibisce la proliferazione di cellule MDA-MB-231 (mammella) e Ca761 con apoptosi. — Solo in vitro.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Boletus edulis» (slug boletus-edulis): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Craterellus cornucopioides",
+     "slug": "craterellus-cornucopioides",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37522534",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Cytotoxic, Antioxidant, Antibiofilm, and Antimicrobial Activities of Mushroom Species from Turkey.",
+       "anno": 2023,
+       "nota": "Sette funghi turchi (tra cui C. cornucopioides e Lepista nuda): C. cornucopioides e L. nuda hanno la più alta attività antimicrobica; C. cornucopioides mostra una selettività citotossica maggiore sulla linea di tumore del seno MCF-7 rispetto alla linea normale testata. I valori per singola — Selettività su MCF-7 rispetto alla linea normale; in vitro.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Craterellus cornucopioides» (slug craterellus-cornucopioides): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Dictyophora indusiata",
+     "slug": "dictyophora-indusiata",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26155804",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Preparation and Characterization of Dictyophora indusiata Polysaccharide-Zinc Complex and Its Augmented Antiproliferative Activity on Human Cancer Cells.",
+       "anno": 2015,
+       "nota": "Seconda rilettura: Il titolo PubMed non contiene «osteosarcoma». S-180, HCC-LM3 e Phallus indusiata non compaiono nell'abstract. Confermati: MCF-7 vitalità 18,1% a 250 µg/mL e ROS 305%. Cellule tumorali: MCF-7 con complesso polisaccaride-zinco (vitalità 18,1% a 250 µg/mL); HCC-LM3 a 2,5 mg/mL per 24-72 ore (specie non indicata nel titolo: Dictyophora sp.); cellule di sarcoma murino S-180 (definite «osteosarcoma» nel titolo) con apoptosi; MCF-7 con estratto di Phallus indu — In vitro; la scheda la presenta come dato di vitalità di MCF-7.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Dictyophora indusiata» (slug dictyophora-indusiata): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Engleromyces goetzei",
+     "slug": "engleromyces-goetzei",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25633363",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Identification and Cytotoxic Activities of Two New Trichothecenes and a New Cuparane-Type Sesquiterpenoid from the Cultures of the Mushroom Engleromyces goetzii.",
+       "anno": 2015,
+       "nota": "Isolati dalle colture insieme a tre composti nuovi (i tricoteceni engleromiconi A e B e il sesquiterpenoide infuscolo F); il trichotecinolo A ha mostrato IC50 di 0,006 µM su cellule di cancro al seno MCF-7. Il riassunto non riporta dati di tossicità. — Nell'abstract il composto è «trichothecinol A» (10): corrisponde al «trichotecinolo A» della scheda. Il riassunto non riporta tossicità.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Engleromyces goetzei» (slug engleromyces-goetzei): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Fomes fomentarius",
+     "slug": "fomes-fomentarius",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30845749",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Fomes fomentarius Ethanol Extract Exerts Inhibition of Cell Growth and Motility Induction of Apoptosis via Targeting AKT in Human Breast Cancer MDA-MB-231 Cells.",
+       "anno": 2019,
+       "nota": "Seconda rilettura: Confermati: FFE su MDA-MB-231, MMP-9, Akt, apoptosi. Non è nell'abstract il polisaccaride su A549 (12 kDa, rotture del filamento). In cellule di tumore della mammella MDA-MB-231, un estratto etanolico riduce vitalità, migrazione e MMP-9 e induce apoptosi inibendo la via PI3K/AKT. Un polisaccaride estratto dal corpo fruttifero (12 kDa) induce apoptosi in cellule di polmone A549 a 25-100 µg/mL, con rotture a singolo filam — Solo in vitro.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32478999",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Fomes fomentarius and Tricholoma anatolicum (Agaricomycetes) Extracts Exhibit Significant Multiple Drug-Resistant Modulation Activity in Drug-Resistant Breast Cancer Cells.",
+       "anno": 2020,
+       "nota": "In cellule di tumore della mammella MCF-7 resistenti a vincristina e paclitaxel, gli estratti di F. fomentarius e di un altro fungo hanno mostrato IC50 di 1,08-2,83 mg/mL e l'estratto metanolico di F. fomentarius ha mostrato capacità di invertire la resistenza ai farmaci; un polisaccaride ex — Solo in vitro; attività di modulazione della resistenza multipla.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Fomes fomentarius» (slug fomes-fomentarius): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Fomitopsis pinicola",
+     "slug": "fomitopsis-pinicola",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40258453",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Bioactive terpenoids and sterols from the fruiting bodies of Fomitopsis pinicola.",
+       "anno": 2025,
+       "nota": "Seconda rilettura: Confermati: 51 composti, 16 nuovi, citotossicità MCF-7 (IC50 11,01-31,92 µM), composto 7 a 9,22 µM (α-glucosidasi). Non nell'abstract: pinicolasin J 1,81 µM sui neutrofili e inibizione della steroide solfatasi. Classe dominante del corpo fruttifero: 51 composti in uno studio, 16 nuovi. Pinicolasin J: IC50 1,81 µM sulla produzione di anione superossido nei neutrofili (il più potente tra 32 triterpeni saggiati). Tre lanostani inibiscono la steroide solfatasi (IC50 10-16 µM). Alcuni lanostani sono cito — Dato di laboratorio.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Fomitopsis pinicola» (slug fomitopsis-pinicola): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Ganoderma applanatum",
+     "slug": "ganoderma-applanatum",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32627485",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "[Thermosensitive gel of polysaccharide from Ganoderma applanatum combined with paclitaxel for mice with 4T1 breast cancer].",
+       "anno": 2020,
+       "nota": "Seconda rilettura: Confermato il modello di topi 4T1 con PGA-TG e paclitaxel. Non nell'abstract: ratti con epatocarcinoma da dietilnitrosammina e profilo di sicurezza. Topi con tumore del seno 4T1: gel termosensibile di polisaccaride con paclitaxel con minore crescita tumorale in combinazione (2,25 e 1,125 mg per topo, due somministrazioni); ratti con epatocarcinoma da dietilnitrosammina: estratto di cui il riassunto riporta un profilo di sicurezza favor — Titolo: «mice with 4T1 breast cancer»; esito in vitro e nel topo come descritto nell'abstract.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31911173",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effect of Ganoderma applanatum polysaccharides on MAPK/ERK pathway affecting autophagy in breast cancer MCF-7 cells.",
+       "anno": 2020,
+       "nota": "Seconda rilettura: Confermati: MCF-7, proliferazione, migrazione, autofagia, ERK/p38/JNK. I polisaccaridi inducono in vitro apoptosi e autofagia in cellule di tumore della mammella, citochine infiammatorie e caspasi in cellule HeLa; un estratto metanolico è citotossico su cellule A549 e HepG2. — Confermati MCF-7 (proliferazione, migrazione, autofagia). Non compaiono nell'abstract letto le cellule HeLa né le citochine infiammatorie della scheda.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Ganoderma applanatum» (slug ganoderma-applanatum): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Ganoderma sinense",
+     "slug": "ganoderma-sinense",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31442262",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "GSP-2, a polysaccharide extracted from Ganoderma sinense, is a novel toll-like receptor 4 agonist.",
+       "anno": 2019,
+       "nota": "Seconda rilettura: Confermato il meccanismo TLR4 su macrofagi e le citochine. Non nell'abstract: il modello 4T1 nel topo e la riduzione della crescita tumorale con PI3K/AKT. I polisaccaridi attivano cellule immunitarie in vitro (citochine, recettore TLR4 per GSP-2) e, nel modello 4T1 del topo, un polisaccaride riduce la crescita del tumore con apoptosi e via PI3K/AKT. — Confermato il meccanismo TLR4 su macrofagi. Il modello 4T1 nel topo della scheda non compare nell'abstract.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "29078264",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Overview of Ganoderma sinense polysaccharide-an adjunctive drug used during concurrent Chemo/Radiation therapy for cancer treatment in China.",
+       "anno": 2017,
+       "nota": "Due revisioni sul polisaccaride GSP e sulle compresse approvate in Cina nel 2010 come coadiuvante di chemio e radioterapia: studi di base e preclinici con effetti antitumorali, antiossidanti e sulle citopenie; tutti gli studi clinici sulle compresse non sono stati trovati né ottenuti dai p — Confermato che la rassegna riporta studi di base e preclinici e nessuno studio clinico reperito. La parte sulla mammella (rassegna multi-specie citata nella scheda) non compare in questo abstract.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38688342",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Structural clarification of mannoglucan GSBP-2 from Ganoderma sinense and its effects on triple-negative breast cancer migration and invasion.",
+       "anno": 2024,
+       "nota": "Seconda rilettura: Confermati: MDA-MB-231 (GSBP-2), EMT, PI3K/Akt, HUVEC. Non nell'abstract: HT1080 (EC50 35,97 µM), esochinasi 2, MTH1, PBMC/RAW, meroterpenoidi con protezione di epatociti e cardiomiociti. Cellule tumorali: MDA-MB-231 (GSBP-2), HT1080 (steroide con EC50 35,97 µM), esochinasi 2 e MTH1 come bersagli. Cellule immunitarie umane e di topo (PBMC, RAW 264.7, macrofagi, cellule con TLR4) stimolate dai polisaccaridi. Meroterpenoidi con protezione di epatociti e cardiomiociti. — In vitro (TNBC).",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Ganoderma sinense» (slug ganoderma-sinense): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Grifola frondosa",
+     "slug": "grifola-frondosa",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19253021",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "A phase I/II trial of a polysaccharide extract from Grifola frondosa (Maitake mushroom) in breast cancer patients: immunological effects.",
+       "anno": 2009,
+       "nota": "Studio di fase I/II su un estratto polisaccaridico in pazienti con tumore al seno: nessuna tossicità dose-limitante, due ritiri per effetti lievi; effetti immunologici non proporzionali alla dose. — Fase I/II; ci sono i ritiri per effetti collaterali di grado I e nessuna tossicità dose-limitante.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Grifola frondosa» (slug grifola-frondosa): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Hericium coralloides",
+     "slug": "hericium-coralloides",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27588730",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Corallocins A-C, Nerve Growth and Brain-Derived Neurotrophic Factor Inducing Metabolites from the Mushroom Hericium coralloides.",
+       "anno": 2016,
+       "nota": "Inducono NGF e/o BDNF in cellule di astrocitoma umano 1321N1 in coltura; la corallocina B inibisce la crescita di cellule HUVEC, MCF-7 e KB-3-1 (Wittstein 2016). — Dato in vitro.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Hericium coralloides» (slug hericium-coralloides): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Hypsizygus ulmarius",
+     "slug": "hypsizygus-ulmarius",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42300318",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Exploring the Therapeutic Potential of an Iron(III)-Polysaccharide Complex Derived from Hypsizygus ulmarius.",
+       "anno": 2026,
+       "nota": "Seconda rilettura: alcuni dettagli non sono confermati dall'abstract.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Hypsizygus ulmarius» (slug hypsizygus-ulmarius): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Irpex lacteus",
+     "slug": "irpex-lacteus",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "33180316",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Furan Derivatives and Polyketides from the Fungus Irpex lacteus.",
+       "anno": 2021,
+       "nota": "Nessuna citotossicità su cellule MCF-7 e HeLa a 10 µM. — Esito negativo (nessuna citotossicità a 10 µM): coerente con la voce della scheda.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Irpex lacteus» (slug irpex-lacteus): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Laetiporus sulphureus",
+     "slug": "laetiporus-sulphureus",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38061441",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Sulfated polysaccharides of Laetiporus sulphureus fruiting bodies exhibit anti-breast cancer activity through cell cycle arrest, apoptosis induction, and inhibiting cell migration.",
+       "anno": 2024,
+       "nota": "Seconda rilettura: Confermati: MDA-MB-231 con SPS selettivo, cellula normale di mammella come controllo. Non nell'abstract: A549/LSPS2, HepG2/Huh7 e micelio a 15 µg/mL. Cellule MDA-MB-231 (mammella triplo negativo): SPS selettivo sulle cellule tumorali; cellule A549: LSPS2 riduce la vitalità in modo dipendente da dose e tempo; epatocarcinoma HepG2 e Huh7: l'estratto etanolico di micelio a 15 µg/mL induce apoptosi. — In vitro; anche cellula normale di mammella come controllo.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Laetiporus sulphureus» (slug laetiporus-sulphureus): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Lentinus tuber-regium",
+     "slug": "lentinus-tuber-regium",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35442593",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Cytotoxic Proteins from King Tuber Oyster Medicinal Mushroom, Pleurotus tuber-regium (Agaricomycetes), Sclerotium against Human MDA-MB-231 Breast Cancer Cells.",
+       "anno": 2022,
+       "nota": "Seconda rilettura: Confermati: MDA-MB-231, PS60, IC50 0,75 µg/mL, apoptosi e ciclo cellulare. Non nell'abstract: ratto con tetracloruro di carbonio e marcatori di fegato e rene. Nel ratto con tetracloruro di carbonio lo sclerozio migliora la capacità antiossidante e riduce i marcatori di danno al fegato e al rene; le frazioni proteiche agiscono su apoptosi e ciclo cellulare in cellule di mammella in vitro. Sono dati di laboratorio e animali. — In vitro.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Lentinus tuber-regium» (slug lentinus-tuber-regium): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Lenzites betulinus",
+     "slug": "lenzites-betulinus",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25271861",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Anticancer and antimicrobial activities and chemical composition of the birch mazegill mushroom Lenzites betulina (higher Basidiomycetes).",
+       "anno": 2014,
+       "nota": "Seconda rilettura: Confermati: MDA-MB-231, IC50 51,46 µg/mL, 83,15% a 200 µg/mL, attività antimicrobica moderata. Non nell'abstract: estratto metanolico su HeLa e SMMC-7721. Estratto etanolico su cellule di carcinoma mammario MDA-MB-231: IC50 51,46 µg/mL, inibizione dell'83,15% a 200 µg/mL; attività antimicrobica moderata. Estratto metanolico su HeLa e SMMC-7721: citotossicità debole. Dati di laboratorio, nessuna indicazione d'uso. — In vitro.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Lenzites betulinus» (slug lenzites-betulinus): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Lignosus rhinocerotis",
+     "slug": "lignosus-rhinocerotis",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40450240",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Efficacy and safety of Lignosus rhinocerus (Cooke) Ryvarden TM02^®^ supplementation for immune-challenged patients with localised breast cancer in remission: a randomised controlled trial.",
+       "anno": 2025,
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Lignosus rhinocerotis» (slug lignosus-rhinocerotis): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Morchella esculenta",
+     "slug": "morchella-esculenta",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39225882",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Morchella conica, Morchella esculenta and Morchella delicosa Induce Apoptosis in Breast and Colon Cancer Cell Lines via Pro-apoptotic and Anti-apoptotic Regulation.",
+       "anno": 2025,
+       "nota": "Seconda rilettura: Confermati: tre specie di Morchella, MCF-7 e SW-480, IC50 0,02-0,68 mg/mL, Bax/caspasi/Bcl-2. Non nell'abstract: olio di M. esculenta su HeLa, HCT-116 e MCF-7 con GI50 19,5-31,3 µg/mL. Estratti di tre specie di Morchella su cellule di tumore al seno (MCF-7) e del colon (SW-480): IC50 da 0,02 a 0,68 mg/mL con aumento di Bax e caspasi e calo di Bcl-2; l'olio di M. esculenta su cellule HeLa, HCT-116 e MCF-7 ha mostrato GI50 di 19,5-31,3 microgrammi/mL. — In vitro. Il riassunto indica IC50 0,02-0,68 mg/mL.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Morchella esculenta» (slug morchella-esculenta): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Omphalotus olearius",
+     "slug": "omphalotus-olearius",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36374830",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Comparative Analysis of Antioxidant and Anticancer Activities of Fruiting Bodies, Mycelial Biomass and Culture Liquid of Omphalotus olearius OBCC 2503 (Agaricomycetes) from Turkey.",
+       "anno": 2022,
+       "nota": "Estratti di corpo fruttifero, micelio e colture liquide di O. olearius: effetto antiproliferativo su cellule A549, Caco2 e MCF-7 e tossicità su Artemia salina; nessuna indicazione d'uso. — In vitro; tossicità su Artemia salina riportata nell'abstract.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Omphalotus olearius» (slug omphalotus-olearius): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Pholiota nameko",
+     "slug": "pholiota-nameko",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32858105",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "A novel antitumor protein from the mushroom Pholiota nameko induces apoptosis of human breast adenocarcinoma MCF-7 cells in vivo and modulates cytokine secretion in mice bearing MCF-7 xenografts.",
+       "anno": 2020,
+       "nota": "Topi BALB/c con xenotrapianto di cellule MCF-7 (come nel riassunto): la proteina PNAP inibisce la proliferazione del tumore solido; dosi e numero di animali non riportati. — Modello murino di xenotrapianto MCF-7.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Pholiota nameko» (slug pholiota-nameko): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Sanghuangporus sanghuang",
+     "slug": "sanghuangporus-sanghuang",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40002150",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "A Review on the Extraction, Structural Analysis, and Antitumor Mechanisms of Sanghuangporus Polysaccharides.",
+       "anno": 2025,
+       "nota": "Seconda rilettura: Rassegna. Cita la mammella tra i tumori studiati. «Soprattutto in vitro» non è nell'abstract. Gli effetti antitumorali dei polisaccaridi su stomaco, fegato, colon, mammella e prostata sono descritti soprattutto in vitro. — Rassegna: cita la mammella tra i tumori studiati. Il fatto che gli effetti siano descritti «soprattutto in vitro» non compare nell'abstract.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Sanghuangporus sanghuang» (slug sanghuangporus-sanghuang): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Tolypocladium ophioglossoides",
+     "slug": "tolypocladium-ophioglossoides",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "2766404",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Isolation of galactosaminoglycan moiety (CO-N) from protein-bound polysaccharide of Cordyceps ophioglossoides and its effects against murine tumors.",
+       "anno": 1989,
+       "nota": "CO-N nel topo: frena il Sarcoma 180 intraperitoneale, prolunga la vita con tumori ascitici (Ehrlich, IMC), frena l'Ehrlich solido per via intratumorale e il carcinoma mammario MM46 per via endovenosa a basse dosi; effetto citocida in vitro su cellule IMC e P388D1. Numero di animali e dosi — Nell'abstract il nome è «Cordyceps ophioglossoides» (nomenclatura del 1989). Studio nel topo con MM46, carcinoma mammario, per via endovenosa a basse dosi.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Tolypocladium ophioglossoides» (slug tolypocladium-ophioglossoides): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    },
+    {
+     "nome": "Trametes robiniophila",
+     "slug": "trametes-robiniophila",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30276759",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Efficacy of Huaier granule in patients with breast cancer.",
+       "anno": 2019,
+       "nota": "Seconda rilettura: Confermati: studio retrospettivo su 284 pazienti, DFS mediana 112,61 vs 91,43 mesi. Non nell'abstract: la coorte appaiata e lo stomaco. L'abstract non nomina Trametes robiniophila (Huaier). Studi retrospettivi su tumori della mammella (sopravvivenza libera da malattia mediana 112,61 contro 91,43 mesi in uno studio con 284 pazienti; un'altra coorte con appaiamento riporta rapporti di rischio favorevoli) e dello stomaco (stadio IIb con Huaier più chemioterapia a base di S-1: so — Studio retrospettivo su 284 pazienti con tumore mammario.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32789470",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Traditional Chinese biomedical preparation (Huaier Granule) for breast cancer: a PRISMA-compliant meta-analysis.",
+       "anno": 2020,
+       "nota": "Seconda rilettura: Confermati: meta-analisi PRISMA su 27 studi e 2562 pazienti con carcinoma mammario. Non nell'abstract: la meta-analisi su carcinoma epatico (24 studi, 2664 casi). Meta-analisi su tumori della mammella (27 studi, 2562 pazienti): migliorati risposta, qualità di vita, sopravvivenza globale a 2, 3 e 5 anni e sopravvivenza libera da malattia; minore mielosoppressione ed epatotossicità. Meta-analisi su carcinoma epatico (24 studi, 2664 casi): recidive rid — Meta-analisi (PRISMA) su 27 studi.",
+       "referto": null
+      }
+     ],
+     "pagina": {
+      "piattaforma": "Manuale di Micologia",
+      "titolo": "Scheda della specie «Trametes robiniophila» (slug trametes-robiniophila): indirizzo del sito da definire, per ora il repository",
+      "url": "https://github.com/rupi7800-blip/Manuale-di-Micologia"
+     }
+    }
+   ],
+   "limiti": [
+    "Tutte le fonti sono state rilette come titolo e riassunto (abstract) su PubMed da sotto-agenti e, per i punti chiave, da me; i testi completi non sono stati letti. Una seconda rilettura indipendente è riportata a parte (vedi STATO.md).",
+    "Il PDF non contiene i bersagli RANKL, RANK, OPG, Notch, sclerostina (denosumab non è in lista) né CYP19A1 (letrozolo): quei meccanismi non si possono abbinare a un farmaco della lista tramite i bersagli.",
+    "I farmaci del gruppo C sono abbinati solo per sovrapposizione di bersaglio: nessuno è stato trovato testato nelle metastasi ossee da carcinoma mammario. Sono ipotesi di ricerca.",
+    "I bisfosfonati sono già lo standard nella patologia: non sono riposizionamento. Il denosumab non è nel PDF.",
+    "Fonti della piattaforma NON corrispondenti dopo rilettura (non usate come prova): PMID 36658425 (riguarda IACS-010759, non atovaquone); 37473966 (tumore gastrico, non melanoma); 37308430 (tumore dell'esofago, non mammella); 26067033 (aspirina e tumore del polmone, non mammella); 21147688 è uno studio randomizzato di 4 settimane su odanacatib contro acido zoledronico in 43 donne con metastasi ossee (esito: marcatore uNTx, −77% contro −73%), non ciò che le piattaforme attribuiscono; 28526959 riguarda 45 donne ER+ senza metastasi: il tamoxifene riduce DKK-1 del 35% a un anno e la sclerostina non cambia. Le piattaforme collegate sono in sola lettura e non sono state corrette.",
+    "Gli abstract letti sono troncati in qualche caso (es. PMID 25732263: valore dell'ibandronato non leggibile).",
+    "NCT00869206 (citato accanto allo studio 28030702) e NCT00321464 non sono stati riletti su ClinicalTrials.gov: restano non verificati e non compaiono tra le fonti.",
+    "Funghi: 11 fonti indicate nelle schede del Manuale di Micologia non corrispondono dopo rilettura (non riportate come prove): Auricularia polytricha PMID 20719324, Cerrena unicolor PMID 26998114, Cerrena unicolor PMID 26003302, Coprinus comatus PMID 36054821, Evernia prunastri PMID 39583657, Fomes fomentarius PMID 29717666, Inonotus hispidus PMID 37001769, Lactarius deliciosus PMID 41462652, Lentinus tuber-regium PMID 31926083, Fomitopsis betulina PMID 36430391, Pleurotus eryngii PMID 26794745. Nessuna scheda contiene passaggi sulle metastasi ossee. Il Manuale non è stato modificato.",
+    "Seconda rilettura di naturali e funghi: molti dettagli delle schede (linee cellulari, dosi, specie) non sono nell'abstract e non sono stati verificati: le fonti relative sono segnate «verificata solo in parte». Il PMID 25336411 (Oligopin) riguarda Pycnogenol e non è usato; 41500478 ha titolo «liquiritigenina» ma abstract «liquiritina» (composto da decidere); 37075083 riguarda Pholiota adiposa, non Phellinus igniarius.",
+    "Prodotti naturali e funghi: nessuna molecola ha dati umani su metastasi ossee; i dati sull'uomo sono su altri esiti (es. Oligopin: marcatori di turnover osseo in osteopenia, PMID 33250314; non sono dati su metastasi ossee). Sono presentati in sezione separata e non come cura.",
+    "I link alle pagine revisionate puntano ai repository GitHub: l'indirizzo pubblico dei siti delle piattaforme non è scritto nei repository e non è stato inventato (indirizzo da definire).",
+    "I referti di Revisioni scientifiche sono segnati per ogni PMID con lo stato letto dal loro indice; il loro indirizzo pubblico è da definire. Gli studi «non analizzabili» non hanno un referto di analisi.",
+    "Il numero di studi su alendronato, risedronato, statine, raloxifene e simili è «non trovato» nelle ricerche fatte: assenza di prova, non prova di assenza."
+   ],
+   "naturali_nota": "Dalle piattaforme Galenic e research-platform, riletti su PubMed. Nessuno ha dati sull'uomo per le metastasi ossee. Omega-3, melatonina e vitamina D sono invece tra i farmaci abbinati perché sono nel PDF.",
+   "funghi_nota": "Specie le cui schede del Manuale di Micologia citano termini legati al carcinoma mammario o all'osso. Nessuna scheda ha passaggi sulle metastasi ossee. Per Phellinus igniarius la fonte riguardava un'altra specie (Pholiota adiposa) ed è stata tolta."
+  }
+ ]
 }

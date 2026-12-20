@@ -36,9 +36,25 @@ for (const x of m) {
   ok((x.farmaci || []).every(y => ids.has(y.farmaco_id)), `match ${x.id}: tutti i farmaci esistono nella lista`);
   ok((x.farmaci || []).every(y => y.motivo && (y.fonti || []).length && y.fonti.every(fonteOk)), `match ${x.id}: ogni farmaco ha motivo e fonti ben formate`);
   ok((x.farmaci || []).every(y => (y.pagine_revisionate || []).every(paginaOk)), `match ${x.id}: link alle pagine revisionate in https`);
-  ok((x.farmaci || []).every(y => (y.bersagli_in_comune || []).every(b => bers.get(y.farmaco_id).has(b))), `match ${x.id}: i bersagli in comune sono davvero bersagli del farmaco nel PDF`);
+  ok((x.farmaci || []).every(y => (y.bersagli_in_comune || []).every(b => (bers.get(y.farmaco_id) || new Set()).has(b))), `match ${x.id}: i bersagli in comune sono davvero bersagli del farmaco nel PDF`);
   ok((x.meccanismi_patologia || []).every(y => (y.pagine_revisionate || []).every(paginaOk)), `match ${x.id}: pagine revisionate dei meccanismi in https`);
   ok((x.meccanismi_patologia || []).every(y => y.testo && (y.fonti || []).every(fonteOk)), `match ${x.id}: meccanismi con fonti ben formate`);
+}
+for (const x of m) {
+  const tutteFonti = [];
+  const raccogli = o => { if (Array.isArray(o)) o.forEach(raccogli); else if (o && typeof o === 'object') { if (o.tipo && o.id) tutteFonti.push(o); Object.values(o).forEach(raccogli); } };
+  raccogli(x);
+  ok(tutteFonti.every(fonteOk), `match ${x.id}: tutte le fonti (anche naturali e funghi) ben formate`);
+  ok(tutteFonti.filter(s => s.tipo === 'PMID').every(s => /^\d+$/.test(s.id)), `match ${x.id}: PMID solo cifre`);
+  ok(tutteFonti.filter(s => s.tipo === 'PMID').every(s => 'referto' in s && (s.referto === null || (s.referto.stato && s.referto.slug))), `match ${x.id}: ogni PMID ha il campo referto (eseguire scripts/referti.py)`);
+  ok(tutteFonti.every(s => !s.verificata || ['confermata', 'parziale'].includes(s.esito)), `match ${x.id}: fonti verificate con esito confermata/parziale`);
+  ok(tutteFonti.every(s => s.esito !== 'parziale' || s.nota), `match ${x.id}: ogni fonte parziale dichiara che cosa manca`);
+  ok((x.farmaci || []).every(y => ['A', 'B', 'C'].includes(y.gruppo)), `match ${x.id}: ogni farmaco ha il gruppo A, B o C`);
+  ok((x.non_collegati || []).every(y => ids.has(y.farmaco_id) && y.motivo), `match ${x.id}: non collegati esistenti e con motivo`);
+  const nomi = [...(x.farmaci || []), ...(x.non_collegati || [])].map(y => y.farmaco_id);
+  ok(new Set(nomi).size === nomi.length, `match ${x.id}: un farmaco non compare due volte`);
+  const pag = [...(x.naturali || []), ...(x.funghi || [])].map(y => y.pagina).filter(Boolean);
+  ok(pag.every(paginaOk), `match ${x.id}: pagine dei funghi in https`);
 }
 console.log(errori ? `\n${errori} errori` : `\nTutto a posto (${m.length} match)`);
 process.exit(errori ? 1 : 0);

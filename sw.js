@@ -1,5 +1,5 @@
 // Prima la rete (così codice e match nuovi compaiono subito), la cache serve solo senza connessione.
-const VERSIONE = 'v2';
+const VERSIONE = 'v3';
 const GUSCIO = ['./', 'index.html', 'style.css', 'app.js', 'icona.svg', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(GUSCIO)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(
@@ -9,5 +9,5 @@ self.addEventListener('fetch', e => {
   if (r.method !== 'GET' || new URL(r.url).origin !== location.origin) return;
   e.respondWith(fetch(r, { cache: 'no-cache' })
     .then(x => { if (x.ok) { const c = x.clone(); caches.open(VERSIONE).then(k => k.put(r, c)); } return x; })
-    .catch(() => caches.match(r)));
+    .catch(() => caches.match(r).then(x => x || Response.error())));
 });

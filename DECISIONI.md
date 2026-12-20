@@ -24,3 +24,12 @@
 - Nei dati «Not found» di DrugBank/PubChem resta come scritto nel PDF; il sito dice «nel PDF».
 - Il service worker usa prima la rete e la cache solo senza connessione (niente versioni vecchie del codice o dei match).
 - L'importazione si ferma se scarta righe o se i link PubMed contati nel PDF non coincidono con le righe importate.
+
+## 2026-12-20 (primo match: carcinoma mammario con metastasi ossee)
+- Scelte di Roberto: candidati A (bisfosfonati), B (collegamento documentato) e C (solo bersaglio in comune), tutti; prodotti naturali e funghi in sezione separata; referti di Revisioni con indirizzo «da definire»; farmaci senza referto tenuti e dichiarati nei limiti.
+- Un farmaco entra nel match solo se esiste almeno una fonte riletta. `bersagli_in_comune` contiene solo simboli presenti nel PDF e collegati da una fonte letta; dove manca (melatonina, omega-3, metformina, vitamina D, clodronato) è vuoto e il motivo lo dice.
+- I bisfosfonati sono indicati come «già standard, non riposizionamento». Il denosumab non è nel PDF: sta in «Fuori dalla lista».
+- Fonti non corrispondenti dopo rilettura (es. PMID 36658425, 37473966, 37308430, 26067033) non sono usate come prova; sono citate nei limiti. Le piattaforme collegate non sono state toccate.
+- Fonti parziali restano visibili con l'etichetta «verificata solo in parte» e la nota del controllo.
+- Link alle pagine revisionate: i repository GitHub delle piattaforme (per OncoPlatform il file su `main`, verificato); l'indirizzo pubblico dei siti non è scritto nei repository e non è stato inventato.
+- Il campo `referto` è calcolato da `scripts/referti.py` (stato dall'indice di Revisioni scientifiche); da rieseguire se cambiano match o indice.
