@@ -324,6 +324,81 @@
      ]
     },
     {
+     "nome": "Massaggio, yoga, tai chi in oncologia",
+     "prova_piu_forte": 1,
+     "fonti_dirette": 6,
+     "fonti_forti": 4,
+     "indiretta_soltanto": false,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37417622",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Massage therapy can effectively relieve cancer pain: A meta-analysis.",
+       "anno": 2023,
+       "nota": "Una metanalisi di RCT (13 studi, circa 1000 pazienti) indica che il massaggio riduce il dolore da cancro; l'effetto è stato riportato in ematologia, mammella e apparato digerente. Popolazione: Pazienti oncologici con dolore da cancro (n=1000) · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Dolore da cancro · Direzione: beneficio · Limiti o rischi: Studi con qualità variabile (il rischio di bias non è riportato nell'abstract); sicurezza descritta come priva di eventi avversi nei 4 studi che li riportavano.",
+       "livello": 1,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "34952171",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Psychological and Non-Pharmacologic Treatments for Pain in Cancer Patients: A Systematic Review and Meta-Analysis.",
+       "anno": 2022,
+       "nota": "Una metanalisi di interventi psicologici e non farmacologici per il dolore in oncologia trova effetti moderati nel complesso, ma lo yoga non ha mostrato effetti positivi sul dolore. Popolazione: Pazienti oncologici con dolore · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Dolore da cancro · Direzione: nessun effetto · Limiti o rischi: Pochi studi per alcune categorie (k=5 al follow-up); risultati non del tutto coerenti (dichiarato dagli autori).",
+       "livello": 1,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "28501804",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Exercise and other non-pharmaceutical interventions for cancer-related fatigue in patients during or after cancer treatment: a systematic review incorporating an indirect-comparisons meta-analysis.",
+       "anno": 2018,
+       "nota": "Lo yoga ha un effetto moderato sulla fatica correlata al cancro in una rete di confronti (l'intervallo di confidenza tocca lo zero durante il trattamento); per il dolore, lo yoga non ha mostrato effetti positivi. Popolazione: Pazienti oncologici durante o dopo la terapia · Tipo: Revisione sistematica con metanalisi a confronti indiretti · Esito: Fatica correlata al cancro (SMD) · Direzione: beneficio · Limiti o rischi: Confronti indiretti: meno affidabili dei diretti; rischio di bias valutato con PEDro. · Verifica: Per lo yoga sulla fatica l'intervallo di confidenza tocca lo zero; sul dolore vedi voce successiva (34952171). · Seconda rilettura: La frase sul dolore («lo yoga non ha mostrato effetti positivi») non è in questo abstract: appartiene alla voce 34952171. Questa voce riguarda la fatica correlata al cancro.",
+       "livello": 1,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "38060250",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effectiveness of Aerobic Exercise and Tai Chi Interventions on Sleep Quality in Patients With Advanced Lung Cancer: A Randomized Clinical Trial.",
+       "anno": 2024,
+       "nota": "In pazienti con tumore del polmone avanzato, il tai chi ha migliorato la qualità del sonno rispetto al gruppo di controllo, più dell'esercizio aerobico; l'abstract riporta anche un effetto sulla sopravvivenza che va verificato nel testo completo. Popolazione: 226 pazienti con tumore del polmone avanzato (Hong Kong) (n=226) · Tipo: RCT umano, valutatore in cieco · Esito: Qualità del sonno (primario); tono circadiano, stress psicologico, funzione fisica, sopravvivenza (secondari) · Direzione: beneficio · Limiti o rischi: Singolo paese; sopravvivenza non verificata nel testo completo; numerosità per gruppo ridotta. · Seconda rilettura: «Più dell'esercizio aerobico» non è un confronto diretto nell'abstract: entrambi i gruppi migliorano rispetto al controllo; l'effetto del tai chi è numericamente maggiore (T1: −4,21 vs −2,72), ma senza test diretto riportato.",
+       "livello": 2,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "32803533",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Manual lymphatic drainage treatment for lymphedema: a systematic review of the literature.",
+       "anno": 2021,
+       "nota": "Nel linfedema correlato al tumore, il drenaggio linfatico manuale (una forma di massaggio) ha risultati contrastanti; una revisione sistematica chiede altri studi. Popolazione: Persone a rischio di linfedema o con linfedema (in maggioranza donne con tumore della mammella) (n=869) · Tipo: Revisione sistematica · Esito: Volume del linfedema · Direzione: incerto · Limiti o rischi: Studi con limiti metodologici (dichiarato); risultati contrastanti.",
+       "livello": 3,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "30955106",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Qigong or Tai Chi in Cancer Care: an Updated Systematic Review and Meta-analysis.",
+       "anno": 2019,
+       "nota": "Una metanalisi su qigong e tai chi in sopravvissuti al cancro riporta effetti significativi su fatica e qualità del sonno; per ansia, stress, depressione e qualità di vita i risultati non sono significativi. Popolazione: Sopravvissuti al cancro · Tipo: Revisione sistematica e metanalisi · Esito: Fatica, sonno, ansia, stress, depressione, qualità di vita · Direzione: beneficio · Limiti o rischi: Gli autori chiedono più studi con follow-up più lungo e controlli più attivi.",
+       "livello": 3,
+       "indiretta": false
+      }
+     ]
+    },
+    {
      "nome": "Obesità / perdita di peso ed esiti nel carcinoma mammario",
      "prova_piu_forte": 1,
      "fonti_dirette": 5,
@@ -393,81 +468,6 @@
        "titolo": "Weight loss intervention trials in women with breast cancer: a systematic review.",
        "anno": 2014,
        "nota": "Nelle donne con tumore della mammella, la perdita di peso con interventi comportamentali è fattibile e sicura, con perdita di peso significativa nella maggior parte degli studi; pochi studi hanno valutato il mantenimento nel tempo. Popolazione: Donne con tumore della mammella (sopravvissute) (n=10 RCT completati, 4 studi a braccio singolo, 5 studi in corso) · Tipo: Revisione sistematica - umano · Esito: Perdita di peso entro gruppo (significativa in 13 studi su 14); eventi avversi · Direzione: beneficio sul peso; sicurezza buona · Limiti o rischi: Solo 2 studi hanno valutato il mantenimento; nessuno dei trial completati riporta esiti di sopravvivenza; nessuna valutazione di costo-efficacia.",
-       "livello": 3,
-       "indiretta": false
-      }
-     ]
-    },
-    {
-     "nome": "Massaggio, yoga, tai chi in oncologia",
-     "prova_piu_forte": 1,
-     "fonti_dirette": 6,
-     "fonti_forti": 3,
-     "indiretta_soltanto": false,
-     "fonti": [
-      {
-       "tipo": "PMID",
-       "id": "37417622",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Massage therapy can effectively relieve cancer pain: A meta-analysis.",
-       "anno": 2023,
-       "nota": "Una metanalisi di RCT (13 studi, circa 1000 pazienti) indica che il massaggio riduce il dolore da cancro; l'effetto è stato riportato in ematologia, mammella e apparato digerente. Popolazione: Pazienti oncologici con dolore da cancro (n=1000) · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Dolore da cancro · Direzione: beneficio · Limiti o rischi: Studi con qualità variabile (il rischio di bias non è riportato nell'abstract); sicurezza descritta come priva di eventi avversi nei 4 studi che li riportavano.",
-       "livello": 1,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "34952171",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Psychological and Non-Pharmacologic Treatments for Pain in Cancer Patients: A Systematic Review and Meta-Analysis.",
-       "anno": 2022,
-       "nota": "Una metanalisi di interventi psicologici e non farmacologici per il dolore in oncologia trova effetti moderati nel complesso, ma lo yoga non ha mostrato effetti positivi sul dolore. Popolazione: Pazienti oncologici con dolore · Tipo: Revisione sistematica e metanalisi di RCT · Esito: Dolore da cancro · Direzione: nessun effetto · Limiti o rischi: Pochi studi per alcune categorie (k=5 al follow-up); risultati non del tutto coerenti (dichiarato dagli autori).",
-       "livello": 1,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "38060250",
-       "verificata": true,
-       "esito": "parziale",
-       "titolo": "Effectiveness of Aerobic Exercise and Tai Chi Interventions on Sleep Quality in Patients With Advanced Lung Cancer: A Randomized Clinical Trial.",
-       "anno": 2024,
-       "nota": "In pazienti con tumore del polmone avanzato, il tai chi ha migliorato la qualità del sonno rispetto al gruppo di controllo, più dell'esercizio aerobico; l'abstract riporta anche un effetto sulla sopravvivenza che va verificato nel testo completo. Popolazione: 226 pazienti con tumore del polmone avanzato (Hong Kong) (n=226) · Tipo: RCT umano, valutatore in cieco · Esito: Qualità del sonno (primario); tono circadiano, stress psicologico, funzione fisica, sopravvivenza (secondari) · Direzione: beneficio · Limiti o rischi: Singolo paese; sopravvivenza non verificata nel testo completo; numerosità per gruppo ridotta. · Seconda rilettura: «Più dell'esercizio aerobico» non è un confronto diretto nell'abstract: entrambi i gruppi migliorano rispetto al controllo; l'effetto del tai chi è numericamente maggiore (T1: −4,21 vs −2,72), ma senza test diretto riportato.",
-       "livello": 2,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "32803533",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Manual lymphatic drainage treatment for lymphedema: a systematic review of the literature.",
-       "anno": 2021,
-       "nota": "Nel linfedema correlato al tumore, il drenaggio linfatico manuale (una forma di massaggio) ha risultati contrastanti; una revisione sistematica chiede altri studi. Popolazione: Persone a rischio di linfedema o con linfedema (in maggioranza donne con tumore della mammella) (n=869) · Tipo: Revisione sistematica · Esito: Volume del linfedema · Direzione: incerto · Limiti o rischi: Studi con limiti metodologici (dichiarato); risultati contrastanti.",
-       "livello": 3,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "30955106",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Qigong or Tai Chi in Cancer Care: an Updated Systematic Review and Meta-analysis.",
-       "anno": 2019,
-       "nota": "Una metanalisi su qigong e tai chi in sopravvissuti al cancro riporta effetti significativi su fatica e qualità del sonno; per ansia, stress, depressione e qualità di vita i risultati non sono significativi. Popolazione: Sopravvissuti al cancro · Tipo: Revisione sistematica e metanalisi · Esito: Fatica, sonno, ansia, stress, depressione, qualità di vita · Direzione: beneficio · Limiti o rischi: Gli autori chiedono più studi con follow-up più lungo e controlli più attivi.",
-       "livello": 3,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "28501804",
-       "verificata": true,
-       "esito": "parziale",
-       "titolo": "Exercise and other non-pharmaceutical interventions for cancer-related fatigue in patients during or after cancer treatment: a systematic review incorporating an indirect-comparisons meta-analysis.",
-       "anno": 2018,
-       "nota": "Lo yoga ha un effetto moderato sulla fatica correlata al cancro in una rete di confronti (l'intervallo di confidenza tocca lo zero durante il trattamento); per il dolore, lo yoga non ha mostrato effetti positivi. Popolazione: Pazienti oncologici durante o dopo la terapia · Tipo: Revisione sistematica con metanalisi a confronti indiretti · Esito: Fatica correlata al cancro (SMD) · Direzione: beneficio · Limiti o rischi: Confronti indiretti: meno affidabili dei diretti; rischio di bias valutato con PEDro. · Verifica: Per lo yoga sulla fatica l'intervallo di confidenza tocca lo zero; sul dolore vedi voce successiva (34952171). · Seconda rilettura: La frase sul dolore («lo yoga non ha mostrato effetti positivi») non è in questo abstract: appartiene alla voce 34952171. Questa voce riguarda la fatica correlata al cancro.",
        "livello": 3,
        "indiretta": false
       }
@@ -696,6 +696,17 @@
       },
       {
        "tipo": "PMID",
+       "id": "31626056",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "American College of Sports Medicine Roundtable Report on Physical Activity, Sedentary Behavior, and Cancer Prevention and Control.",
+       "anno": 2019,
+       "nota": "Il roundtable ACSM del 2019 su attività fisica, comportamento sedentario e prevenzione/controllo del cancro indica che l'attività fisica aiuta nella prevenzione di diversi tumori e, dopo diagnosi di mammella e colon, migliora la sopravvivenza; l'attività fisica è associata a maggior rischio di melanoma, quindi si raccomanda la protezione solare. Popolazione: Popolazione generale e sopravvissuti (n=non applicabile (revisione)) · Tipo: Report di tavola rotonda ACSM (revisione) · Esito: Prevenzione di tumori (mammella, colon, endometrio, rene, vescica, esofago, stomaco); sopravvivenza dopo diagnosi di mammella e colon · Direzione: beneficio; danno per il melanoma (rischio aumentato) · Limiti o rischi: Rischio di melanoma con attività fisica: il testo consiglia protezione solare. Il dato di sopravvivenza è come «likely relevant», non come dimostrato. · Seconda rilettura: La prima frase della nota («dopo diagnosi di mammella e colon, migliora la sopravvivenza») è più forte dell'abstract, che dice «likely to be relevant to improved survival» (probabilmente rilevante). La stessa nota lo riconosce più avanti.",
+       "livello": 3,
+       "indiretta": true
+      },
+      {
+       "tipo": "PMID",
        "id": "31617590",
        "verificata": true,
        "esito": "confermata",
@@ -704,17 +715,6 @@
        "nota": "Esistono linee guida internazionali sull'esercizio nei pazienti oncologici, ma la maggior parte dei sopravvissuti non è regolarmente attiva; si propone che i clinici valutino, consiglino e indirizzino all'esercizio. Popolazione: Pazienti oncologici e sopravvissuti (n=non applicabile (posizione)) · Tipo: Articolo di posizione (proposta operativa) · Esito: Non è uno studio; propone un modello di presa in carico (valutare, consigliare, indirizzare) · Direzione: non applicabile · Limiti o rischi: Articolo di posizione, non una linea guida né una prova di efficacia. Gli autori indicano ostacoli di attuazione (tempi, costi, formazione).",
        "livello": 5,
        "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "31626056",
-       "verificata": true,
-       "esito": "parziale",
-       "titolo": "American College of Sports Medicine Roundtable Report on Physical Activity, Sedentary Behavior, and Cancer Prevention and Control.",
-       "anno": 2019,
-       "nota": "Il roundtable ACSM del 2019 su attività fisica, comportamento sedentario e prevenzione/controllo del cancro indica che l'attività fisica aiuta nella prevenzione di diversi tumori e, dopo diagnosi di mammella e colon, migliora la sopravvivenza; l'attività fisica è associata a maggior rischio di melanoma, quindi si raccomanda la protezione solare. Popolazione: Popolazione generale e sopravvissuti (n=non applicabile (revisione)) · Tipo: Report di tavola rotonda ACSM (revisione) · Esito: Prevenzione di tumori (mammella, colon, endometrio, rene, vescica, esofago, stomaco); sopravvivenza dopo diagnosi di mammella e colon · Direzione: beneficio; danno per il melanoma (rischio aumentato) · Limiti o rischi: Rischio di melanoma con attività fisica: il testo consiglia protezione solare. Il dato di sopravvivenza è come «likely relevant», non come dimostrato. · Seconda rilettura: La prima frase della nota («dopo diagnosi di mammella e colon, migliora la sopravvivenza») è più forte dell'abstract, che dice «likely to be relevant to improved survival» (probabilmente rilevante). La stessa nota lo riconosce più avanti.",
-       "livello": 5,
-       "indiretta": true
       }
      ]
     },
@@ -871,7 +871,7 @@
     {
      "nome": "Vitamina D (supplementazione e livelli: RCT e metanalisi su esiti nel cancro)",
      "prova_piu_forte": 2,
-     "fonti_dirette": 3,
+     "fonti_dirette": 2,
      "fonti_forti": 2,
      "indiretta_soltanto": false,
      "fonti": [
@@ -928,7 +928,7 @@
        "anno": 2024,
        "nota": "Nel follow-up post-trial WHI su donne in postmenopausa (calcio più vitamina D3 400 UI), dopo circa 22 anni la supplementazione ha ridotto la mortalità per cancro (HR 0,93) e aumentato quella cardiovascolare (HR 1,06), senza effetto sulla mortalità totale. Popolazione: 36.282 donne in postmenopausa senza storia di tumore della mammella o del colon-retto (n=36.282) · Tipo: Analisi post hoc di follow-up post-intervento di RCT - umano · Esito: Mortalità per cancro (HR 0,93; IC 95% da 0,87 a 0,99); mortalità cardiovascolare (HR 1,06); mortalità totale (HR 1,00) · Direzione: beneficio sulla mortalità per cancro (calcio + vitamina D combinati) · Limiti o rischi: Calcio e vitamina D non separabili; esito post hoc; dati CVD solo su un sottoinsieme; popolazione non oncologica al basale. · Seconda rilettura: Il record riporta due notifiche di correzione del 2024 (PMID 39038295 e 39159462) che la nota non cita. I dati numerici (HR 0,93 mortalità per cancro; HR 1,06 CVD; HR 1,00 totale; 36.282 donne; 22,3 anni) corrispondono all'abstract.",
        "livello": 4,
-       "indiretta": false
+       "indiretta": true
       },
       {
        "tipo": "PMID",
@@ -1083,70 +1083,6 @@
      ]
     },
     {
-     "nome": "Dieta chetogenica nel cancro (prove umane)",
-     "prova_piu_forte": 2,
-     "fonti_dirette": 4,
-     "fonti_forti": 1,
-     "indiretta_soltanto": false,
-     "fonti": [
-      {
-       "tipo": "PMID",
-       "id": "32703721",
-       "verificata": true,
-       "esito": "parziale",
-       "titolo": "Effects of Ketogenic metabolic therapy on patients with breast cancer: A randomized controlled clinical trial.",
-       "anno": 2021,
-       "nota": "In 80 donne con tumore della mammella in chemioterapia, una dieta chetogenica per 12 settimane ha ridotto TNF-α e l'insulina e aumentato IL-10, con riduzione delle dimensioni tumorali nei casi localmente avanzati; nei casi metastatici la risposta non è cambiata. Popolazione: Pazienti con tumore della mammella localmente avanzato o metastatico in chemioterapia (n=80 (randomizzate a dieta chetogenica o controllo)) · Tipo: RCT - umano · Esito: TNF-α, IL-10, insulina; dimensioni tumorali (27 vs 6 mm); stadio clinico; tasso di risposta nei metastatici · Direzione: beneficio (marcatori e dimensioni tumorali), nessun effetto sulla risposta nei metastatici · Limiti o rischi: Campione piccolo; esiti intermedi (marcatori e dimensioni), non sopravvivenza; gli autori chiedono altri studi. · Seconda rilettura: Il dato «27 vs 6 mm» è riportato senza direzione: l'abstract non dice quale braccio ha 27 mm e quale 6 mm. La nota attribuisce la riduzione delle dimensioni tumorali solo ai localmente avanzati, ma l'abstract non la limita così; la riduzione di stadio è invece limitata ai localmente avanzati.",
-       "livello": 2,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "40595067",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "A phase 1 safety and feasibility trial of a ketogenic diet plus standard of care for patients with recently diagnosed glioblastoma.",
-       "anno": 2025,
-       "nota": "In 17 pazienti con glioblastoma appena diagnosticato, una dieta chetogenica di 16 settimane in aggiunta alla chemio-radioterapia standard è risultata sicura e fattibile; non c'è un gruppo di confronto, quindi l'efficacia non si può valutare. Popolazione: Adulti con glioblastoma di recente diagnosi in trattamento standard (n=17 pazienti valutabili) · Tipo: Studio di fase 1 a braccio singolo - umano · Esito: Sicurezza (perdita di peso, eventi avversi gravi); fattibilità (chetosi > 50% dei giorni); PFS mediana 12,9 mesi e OS mediana 29,4 mesi dall'inizio della dieta · Direzione: sicurezza e fattibilità; efficacia incerta · Limiti o rischi: Studio a braccio singolo, senza gruppo di confronto nell'abstract; la sopravvivenza è riportata senza confronto; gli autori indicano la necessità di un RCT multicentrico.",
-       "livello": 4,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "33274644",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Could ketogenic diet \"starve\" cancer? Emerging evidence.",
-       "anno": 2022,
-       "nota": "Una revisione descrive i meccanismi antitumorali proposti per la dieta chetogenica e l'evidenza preclinica e clinica disponibile, sottolineando che è necessaria la supervisione di un nutrizionista per gestirne le complicanze. Popolazione: Pazienti oncologici con obesità o cachessia (in parte) (n=Non applicabile (revisione)) · Tipo: Revisione - umano e preclinico · Esito: Meccanismi antitumorali; evidenza clinica (non quantificata nell'abstract) · Direzione: incerto · Limiti o rischi: Rischi metabolici a breve e lungo termine della dieta; evidenza clinica non quantificata nell'abstract.",
-       "livello": 5,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "37311455",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Ketogenic diet promotes tumor ferroptosis but induces relative corticosterone deficiency that accelerates cachexia.",
-       "anno": 2023,
-       "nota": "Nei topi con tumori associati a IL-6, la dieta chetogenica ha rallentato la crescita tumorale ma ha anticipato la cachessia e ridotto la sopravvivenza. Popolazione: Topi con modelli murini di cancro associato a cachessia da IL-6 (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi - animale · Esito: Crescita tumorale, insorgenza della cachessia, sopravvivenza · Direzione: danno (sopravvivenza, nei topi) · Limiti o rischi: Dati animali: la traslazione all'uomo non è dimostrata; gli autori raccomandano studi sull'effetto sistemico degli interventi nutrizionali.",
-       "livello": 6,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "42457955",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Ketogenic diet mediates intestinal tumorigenesis through lipids not ketones.",
-       "anno": 2026,
-       "nota": "Nei topi con predisposizione a adenomi intestinali, la dieta chetogenica ha accelerato il carico tumorale e ridotto la sopravvivenza, indipendentemente dai chetoni; l'effetto dipende dall'ossidazione dei grassi alimentari. Popolazione: Topi con modelli di adenomi intestinali spontanei (contesto di poliposi familiare, non pazienti) (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi - animale · Esito: Carico tumorale intestinale e sopravvivenza · Direzione: danno (nei topi) · Limiti o rischi: Dati su topi; gli autori indicano cautela nei soggetti geneticamente predisposti.",
-       "livello": 6,
-       "indiretta": true
-      }
-     ]
-    },
-    {
      "nome": "Durata e qualità del sonno ed esiti nel cancro",
      "prova_piu_forte": 2,
      "fonti_dirette": 4,
@@ -1207,6 +1143,70 @@
        "nota": "Nella popolazione generale del Regno Unito, la combinazione di sonno sfavorevole e assenza di attività fisica moderata-intensa si associa a una mortalità per cancro più alta rispetto a sonno sano e attività fisica elevata. Popolazione: Adulti della coorte UK Biobank, non selezionati per cancro (esito: mortalità per cancro totale e polmonare) (n=380055) · Tipo: Studio di coorte prospettico (UK Biobank) · Esito: Mortalità per cancro totale (HR 1,45; IC95% 1,18-1,77 per sonno scarso + nessun MVPA vs sonno sano + PA alta); mortalità per cancro del polmone HR 1,91 (1,30-2,81) · Direzione: danno · Limiti o rischi: Non ci sono pazienti oncologici: l'esito è la mortalità per cancro nella popolazione generale. Punteggio del sonno composito e attività autoriferita. Osservazionale, non causale.",
        "livello": 4,
        "indiretta": false
+      }
+     ]
+    },
+    {
+     "nome": "Dieta chetogenica nel cancro (prove umane)",
+     "prova_piu_forte": 2,
+     "fonti_dirette": 3,
+     "fonti_forti": 1,
+     "indiretta_soltanto": false,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32703721",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of Ketogenic metabolic therapy on patients with breast cancer: A randomized controlled clinical trial.",
+       "anno": 2021,
+       "nota": "In 80 donne con tumore della mammella in chemioterapia, una dieta chetogenica per 12 settimane ha ridotto TNF-α e l'insulina e aumentato IL-10, con riduzione delle dimensioni tumorali nei casi localmente avanzati; nei casi metastatici la risposta non è cambiata. Popolazione: Pazienti con tumore della mammella localmente avanzato o metastatico in chemioterapia (n=80 (randomizzate a dieta chetogenica o controllo)) · Tipo: RCT - umano · Esito: TNF-α, IL-10, insulina; dimensioni tumorali (27 vs 6 mm); stadio clinico; tasso di risposta nei metastatici · Direzione: beneficio (marcatori e dimensioni tumorali), nessun effetto sulla risposta nei metastatici · Limiti o rischi: Campione piccolo; esiti intermedi (marcatori e dimensioni), non sopravvivenza; gli autori chiedono altri studi. · Seconda rilettura: Il dato «27 vs 6 mm» è riportato senza direzione: l'abstract non dice quale braccio ha 27 mm e quale 6 mm. La nota attribuisce la riduzione delle dimensioni tumorali solo ai localmente avanzati, ma l'abstract non la limita così; la riduzione di stadio è invece limitata ai localmente avanzati.",
+       "livello": 2,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "40595067",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "A phase 1 safety and feasibility trial of a ketogenic diet plus standard of care for patients with recently diagnosed glioblastoma.",
+       "anno": 2025,
+       "nota": "In 17 pazienti con glioblastoma appena diagnosticato, una dieta chetogenica di 16 settimane in aggiunta alla chemio-radioterapia standard è risultata sicura e fattibile; non c'è un gruppo di confronto, quindi l'efficacia non si può valutare. Popolazione: Adulti con glioblastoma di recente diagnosi in trattamento standard (n=17 pazienti valutabili) · Tipo: Studio di fase 1 a braccio singolo - umano · Esito: Sicurezza (perdita di peso, eventi avversi gravi); fattibilità (chetosi > 50% dei giorni); PFS mediana 12,9 mesi e OS mediana 29,4 mesi dall'inizio della dieta · Direzione: sicurezza e fattibilità; efficacia incerta · Limiti o rischi: Studio a braccio singolo, senza gruppo di confronto nell'abstract; la sopravvivenza è riportata senza confronto; gli autori indicano la necessità di un RCT multicentrico.",
+       "livello": 4,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "33274644",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Could ketogenic diet \"starve\" cancer? Emerging evidence.",
+       "anno": 2022,
+       "nota": "Una revisione descrive i meccanismi antitumorali proposti per la dieta chetogenica e l'evidenza preclinica e clinica disponibile, sottolineando che è necessaria la supervisione di un nutrizionista per gestirne le complicanze. Popolazione: Pazienti oncologici con obesità o cachessia (in parte) (n=Non applicabile (revisione)) · Tipo: Revisione - umano e preclinico · Esito: Meccanismi antitumorali; evidenza clinica (non quantificata nell'abstract) · Direzione: incerto · Limiti o rischi: Rischi metabolici a breve e lungo termine della dieta; evidenza clinica non quantificata nell'abstract.",
+       "livello": 5,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "37311455",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ketogenic diet promotes tumor ferroptosis but induces relative corticosterone deficiency that accelerates cachexia.",
+       "anno": 2023,
+       "nota": "Nei topi con tumori associati a IL-6, la dieta chetogenica ha rallentato la crescita tumorale ma ha anticipato la cachessia e ridotto la sopravvivenza. Popolazione: Topi con modelli murini di cancro associato a cachessia da IL-6 (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi - animale · Esito: Crescita tumorale, insorgenza della cachessia, sopravvivenza · Direzione: danno (sopravvivenza, nei topi) · Limiti o rischi: Dati animali: la traslazione all'uomo non è dimostrata; gli autori raccomandano studi sull'effetto sistemico degli interventi nutrizionali.",
+       "livello": 6,
+       "indiretta": true
+      },
+      {
+       "tipo": "PMID",
+       "id": "42457955",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ketogenic diet mediates intestinal tumorigenesis through lipids not ketones.",
+       "anno": 2026,
+       "nota": "Nei topi con predisposizione a adenomi intestinali, la dieta chetogenica ha accelerato il carico tumorale e ridotto la sopravvivenza, indipendentemente dai chetoni; l'effetto dipende dall'ossidazione dei grassi alimentari. Popolazione: Topi con modelli di adenomi intestinali spontanei (contesto di poliposi familiare, non pazienti) (n=Non indicata nell'abstract) · Tipo: Studio sperimentale su topi - animale · Esito: Carico tumorale intestinale e sopravvivenza · Direzione: danno (nei topi) · Limiti o rischi: Dati su topi; gli autori indicano cautela nei soggetti geneticamente predisposti.",
+       "livello": 6,
+       "indiretta": true
       }
      ]
     },
@@ -1288,7 +1288,7 @@
     {
      "nome": "Antibiotici e esiti dell'immunoterapia",
      "prova_piu_forte": 3,
-     "fonti_dirette": 6,
+     "fonti_dirette": 5,
      "fonti_forti": 0,
      "indiretta_soltanto": false,
      "fonti": [
@@ -1356,7 +1356,7 @@
        "anno": 2025,
        "nota": "Nei topi con tumore del colon (CT26), la combinazione di levofloxacina e del probiotico CBM588 migliora l'effetto dell'anti-PD-1, mentre un cocktail di antibiotici ad ampio spettro riduce l'effetto antitumorale; la stessa combinazione peggiora una colite sperimentale. Popolazione: Topi BALB/c con tumore CT26 · Tipo: Studio sperimentale animale (topi) · Esito: Efficacia anti-PD-1; sopravvivenza dei topi; colite (DSS) · Direzione: incerto · Limiti o rischi: Solo animale; la combinazione peggiora la colite sperimentale; non è un dato sull'uomo.",
        "livello": 6,
-       "indiretta": false
+       "indiretta": true
       }
      ]
     },
@@ -1444,17 +1444,6 @@
      "fonti": [
       {
        "tipo": "PMID",
-       "id": "31270761",
-       "verificata": true,
-       "esito": "parziale",
-       "titolo": "Social determinants of breast cancer risk, stage, and survival.",
-       "anno": 2019,
-       "nota": "Una revisione del 2019 sui determinanti sociali del cancro del seno indica che la mancanza di supporto sociale e l'isolamento contribuiscono allo stadio alla diagnosi e alla sopravvivenza, insieme ad altri fattori come povertà e discriminazione. Popolazione: Donne con cancro del seno (n=non riportata) · Tipo: Revisione (tipo di articolo: metanalisi/revisione) · Esito: Stadio alla diagnosi e sopravvivenza (dalla revisione) · Direzione: danno (dalla mancanza di supporto) · Limiti o rischi: Il supporto sociale è uno tra molti determinanti; i dati non sono quantitativi nell'abstract; non isola l'effetto del solo supporto. · Verifica: Il supporto sociale non è misurato da solo.",
-       "livello": 3,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
        "id": "32314192",
        "verificata": true,
        "esito": "parziale",
@@ -1484,6 +1473,17 @@
        "anno": 2022,
        "nota": "In pazienti con cancro gastrointestinale, un supporto sociale percepito più basso si associa a una sopravvivenza peggiore nell'analisi multivariata (HR 0,441). Popolazione: Pazienti con cancro gastrointestinale (n=568) · Tipo: Studio di coorte (questionari e analisi di sopravvivenza) · Esito: Sopravvivenza: supporto sociale più basso associato a sopravvivenza peggiore (HR 0,441; IC95% 0,233-0,833; p=0,012) · Direzione: danno (con supporto più basso) · Limiti o rischi: Un solo centro (Pittsburgh); questionari autoriferiti; possibile confondimento residuo. L'abstract non spiega chiaramente la direzione del confronto dell'HR: va riletto il testo completo. · Seconda rilettura: Il dato «un solo centro (Pittsburgh)» non compare nell'abstract. La direzione dell'HR 0,441 non è specificata (l'abstract non dice se si riferisce a morte o a sopravvivenza): la nota la presenta come certa.",
        "livello": 4,
+       "indiretta": false
+      },
+      {
+       "tipo": "PMID",
+       "id": "31270761",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Social determinants of breast cancer risk, stage, and survival.",
+       "anno": 2019,
+       "nota": "Una revisione del 2019 sui determinanti sociali del cancro del seno indica che la mancanza di supporto sociale e l'isolamento contribuiscono allo stadio alla diagnosi e alla sopravvivenza, insieme ad altri fattori come povertà e discriminazione. Popolazione: Donne con cancro del seno (n=non riportata) · Tipo: Revisione (tipo di articolo: metanalisi/revisione) · Esito: Stadio alla diagnosi e sopravvivenza (dalla revisione) · Direzione: danno (dalla mancanza di supporto) · Limiti o rischi: Il supporto sociale è uno tra molti determinanti; i dati non sono quantitativi nell'abstract; non isola l'effetto del solo supporto. · Verifica: Il supporto sociale non è misurato da solo.",
+       "livello": 5,
        "indiretta": false
       }
      ]
@@ -1628,7 +1628,7 @@
     {
      "nome": "Microbiota intestinale e risposta agli inibitori dei checkpoint",
      "prova_piu_forte": 4,
-     "fonti_dirette": 5,
+     "fonti_dirette": 3,
      "fonti_forti": 0,
      "indiretta_soltanto": false,
      "fonti": [
@@ -1667,6 +1667,17 @@
       },
       {
        "tipo": "PMID",
+       "id": "37138075",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Targeting PD-L2-RGMb overcomes microbiome-related immunotherapy resistance.",
+       "anno": 2023,
+       "nota": "Nei topi, il microbiota intestinale riduce l'espressione di PD-L2 e della via PD-L2-RGMb; bloccare questa via supera la resistenza all'anti-PD-1 in più modelli murini, inclusi topi colonizzati con feci di un paziente non responder. Popolazione: Topi (germ-free, trattati con antibiotici, colonizzati) · Tipo: Studio sperimentale animale (topi) · Esito: Risposta antitumorale nei modelli murini · Direzione: beneficio · Limiti o rischi: Solo animale: nessun dato umano nell'abstract; il blocco della via PD-L2-RGMb non è testato sull'uomo.",
+       "livello": 6,
+       "indiretta": true
+      },
+      {
+       "tipo": "PMID",
        "id": "38490195",
        "verificata": true,
        "esito": "parziale",
@@ -1674,7 +1685,7 @@
        "anno": 2024,
        "nota": "Nei pazienti la presenza di Lactobacillus johnsonii si correla con la risposta agli inibitori dei checkpoint; nei topi, la sua integrazione con un metabolita (IPA) migliora l'efficacia dell'anti-PD-1. Popolazione: Pazienti (dati pan-cancro, non specificati nell'abstract) e topi con tumore · Tipo: Studio misto: correlazione umana e sperimentazione animale · Esito: Risposta all'immunoterapia; funzione dei linfociti T CD8 · Direzione: beneficio · Limiti o rischi: Prove umane solo come correlazione; l'efficacia della supplementazione è dimostrata nei topi; numerosità umana non riportata nell'abstract. · Verifica: La parte sulla supplementazione è solo animale.",
        "livello": 6,
-       "indiretta": false
+       "indiretta": true
       },
       {
        "tipo": "PMID",
@@ -1684,17 +1695,6 @@
        "titolo": "Exercise-induced microbiota metabolite enhances CD8 T cell antitumor immunity promoting immunotherapy efficacy.",
        "anno": 2025,
        "nota": "Nei topi con melanoma, l'esercizio fisico aumenta il metabolita microbico formato, che potenzia i linfociti CD8 e l'efficacia dell'inibitore dei checkpoint. Popolazione: Topi con melanoma · Tipo: Studio sperimentale animale (topi) con melanoma · Esito: Efficacia dell'inibitore dei checkpoint; attività dei linfociti Tc1 · Direzione: beneficio · Limiti o rischi: Solo preclinico; l'abstract non riporta dati umani. · Seconda rilettura: La nota dice «l'abstract non riporta dati umani», ma l'abstract indica il formato di origine microbica umana come possibile biomarcatore di immunità antitumorale. Il dato è esplorativo, non un risultato clinico.",
-       "livello": 6,
-       "indiretta": false
-      },
-      {
-       "tipo": "PMID",
-       "id": "37138075",
-       "verificata": true,
-       "esito": "confermata",
-       "titolo": "Targeting PD-L2-RGMb overcomes microbiome-related immunotherapy resistance.",
-       "anno": 2023,
-       "nota": "Nei topi, il microbiota intestinale riduce l'espressione di PD-L2 e della via PD-L2-RGMb; bloccare questa via supera la resistenza all'anti-PD-1 in più modelli murini, inclusi topi colonizzati con feci di un paziente non responder. Popolazione: Topi (germ-free, trattati con antibiotici, colonizzati) · Tipo: Studio sperimentale animale (topi) · Esito: Risposta antitumorale nei modelli murini · Direzione: beneficio · Limiti o rischi: Solo animale: nessun dato umano nell'abstract; il blocco della via PD-L2-RGMb non è testato sull'uomo.",
        "livello": 6,
        "indiretta": true
       }
