@@ -1,0 +1,11 @@
+{
+  "name": "Riposizionamento dei farmaci",
+  "short_name": "Riposizionamento",
+  "lang": "it",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f6f8f8",
+  "theme_color": "#0f766e",
+  "icons": [{"src": "icona.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable"}]
+}

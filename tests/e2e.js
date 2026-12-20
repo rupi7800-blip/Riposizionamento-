@@ -1,0 +1,53 @@
+// Prova nel browser: node tests/e2e.js <porta>   (richiede Playwright)
+const { chromium } = require('playwright');
+const porta = process.argv[2] || '8765';
+const base = `http://localhost:${porta}/`;
+let errori = 0;
+const ok = (c, m) => { console.log(c ? 'ok  ' : 'ERRORE:', m); if (!c) errori++; };
+// match di PROVA, passato solo al test (non è un dato reale e non finisce nel repository)
+const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2026-12-20', sintesi: 'Solo per il test.',
+  meccanismi_patologia: [{ testo: 'Meccanismo di prova', fonti: [{ tipo: 'PMID', id: '1', verificata: false }], pagine_revisionate: [{ piattaforma: 'Prova', titolo: 'Pagina', url: 'https://example.org/' }] }],
+  farmaci: [{ farmaco_id: 'inesistente', motivo: 'x' }, { farmaco_id: 'acetylsalicylic-acid', bersagli_in_comune: ['PTGS2'], motivo: 'Motivo di prova', evidenza: 'prova', fonti: [{ tipo: 'PMID', id: '2', verificata: true }] }],
+  limiti: ['Limite di prova'] }] };
+(async () => {
+  const b = await chromium.launch(); const c = await b.newContext({ serviceWorkers: 'block', viewport: { width: 1100, height: 800 }, deviceScaleFactor: 1 }); const p = await c.newPage();
+  const err = []; p.on('console', m => m.type() === 'error' && err.push(m.text())); p.on('pageerror', e => err.push(String(e)));
+  await p.goto(base); await p.waitForSelector('.scheda');
+  ok(await p.locator('.scheda').count() === 60, 'prima pagina: 60 schede');
+  ok((await p.locator('.conteggio').textContent()).startsWith('366 farmaci'), 'conteggio 366');
+  await p.fill('input[type=search]', 'aspirin'); 
+  ok(await p.locator('.scheda').count() === 1, 'ricerca per sinonimo «aspirin» trova 1 farmaco');
+  await p.fill('input[type=search]', '');
+  await p.fill('input[placeholder^="Bersaglio"]', 'PTGS2');
+  const nP = await p.locator('.scheda').count(); ok(nP > 5, `filtro bersaglio PTGS2: ${nP} farmaci`);
+  await p.fill('input[placeholder^="Bersaglio"]', '');
+  await p.locator('.filtri label', { hasText: 'Sperimentazioni cliniche' }).click();
+  ok((await p.locator('.conteggio').textContent()).startsWith('232 '), 'filtro sperimentazioni = 232 (come nei dati)');
+  await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/elenco.png' });
+  await p.goto(base + '#/farmaco/acetylsalicylic-acid'); await p.waitForSelector('h1');
+  ok((await p.locator('h1').textContent()) === 'Acetylsalicylic Acid', 'scheda farmaco');
+  ok(await p.locator('a[href*="drugbank"]').count() === 1, 'link DrugBank presente');
+  await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/scheda.png' });
+  await p.goto(base + '#/farmaco/lithium'); await p.waitForSelector('h1');
+  ok((await p.content()).includes('DrugBank: «Not found» nel PDF'), 'Litio: avviso DrugBank «Not found» come nel PDF');
+  ok((await p.content()).includes('non riporta bersagli'), 'Litio: avviso bersagli assenti, nessuno inventato');
+  await p.goto(base + '#/patologie'); await p.waitForSelector('h1');
+  ok((await p.content()).includes('Nessun match ancora creato'), 'patologie: stato vuoto onesto');
+  await p.fill('input[aria-label=Patologia]', 'osteoporosi'); await p.click('text=Prepara la richiesta');
+  ok((await p.inputValue('textarea')).includes('«osteoporosi»'), 'richiesta preparata con la patologia');
+  await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/patologie.png' });
+  await p.route('**/dati/match.json', r => r.fulfill({ json: finto }));
+  await p.goto(base + '#/match/prova'); await p.reload(); await p.waitForSelector('h1');
+  ok((await p.content()).includes('Motivo di prova') && (await p.content()).includes('non verificata'), 'match: motivo e fonte non verificata mostrati');
+  ok(await p.locator('a[href="https://example.org/"]').count() === 1, 'match: link alla pagina revisionata');
+  ok((await p.content()).includes('Farmaco non presente nella lista: inesistente'), 'match: farmaco sconosciuto segnalato');
+  ok(!/>0</.test((await p.locator('main').innerHTML())), 'match: nessuno «0» vagante');
+  await p.goto(base + '#/farmaco/%E0%A4%A'); await p.waitForTimeout(300);
+  ok((await p.content()).includes('Farmaco non trovato'), 'hash malformato: nessun errore, messaggio chiaro');
+  await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/match.png' });
+  await p.setViewportSize({ width: 390, height: 800 }); await p.goto(base + '#/farmaci'); await p.waitForSelector('.scheda');
+  ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'telefono: nessuno scorrimento orizzontale');
+  await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/telefono.png' });
+  ok(err.length === 0, 'nessun errore in console' + (err.length ? ': ' + err.join(' | ') : ''));
+  await b.close(); process.exit(errori ? 1 : 0);
+})();
