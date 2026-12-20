@@ -8,7 +8,7 @@ Aggiornato: 2026-12-20
 - Sito statico: elenco con ricerca e filtri, scheda farmaco, sezione «Patologie e match», informazioni, installabile (PWA).
 - Test: `tests/test-dati.js` (dati) e `tests/e2e.js` (browser, desktop e telefono).
 
-- Primo match: «Carcinoma mammario con metastasi ossee» (`dati/match.json`): 7 meccanismi, 17 farmaci in 3 gruppi (A bisfosfonati già standard, B collegamento documentato, C solo bersaglio in comune), 17 farmaci cercati senza collegamento, denosumab fuori lista, 24 prodotti naturali e 24 funghi in sezioni separate.
+- Primo match: «Carcinoma mammario con metastasi ossee» (`dati/match.json`): 7 meccanismi, 17 farmaci in 3 gruppi (A bisfosfonati già standard, B collegamento documentato, C solo bersaglio in comune), 17 farmaci cercati senza collegamento, denosumab fuori lista, 24 prodotti naturali e 23 funghi in sezioni separate.
 - Ogni fonte PMID è stata riletta su PubMed (abstract) in un primo giro da sotto-agenti e, per i punti chiave, da me; una seconda rilettura indipendente è stata fatta sulle frasi scritte nel match. Esito e correzioni: vedi DECISIONI.md.
 - `scripts/referti.py` segna per ogni PMID lo stato del referto in «Revisioni scientifiche» (lettura dell'indice, nessuna modifica a quel repository).
 

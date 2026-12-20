@@ -33,3 +33,12 @@
 - Fonti parziali restano visibili con l'etichetta «verificata solo in parte» e la nota del controllo.
 - Link alle pagine revisionate: i repository GitHub delle piattaforme (per OncoPlatform il file su `main`, verificato); l'indirizzo pubblico dei siti non è scritto nei repository e non è stato inventato.
 - Il campo `referto` è calcolato da `scripts/referti.py` (stato dall'indice di Revisioni scientifiche); da rieseguire se cambiano match o indice.
+
+## 2026-12-20 (revisione del primo match)
+- Seconda rilettura indipendente su PubMed (abstract) di tutte le frasi del match: corrette le note con affermazioni più forti dell'abstract, la fonte sulla vitamina D che riguardava il prostata, il clodronato (agisce il metabolita), il blocco VEGF come «impedisce l'aumento», lo studio colorettale del propranololo con etodolac, il dato non osseo di Stress/propranololo.
+- Phellinus igniarius tolto dai funghi: l'unica fonte riguardava Pholiota adiposa (specie diversa). Oligopin tolto: la fonte riguarda Pycnogenol.
+- Etichette: ibandronato «standard per la classe, una sola prova randomizzata»; fostamatinib con avvertenza sull'elenco di bersagli (quasi tutto il chinoma, anche voci non umane); metformina, vitamina D e omega-3 nel gruppo B ma dichiarati negativi, deboli o osservazionali.
+- Le frasi specifiche del match (note su naturali e funghi) stanno nei dati (`naturali_nota`, `funghi_nota`), non nel codice dell'app.
+- Il service worker risponde con errore di rete pulito se la risorsa non è in cache; `referti.py` ignora record senza stato o indirizzo.
+- Il test dei dati richiede una nota per ogni fonte parziale; il test nel browser prova ora anche non collegati, fuori lista, naturali, funghi e referto.
+- Non ancora trattati: rischi e controindicazioni (domanda aperta a Roberto).

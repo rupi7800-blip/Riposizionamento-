@@ -1612,7 +1612,7 @@
        "esito": "parziale",
        "titolo": "Berberine inhibits inflammatory bone resorption via bitter taste receptors.",
        "anno": 2026,
-       "nota": "Seconda rilettura: Tas2r126 «could be activated by berberine» è nell'abstract. Il verbo «indurre» (aumento di espressione) non c'è: l'abstract parla di attivazione. La via è confermata. Ma l'abstract dice che Tas2r126 è \"activated by berberine\", non che la berberina lo \"induce\" (aumenta l'espressione): la parola «induce» non è nell'abstract letto.",
+       "nota": "Da verificare: Tas2r126 «could be activated by berberine» è nell'abstract. Il verbo «indurre» (aumento di espressione) non c'è: l'abstract parla di attivazione. La via è confermata. Ma l'abstract dice che Tas2r126 è \"activated by berberine\", non che la berberina lo \"induce\" (aumenta l'espressione): la parola «induce» non è nell'abstract letto.",
        "referto": {
         "stato": "non_analizzabile",
         "slug": "PMID-42542055"
@@ -1640,7 +1640,7 @@
        "esito": "parziale",
        "titolo": "Celastrol as an emerging anticancer agent: Current status, challenges and therapeutic strategies.",
        "anno": 2023,
-       "nota": "Seconda rilettura: Rassegna. Le vie e la tossicità/biodisponibilità sono nell'abstract; i «modelli cellulari» non sono specificati nell'abstract. Le vie sono confermate come bersagli nella revisione. \"In modelli cellulari\" non è scritto nell'abstract: l'abstract non specifica il tipo di modello. Confermati nell'abstract: effetti avversi, bassa biodisponibilità orale, finestra terapeutica stretta.",
+       "nota": "Da verificare: Rassegna. Le vie e la tossicità/biodisponibilità sono nell'abstract; i «modelli cellulari» non sono specificati nell'abstract. Le vie sono confermate come bersagli nella revisione. \"In modelli cellulari\" non è scritto nell'abstract: l'abstract non specifica il tipo di modello. Confermati nell'abstract: effetti avversi, bassa biodisponibilità orale, finestra terapeutica stretta.",
        "referto": {
         "stato": "non_analizzabile",
         "slug": "PMID-37196541"
@@ -1669,7 +1669,7 @@
        "esito": "parziale",
        "titolo": "Evidence-based assessment of antiosteoporotic activity of petroleum-ether extract of Cissus quadrangularis Linn. on ovariectomy-induced osteoporosis.",
        "anno": 2009,
-       "nota": "Seconda rilettura: L'abstract dice che l'estratto agisce su ALP e TRAP e favorisce la formazione ossea, ma non dichiara esplicitamente un «aumento» di ALP. La riduzione di TRAP è confermata. \"Aumento di ALP\" non è scritto nell'abstract letto: l'ALP è solo misurata come marcatore.",
+       "nota": "Da verificare: L'abstract dice che l'estratto agisce su ALP e TRAP e favorisce la formazione ossea, ma non dichiara esplicitamente un «aumento» di ALP. La riduzione di TRAP è confermata. \"Aumento di ALP\" non è scritto nell'abstract letto: l'ALP è solo misurata come marcatore.",
        "referto": null
       }
      ]
@@ -1811,10 +1811,10 @@
        "tipo": "PMID",
        "id": "25985156",
        "verificata": true,
-       "esito": "parziale",
+       "esito": "confermata",
        "titolo": "Icariin protects against titanium particle-induced osteolysis and inflammatory response in a mouse calvarial model.",
        "anno": 2015,
-       "nota": "Seconda rilettura: alcuni dettagli non sono confermati dall'abstract.",
+       "nota": "RANKL/OPG e osteoclasti coerenti con l'abstract, che cita anche la riduzione di TNF-α, IL-1β e IL-6.",
        "referto": null
       }
      ]
@@ -1892,7 +1892,7 @@
        "esito": "parziale",
        "titolo": "Liquiritigenin suppresses osteoclastogenesis via multi-target mechanisms involving NF-κB/PI3K-AKT signaling pathways and metabolic reprogramming.",
        "anno": 2026,
-       "nota": "Seconda rilettura: Incoerenza nel record PubMed: il titolo dice «Liquiritigenin», l'abstract dice «Liquiritin (LIQ)». Il file usa «Liquiritina». Il composto va deciso con Roberto. Attenzione al nome: il titolo PubMed dice \"Liquiritigenin suppresses osteoclastogenesis...\", mentre l'abstract letto parla di \"Liquiritin (LIQ)\". Il file usa \"Liquiritina\". Da decidere quale composto è (liquiritina o liquiritigenina).",
+       "nota": "Da verificare: Incoerenza nel record PubMed: il titolo dice «Liquiritigenin», l'abstract dice «Liquiritin (LIQ)». Il file usa «Liquiritina». Il composto va deciso con Roberto. Attenzione al nome: il titolo PubMed dice \"Liquiritigenin suppresses osteoclastogenesis...\", mentre l'abstract letto parla di \"Liquiritin (LIQ)\". Il file usa \"Liquiritina\". Da decidere quale composto è (liquiritina o liquiritigenina).",
        "referto": null
       },
       {
@@ -1941,7 +1941,7 @@
        "esito": "parziale",
        "titolo": "Muscadine grape skin extract can antagonize Snail-cathepsin L-mediated invasion, migration and osteoclastogenesis in prostate and breast cancer cells.",
        "anno": 2015,
-       "nota": "Seconda rilettura: Meccanismo confermato. Nell'abstract non compaiono topi, xenotrapianti né in vivo: «topi nudi» non è supportato.",
+       "nota": "Da verificare: Meccanismo confermato. Nell'abstract non compaiono topi, xenotrapianti né in vivo: «topi nudi» non è supportato.",
        "referto": {
         "stato": "non_analizzabile",
         "slug": "PMID-26069256"
@@ -2000,7 +2000,7 @@
        "esito": "parziale",
        "titolo": "Effects of Resveratrol, Curcumin and Quercetin Supplementation on Bone Metabolism-A Systematic Review.",
        "anno": 2022,
-       "nota": "Seconda rilettura: Revisione sistematica di 36 lavori. L'abstract non dice se i lavori sono preclinici o umani. Revisione sistematica di 36 lavori. L'abstract non dice se i lavori sono preclinici o umani: la frase della scheda «prevalentemente preclinici/di laboratorio» non è nell'abstract letto.",
+       "nota": "Da verificare: Revisione sistematica di 36 lavori. L'abstract non dice se i lavori sono preclinici o umani. Revisione sistematica di 36 lavori. L'abstract non dice se i lavori sono preclinici o umani: la frase della scheda «prevalentemente preclinici/di laboratorio» non è nell'abstract letto.",
        "referto": {
         "stato": "anomalie_da_verificare",
         "slug": "PMID-36079777"
@@ -2094,7 +2094,7 @@
        "esito": "parziale",
        "titolo": "Harnessing Sulforaphane Potential as a Chemosensitizing Agent: A Comprehensive Review.",
        "anno": 2024,
-       "nota": "Seconda rilettura: Revisione. L'abstract dice «ongoing preclinical and clinical investigations»; «prevalentemente preclinici» non è detto. Revisione (non studio primario). L'abstract cita \"ongoing preclinical and clinical investigations\": la frase della scheda \"dati prevalentemente preclinici\" non è esplicitata nell'abstract.",
+       "nota": "Da verificare: Revisione. L'abstract dice «ongoing preclinical and clinical investigations»; «prevalentemente preclinici» non è detto. Revisione (non studio primario). L'abstract cita \"ongoing preclinical and clinical investigations\": la frase della scheda \"dati prevalentemente preclinici\" non è esplicitata nell'abstract.",
        "referto": {
         "stato": "anomalie_da_verificare",
         "slug": "PMID-38254735"
@@ -2197,7 +2197,7 @@
        "esito": "confermata",
        "titolo": "Effect of Agaricus sylvaticus supplementation on nutritional status and adverse events of chemotherapy of breast cancer: a randomized, placebo-controlled, double-blind clinical trial.",
        "anno": 2013,
-       "nota": "Studio randomizzato, controllato con placebo, in doppio cieco, su 46 donne con tumore del seno di stadio II-III in chemioterapia: integratore a 2,1 g al giorno o placebo. Nel gruppo con il fungo miglioramento dei parametri clinici e delle funzioni gastrointestinali; scarso appetito ridotto — Il riassunto descrive un RCT in doppio cieco con 46 pazienti; esiti clinici e nutrizionali. Nessun dato antitumorale.",
+       "nota": "Il riassunto descrive un RCT in doppio cieco con 46 pazienti; esiti clinici e nutrizionali. Nessun dato antitumorale.",
        "referto": null
       }
      ],
@@ -2218,7 +2218,7 @@
        "esito": "confermata",
        "titolo": "A novel acid polysaccharide from Boletus edulis: extraction, characteristics and antitumor activities in vitro.",
        "anno": 2021,
-       "nota": "Peso molecolare circa 6,0 × 10^6 Da; contiene galattosio, glucosio, xilosio, mannosio, acido glucuronico e galatturonico. In vitro inibisce la proliferazione di cellule MDA-MB-231 (mammella) e Ca761 con apoptosi. — Solo in vitro.",
+       "nota": "Solo in vitro.",
        "referto": null
       }
      ],
@@ -2239,7 +2239,7 @@
        "esito": "confermata",
        "titolo": "Cytotoxic, Antioxidant, Antibiofilm, and Antimicrobial Activities of Mushroom Species from Turkey.",
        "anno": 2023,
-       "nota": "Sette funghi turchi (tra cui C. cornucopioides e Lepista nuda): C. cornucopioides e L. nuda hanno la più alta attività antimicrobica; C. cornucopioides mostra una selettività citotossica maggiore sulla linea di tumore del seno MCF-7 rispetto alla linea normale testata. I valori per singola — Selettività su MCF-7 rispetto alla linea normale; in vitro.",
+       "nota": "Selettività su MCF-7 rispetto alla linea normale; in vitro.",
        "referto": null
       }
      ],
@@ -2260,7 +2260,7 @@
        "esito": "parziale",
        "titolo": "Preparation and Characterization of Dictyophora indusiata Polysaccharide-Zinc Complex and Its Augmented Antiproliferative Activity on Human Cancer Cells.",
        "anno": 2015,
-       "nota": "Seconda rilettura: Il titolo PubMed non contiene «osteosarcoma». S-180, HCC-LM3 e Phallus indusiata non compaiono nell'abstract. Confermati: MCF-7 vitalità 18,1% a 250 µg/mL e ROS 305%. Cellule tumorali: MCF-7 con complesso polisaccaride-zinco (vitalità 18,1% a 250 µg/mL); HCC-LM3 a 2,5 mg/mL per 24-72 ore (specie non indicata nel titolo: Dictyophora sp.); cellule di sarcoma murino S-180 (definite «osteosarcoma» nel titolo) con apoptosi; MCF-7 con estratto di Phallus indu — In vitro; la scheda la presenta come dato di vitalità di MCF-7.",
+       "nota": "Da verificare: Il titolo PubMed non contiene «osteosarcoma». S-180, HCC-LM3 e Phallus indusiata non compaiono nell'abstract. Confermati: MCF-7 vitalità 18,1% a 250 µg/mL e ROS 305%. In vitro; la scheda la presenta come dato di vitalità di MCF-7.",
        "referto": null
       }
      ],
@@ -2281,7 +2281,7 @@
        "esito": "confermata",
        "titolo": "Identification and Cytotoxic Activities of Two New Trichothecenes and a New Cuparane-Type Sesquiterpenoid from the Cultures of the Mushroom Engleromyces goetzii.",
        "anno": 2015,
-       "nota": "Isolati dalle colture insieme a tre composti nuovi (i tricoteceni engleromiconi A e B e il sesquiterpenoide infuscolo F); il trichotecinolo A ha mostrato IC50 di 0,006 µM su cellule di cancro al seno MCF-7. Il riassunto non riporta dati di tossicità. — Nell'abstract il composto è «trichothecinol A» (10): corrisponde al «trichotecinolo A» della scheda. Il riassunto non riporta tossicità.",
+       "nota": "Nell'abstract il composto è «trichothecinol A» (10): corrisponde al «trichotecinolo A» della scheda. Il riassunto non riporta tossicità.",
        "referto": null
       }
      ],
@@ -2302,7 +2302,7 @@
        "esito": "parziale",
        "titolo": "Fomes fomentarius Ethanol Extract Exerts Inhibition of Cell Growth and Motility Induction of Apoptosis via Targeting AKT in Human Breast Cancer MDA-MB-231 Cells.",
        "anno": 2019,
-       "nota": "Seconda rilettura: Confermati: FFE su MDA-MB-231, MMP-9, Akt, apoptosi. Non è nell'abstract il polisaccaride su A549 (12 kDa, rotture del filamento). In cellule di tumore della mammella MDA-MB-231, un estratto etanolico riduce vitalità, migrazione e MMP-9 e induce apoptosi inibendo la via PI3K/AKT. Un polisaccaride estratto dal corpo fruttifero (12 kDa) induce apoptosi in cellule di polmone A549 a 25-100 µg/mL, con rotture a singolo filam — Solo in vitro.",
+       "nota": "Da verificare: Confermati: FFE su MDA-MB-231, MMP-9, Akt, apoptosi. Non è nell'abstract il polisaccaride su A549 (12 kDa, rotture del filamento). Solo in vitro.",
        "referto": null
       },
       {
@@ -2312,7 +2312,7 @@
        "esito": "confermata",
        "titolo": "Fomes fomentarius and Tricholoma anatolicum (Agaricomycetes) Extracts Exhibit Significant Multiple Drug-Resistant Modulation Activity in Drug-Resistant Breast Cancer Cells.",
        "anno": 2020,
-       "nota": "In cellule di tumore della mammella MCF-7 resistenti a vincristina e paclitaxel, gli estratti di F. fomentarius e di un altro fungo hanno mostrato IC50 di 1,08-2,83 mg/mL e l'estratto metanolico di F. fomentarius ha mostrato capacità di invertire la resistenza ai farmaci; un polisaccaride ex — Solo in vitro; attività di modulazione della resistenza multipla.",
+       "nota": "Solo in vitro; attività di modulazione della resistenza multipla.",
        "referto": null
       }
      ],
@@ -2333,7 +2333,7 @@
        "esito": "parziale",
        "titolo": "Bioactive terpenoids and sterols from the fruiting bodies of Fomitopsis pinicola.",
        "anno": 2025,
-       "nota": "Seconda rilettura: Confermati: 51 composti, 16 nuovi, citotossicità MCF-7 (IC50 11,01-31,92 µM), composto 7 a 9,22 µM (α-glucosidasi). Non nell'abstract: pinicolasin J 1,81 µM sui neutrofili e inibizione della steroide solfatasi. Classe dominante del corpo fruttifero: 51 composti in uno studio, 16 nuovi. Pinicolasin J: IC50 1,81 µM sulla produzione di anione superossido nei neutrofili (il più potente tra 32 triterpeni saggiati). Tre lanostani inibiscono la steroide solfatasi (IC50 10-16 µM). Alcuni lanostani sono cito — Dato di laboratorio.",
+       "nota": "Da verificare: Confermati: 51 composti, 16 nuovi, citotossicità MCF-7 (IC50 11,01-31,92 µM), composto 7 a 9,22 µM (α-glucosidasi). Non nell'abstract: pinicolasin J 1,81 µM sui neutrofili e inibizione della steroide solfatasi. Dato di laboratorio.",
        "referto": null
       }
      ],
@@ -2354,7 +2354,7 @@
        "esito": "parziale",
        "titolo": "[Thermosensitive gel of polysaccharide from Ganoderma applanatum combined with paclitaxel for mice with 4T1 breast cancer].",
        "anno": 2020,
-       "nota": "Seconda rilettura: Confermato il modello di topi 4T1 con PGA-TG e paclitaxel. Non nell'abstract: ratti con epatocarcinoma da dietilnitrosammina e profilo di sicurezza. Topi con tumore del seno 4T1: gel termosensibile di polisaccaride con paclitaxel con minore crescita tumorale in combinazione (2,25 e 1,125 mg per topo, due somministrazioni); ratti con epatocarcinoma da dietilnitrosammina: estratto di cui il riassunto riporta un profilo di sicurezza favor — Titolo: «mice with 4T1 breast cancer»; esito in vitro e nel topo come descritto nell'abstract.",
+       "nota": "Da verificare: Confermato il modello di topi 4T1 con PGA-TG e paclitaxel. Non nell'abstract: ratti con epatocarcinoma da dietilnitrosammina e profilo di sicurezza. Titolo: «mice with 4T1 breast cancer»; esito in vitro e nel topo come descritto nell'abstract.",
        "referto": null
       },
       {
@@ -2364,7 +2364,7 @@
        "esito": "parziale",
        "titolo": "Effect of Ganoderma applanatum polysaccharides on MAPK/ERK pathway affecting autophagy in breast cancer MCF-7 cells.",
        "anno": 2020,
-       "nota": "Seconda rilettura: Confermati: MCF-7, proliferazione, migrazione, autofagia, ERK/p38/JNK. I polisaccaridi inducono in vitro apoptosi e autofagia in cellule di tumore della mammella, citochine infiammatorie e caspasi in cellule HeLa; un estratto metanolico è citotossico su cellule A549 e HepG2. — Confermati MCF-7 (proliferazione, migrazione, autofagia). Non compaiono nell'abstract letto le cellule HeLa né le citochine infiammatorie della scheda.",
+       "nota": "Da verificare: Confermati: MCF-7, proliferazione, migrazione, autofagia, ERK/p38/JNK. Confermati MCF-7 (proliferazione, migrazione, autofagia). Non compaiono nell'abstract letto le cellule HeLa né le citochine infiammatorie della scheda.",
        "referto": null
       }
      ],
@@ -2385,7 +2385,7 @@
        "esito": "parziale",
        "titolo": "GSP-2, a polysaccharide extracted from Ganoderma sinense, is a novel toll-like receptor 4 agonist.",
        "anno": 2019,
-       "nota": "Seconda rilettura: Confermato il meccanismo TLR4 su macrofagi e le citochine. Non nell'abstract: il modello 4T1 nel topo e la riduzione della crescita tumorale con PI3K/AKT. I polisaccaridi attivano cellule immunitarie in vitro (citochine, recettore TLR4 per GSP-2) e, nel modello 4T1 del topo, un polisaccaride riduce la crescita del tumore con apoptosi e via PI3K/AKT. — Confermato il meccanismo TLR4 su macrofagi. Il modello 4T1 nel topo della scheda non compare nell'abstract.",
+       "nota": "Da verificare: Confermato il meccanismo TLR4 su macrofagi e le citochine. Non nell'abstract: il modello 4T1 nel topo e la riduzione della crescita tumorale con PI3K/AKT. Confermato il meccanismo TLR4 su macrofagi. Il modello 4T1 nel topo della scheda non compare nell'abstract.",
        "referto": null
       },
       {
@@ -2395,7 +2395,7 @@
        "esito": "parziale",
        "titolo": "Overview of Ganoderma sinense polysaccharide-an adjunctive drug used during concurrent Chemo/Radiation therapy for cancer treatment in China.",
        "anno": 2017,
-       "nota": "Due revisioni sul polisaccaride GSP e sulle compresse approvate in Cina nel 2010 come coadiuvante di chemio e radioterapia: studi di base e preclinici con effetti antitumorali, antiossidanti e sulle citopenie; tutti gli studi clinici sulle compresse non sono stati trovati né ottenuti dai p — Confermato che la rassegna riporta studi di base e preclinici e nessuno studio clinico reperito. La parte sulla mammella (rassegna multi-specie citata nella scheda) non compare in questo abstract.",
+       "nota": "Confermato che la rassegna riporta studi di base e preclinici e nessuno studio clinico reperito. La parte sulla mammella (rassegna multi-specie citata nella scheda) non compare in questo abstract.",
        "referto": null
       },
       {
@@ -2405,7 +2405,7 @@
        "esito": "parziale",
        "titolo": "Structural clarification of mannoglucan GSBP-2 from Ganoderma sinense and its effects on triple-negative breast cancer migration and invasion.",
        "anno": 2024,
-       "nota": "Seconda rilettura: Confermati: MDA-MB-231 (GSBP-2), EMT, PI3K/Akt, HUVEC. Non nell'abstract: HT1080 (EC50 35,97 µM), esochinasi 2, MTH1, PBMC/RAW, meroterpenoidi con protezione di epatociti e cardiomiociti. Cellule tumorali: MDA-MB-231 (GSBP-2), HT1080 (steroide con EC50 35,97 µM), esochinasi 2 e MTH1 come bersagli. Cellule immunitarie umane e di topo (PBMC, RAW 264.7, macrofagi, cellule con TLR4) stimolate dai polisaccaridi. Meroterpenoidi con protezione di epatociti e cardiomiociti. — In vitro (TNBC).",
+       "nota": "Da verificare: Confermati: MDA-MB-231 (GSBP-2), EMT, PI3K/Akt, HUVEC. Non nell'abstract: HT1080 (EC50 35,97 µM), esochinasi 2, MTH1, PBMC/RAW, meroterpenoidi con protezione di epatociti e cardiomiociti. In vitro (TNBC).",
        "referto": null
       }
      ],
@@ -2426,7 +2426,7 @@
        "esito": "confermata",
        "titolo": "A phase I/II trial of a polysaccharide extract from Grifola frondosa (Maitake mushroom) in breast cancer patients: immunological effects.",
        "anno": 2009,
-       "nota": "Studio di fase I/II su un estratto polisaccaridico in pazienti con tumore al seno: nessuna tossicità dose-limitante, due ritiri per effetti lievi; effetti immunologici non proporzionali alla dose. — Fase I/II; ci sono i ritiri per effetti collaterali di grado I e nessuna tossicità dose-limitante.",
+       "nota": "Fase I/II; ci sono i ritiri per effetti collaterali di grado I e nessuna tossicità dose-limitante.",
        "referto": null
       }
      ],
@@ -2447,7 +2447,7 @@
        "esito": "confermata",
        "titolo": "Corallocins A-C, Nerve Growth and Brain-Derived Neurotrophic Factor Inducing Metabolites from the Mushroom Hericium coralloides.",
        "anno": 2016,
-       "nota": "Inducono NGF e/o BDNF in cellule di astrocitoma umano 1321N1 in coltura; la corallocina B inibisce la crescita di cellule HUVEC, MCF-7 e KB-3-1 (Wittstein 2016). — Dato in vitro.",
+       "nota": "Dato in vitro.",
        "referto": null
       }
      ],
@@ -2465,10 +2465,10 @@
        "tipo": "PMID",
        "id": "42300318",
        "verificata": true,
-       "esito": "parziale",
+       "esito": "confermata",
        "titolo": "Exploring the Therapeutic Potential of an Iron(III)-Polysaccharide Complex Derived from Hypsizygus ulmarius.",
        "anno": 2026,
-       "nota": "Seconda rilettura: alcuni dettagli non sono confermati dall'abstract.",
+       "nota": "Effetto su linee di tumore triplo negativo con arresto G2/M (in vitro); l'abstract riporta anche l'allungamento di APTT e TT, con PT invariato.",
        "referto": null
       }
      ],
@@ -2489,7 +2489,7 @@
        "esito": "confermata",
        "titolo": "Furan Derivatives and Polyketides from the Fungus Irpex lacteus.",
        "anno": 2021,
-       "nota": "Nessuna citotossicità su cellule MCF-7 e HeLa a 10 µM. — Esito negativo (nessuna citotossicità a 10 µM): coerente con la voce della scheda.",
+       "nota": "Esito negativo (nessuna citotossicità a 10 µM): coerente con la voce della scheda.",
        "referto": null
       }
      ],
@@ -2510,7 +2510,7 @@
        "esito": "parziale",
        "titolo": "Sulfated polysaccharides of Laetiporus sulphureus fruiting bodies exhibit anti-breast cancer activity through cell cycle arrest, apoptosis induction, and inhibiting cell migration.",
        "anno": 2024,
-       "nota": "Seconda rilettura: Confermati: MDA-MB-231 con SPS selettivo, cellula normale di mammella come controllo. Non nell'abstract: A549/LSPS2, HepG2/Huh7 e micelio a 15 µg/mL. Cellule MDA-MB-231 (mammella triplo negativo): SPS selettivo sulle cellule tumorali; cellule A549: LSPS2 riduce la vitalità in modo dipendente da dose e tempo; epatocarcinoma HepG2 e Huh7: l'estratto etanolico di micelio a 15 µg/mL induce apoptosi. — In vitro; anche cellula normale di mammella come controllo.",
+       "nota": "Da verificare: Confermati: MDA-MB-231 con SPS selettivo, cellula normale di mammella come controllo. Non nell'abstract: A549/LSPS2, HepG2/Huh7 e micelio a 15 µg/mL. In vitro; anche cellula normale di mammella come controllo.",
        "referto": null
       }
      ],
@@ -2531,7 +2531,7 @@
        "esito": "parziale",
        "titolo": "Cytotoxic Proteins from King Tuber Oyster Medicinal Mushroom, Pleurotus tuber-regium (Agaricomycetes), Sclerotium against Human MDA-MB-231 Breast Cancer Cells.",
        "anno": 2022,
-       "nota": "Seconda rilettura: Confermati: MDA-MB-231, PS60, IC50 0,75 µg/mL, apoptosi e ciclo cellulare. Non nell'abstract: ratto con tetracloruro di carbonio e marcatori di fegato e rene. Nel ratto con tetracloruro di carbonio lo sclerozio migliora la capacità antiossidante e riduce i marcatori di danno al fegato e al rene; le frazioni proteiche agiscono su apoptosi e ciclo cellulare in cellule di mammella in vitro. Sono dati di laboratorio e animali. — In vitro.",
+       "nota": "Da verificare: Confermati: MDA-MB-231, PS60, IC50 0,75 µg/mL, apoptosi e ciclo cellulare. Non nell'abstract: ratto con tetracloruro di carbonio e marcatori di fegato e rene. In vitro.",
        "referto": null
       }
      ],
@@ -2552,7 +2552,7 @@
        "esito": "parziale",
        "titolo": "Anticancer and antimicrobial activities and chemical composition of the birch mazegill mushroom Lenzites betulina (higher Basidiomycetes).",
        "anno": 2014,
-       "nota": "Seconda rilettura: Confermati: MDA-MB-231, IC50 51,46 µg/mL, 83,15% a 200 µg/mL, attività antimicrobica moderata. Non nell'abstract: estratto metanolico su HeLa e SMMC-7721. Estratto etanolico su cellule di carcinoma mammario MDA-MB-231: IC50 51,46 µg/mL, inibizione dell'83,15% a 200 µg/mL; attività antimicrobica moderata. Estratto metanolico su HeLa e SMMC-7721: citotossicità debole. Dati di laboratorio, nessuna indicazione d'uso. — In vitro.",
+       "nota": "Da verificare: Confermati: MDA-MB-231, IC50 51,46 µg/mL, 83,15% a 200 µg/mL, attività antimicrobica moderata. Non nell'abstract: estratto metanolico su HeLa e SMMC-7721. In vitro.",
        "referto": null
       }
      ],
@@ -2593,7 +2593,7 @@
        "esito": "parziale",
        "titolo": "Morchella conica, Morchella esculenta and Morchella delicosa Induce Apoptosis in Breast and Colon Cancer Cell Lines via Pro-apoptotic and Anti-apoptotic Regulation.",
        "anno": 2025,
-       "nota": "Seconda rilettura: Confermati: tre specie di Morchella, MCF-7 e SW-480, IC50 0,02-0,68 mg/mL, Bax/caspasi/Bcl-2. Non nell'abstract: olio di M. esculenta su HeLa, HCT-116 e MCF-7 con GI50 19,5-31,3 µg/mL. Estratti di tre specie di Morchella su cellule di tumore al seno (MCF-7) e del colon (SW-480): IC50 da 0,02 a 0,68 mg/mL con aumento di Bax e caspasi e calo di Bcl-2; l'olio di M. esculenta su cellule HeLa, HCT-116 e MCF-7 ha mostrato GI50 di 19,5-31,3 microgrammi/mL. — In vitro. Il riassunto indica IC50 0,02-0,68 mg/mL.",
+       "nota": "Da verificare: Confermati: tre specie di Morchella, MCF-7 e SW-480, IC50 0,02-0,68 mg/mL, Bax/caspasi/Bcl-2. Non nell'abstract: olio di M. esculenta su HeLa, HCT-116 e MCF-7 con GI50 19,5-31,3 µg/mL. In vitro. Il riassunto indica IC50 0,02-0,68 mg/mL.",
        "referto": null
       }
      ],
@@ -2614,7 +2614,7 @@
        "esito": "confermata",
        "titolo": "Comparative Analysis of Antioxidant and Anticancer Activities of Fruiting Bodies, Mycelial Biomass and Culture Liquid of Omphalotus olearius OBCC 2503 (Agaricomycetes) from Turkey.",
        "anno": 2022,
-       "nota": "Estratti di corpo fruttifero, micelio e colture liquide di O. olearius: effetto antiproliferativo su cellule A549, Caco2 e MCF-7 e tossicità su Artemia salina; nessuna indicazione d'uso. — In vitro; tossicità su Artemia salina riportata nell'abstract.",
+       "nota": "In vitro; tossicità su Artemia salina riportata nell'abstract.",
        "referto": null
       }
      ],
@@ -2635,7 +2635,7 @@
        "esito": "confermata",
        "titolo": "A novel antitumor protein from the mushroom Pholiota nameko induces apoptosis of human breast adenocarcinoma MCF-7 cells in vivo and modulates cytokine secretion in mice bearing MCF-7 xenografts.",
        "anno": 2020,
-       "nota": "Topi BALB/c con xenotrapianto di cellule MCF-7 (come nel riassunto): la proteina PNAP inibisce la proliferazione del tumore solido; dosi e numero di animali non riportati. — Modello murino di xenotrapianto MCF-7.",
+       "nota": "Modello murino di xenotrapianto MCF-7.",
        "referto": null
       }
      ],
@@ -2656,7 +2656,7 @@
        "esito": "parziale",
        "titolo": "A Review on the Extraction, Structural Analysis, and Antitumor Mechanisms of Sanghuangporus Polysaccharides.",
        "anno": 2025,
-       "nota": "Seconda rilettura: Rassegna. Cita la mammella tra i tumori studiati. «Soprattutto in vitro» non è nell'abstract. Gli effetti antitumorali dei polisaccaridi su stomaco, fegato, colon, mammella e prostata sono descritti soprattutto in vitro. — Rassegna: cita la mammella tra i tumori studiati. Il fatto che gli effetti siano descritti «soprattutto in vitro» non compare nell'abstract.",
+       "nota": "Da verificare: Rassegna. Cita la mammella tra i tumori studiati. «Soprattutto in vitro» non è nell'abstract. Rassegna: cita la mammella tra i tumori studiati. Il fatto che gli effetti siano descritti «soprattutto in vitro» non compare nell'abstract.",
        "referto": null
       }
      ],
@@ -2677,7 +2677,7 @@
        "esito": "confermata",
        "titolo": "Isolation of galactosaminoglycan moiety (CO-N) from protein-bound polysaccharide of Cordyceps ophioglossoides and its effects against murine tumors.",
        "anno": 1989,
-       "nota": "CO-N nel topo: frena il Sarcoma 180 intraperitoneale, prolunga la vita con tumori ascitici (Ehrlich, IMC), frena l'Ehrlich solido per via intratumorale e il carcinoma mammario MM46 per via endovenosa a basse dosi; effetto citocida in vitro su cellule IMC e P388D1. Numero di animali e dosi — Nell'abstract il nome è «Cordyceps ophioglossoides» (nomenclatura del 1989). Studio nel topo con MM46, carcinoma mammario, per via endovenosa a basse dosi.",
+       "nota": "Nell'abstract il nome è «Cordyceps ophioglossoides» (nomenclatura del 1989). Studio nel topo con MM46, carcinoma mammario, per via endovenosa a basse dosi.",
        "referto": null
       }
      ],
@@ -2698,7 +2698,7 @@
        "esito": "parziale",
        "titolo": "Efficacy of Huaier granule in patients with breast cancer.",
        "anno": 2019,
-       "nota": "Seconda rilettura: Confermati: studio retrospettivo su 284 pazienti, DFS mediana 112,61 vs 91,43 mesi. Non nell'abstract: la coorte appaiata e lo stomaco. L'abstract non nomina Trametes robiniophila (Huaier). Studi retrospettivi su tumori della mammella (sopravvivenza libera da malattia mediana 112,61 contro 91,43 mesi in uno studio con 284 pazienti; un'altra coorte con appaiamento riporta rapporti di rischio favorevoli) e dello stomaco (stadio IIb con Huaier più chemioterapia a base di S-1: so — Studio retrospettivo su 284 pazienti con tumore mammario.",
+       "nota": "Da verificare: Confermati: studio retrospettivo su 284 pazienti, DFS mediana 112,61 vs 91,43 mesi. Non nell'abstract: la coorte appaiata e lo stomaco. L'abstract non nomina Trametes robiniophila (Huaier). Studio retrospettivo su 284 pazienti con tumore mammario.",
        "referto": null
       },
       {
@@ -2708,7 +2708,7 @@
        "esito": "parziale",
        "titolo": "Traditional Chinese biomedical preparation (Huaier Granule) for breast cancer: a PRISMA-compliant meta-analysis.",
        "anno": 2020,
-       "nota": "Seconda rilettura: Confermati: meta-analisi PRISMA su 27 studi e 2562 pazienti con carcinoma mammario. Non nell'abstract: la meta-analisi su carcinoma epatico (24 studi, 2664 casi). Meta-analisi su tumori della mammella (27 studi, 2562 pazienti): migliorati risposta, qualità di vita, sopravvivenza globale a 2, 3 e 5 anni e sopravvivenza libera da malattia; minore mielosoppressione ed epatotossicità. Meta-analisi su carcinoma epatico (24 studi, 2664 casi): recidive rid — Meta-analisi (PRISMA) su 27 studi.",
+       "nota": "Da verificare: Confermati: meta-analisi PRISMA su 27 studi e 2562 pazienti con carcinoma mammario. Non nell'abstract: la meta-analisi su carcinoma epatico (24 studi, 2664 casi). Meta-analisi (PRISMA) su 27 studi.",
        "referto": null
       }
      ],

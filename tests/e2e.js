@@ -8,6 +8,9 @@ const ok = (c, m) => { console.log(c ? 'ok  ' : 'ERRORE:', m); if (!c) errori++;
 const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2026-12-20', sintesi: 'Solo per il test.',
   meccanismi_patologia: [{ testo: 'Meccanismo di prova', fonti: [{ tipo: 'PMID', id: '1', verificata: false }], pagine_revisionate: [{ piattaforma: 'Prova', titolo: 'Pagina', url: 'https://example.org/' }] }],
   farmaci: [{ farmaco_id: 'inesistente', motivo: 'x' }, { farmaco_id: 'acetylsalicylic-acid', bersagli_in_comune: ['PTGS2'], motivo: 'Motivo di prova', evidenza: 'prova', fonti: [{ tipo: 'PMID', id: '2', verificata: true }] }],
+  non_collegati: [{ farmaco_id: 'metformin', motivo: 'Non collegato di prova' }], fuori_lista: [{ nome: 'Fuori lista di prova', motivo: 'm', fonti: [{ tipo: 'PMID', id: '3', verificata: true, esito: 'parziale', nota: 'Nota parziale di prova', referto: { stato: 'non_analizzabile', slug: 'PMID-3' } }] }],
+  naturali_nota: 'Nota naturali di prova', naturali: [{ nome: 'Naturale di prova', fonti: [{ tipo: 'PMID', id: '4', verificata: true, esito: 'confermata' }] }],
+  funghi_nota: 'Nota funghi di prova', funghi: [{ nome: 'Fungo di prova', fonti: [{ tipo: 'PMID', id: '5', verificata: true, esito: 'confermata', referto: null }] }],
   limiti: ['Limite di prova'] }] };
 (async () => {
   const b = await chromium.launch(); const c = await b.newContext({ serviceWorkers: 'block', viewport: { width: 1100, height: 800 }, deviceScaleFactor: 1 }); const p = await c.newPage();
@@ -40,6 +43,8 @@ const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2
   await p.goto(base + '#/match/prova'); await p.reload(); await p.waitForSelector('h1');
   ok((await p.content()).includes('Motivo di prova') && (await p.content()).includes('non verificata'), 'match: motivo e fonte non verificata mostrati');
   ok(await p.locator('a[href="https://example.org/"]').count() === 1, 'match: link alla pagina revisionata');
+  const html = await p.content();
+  ok(['Non collegato di prova', 'Fuori lista di prova', 'Naturale di prova', 'Fungo di prova', 'Nota naturali di prova', 'Nota funghi di prova', 'verificata solo in parte', 'risulta «non analizzabile»', 'non presente nell\'indice'].every(t => html.includes(t)), 'match: sezioni extra, nota parziale e referto mostrati');
   ok((await p.content()).includes('Farmaco non presente nella lista: inesistente'), 'match: farmaco sconosciuto segnalato');
   ok(!/>0</.test((await p.locator('main').innerHTML())), 'match: nessuno «0» vagante');
   await p.goto(base + '#/farmaco/%E0%A4%A'); await p.waitForTimeout(300);

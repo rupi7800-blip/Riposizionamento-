@@ -235,10 +235,10 @@ function vistaMatch(id) {
     (m.fuori_lista || []).length ? h('div', {}, h('h2', {}, 'Fuori dalla lista del PDF'),
       ...m.fuori_lista.map(x => h('div', { class: 'riquadro' }, h('h3', {}, x.nome), h('p', {}, x.motivo), fonti(x.fonti)))) : null,
     (m.naturali || []).length ? h('div', {}, h('h2', {}, 'Prodotti naturali e integratori (sezione separata)'),
-      h('p', { class: 'tenue' }, m.naturali_nota || ''),
+      m.naturali_nota && h('p', { class: 'tenue' }, m.naturali_nota),
       ...m.naturali.map(x => h('div', { class: 'riquadro' }, h('h3', {}, x.nome), x.livello_galenic && h('p', { class: 'tenue' }, 'Livello nella piattaforma Galenic: ' + x.livello_galenic), fonti(x.fonti)))) : null,
     (m.funghi || []).length ? h('div', {}, h('h2', {}, 'Funghi (Manuale di Micologia)'),
-      h('p', { class: 'tenue' }, m.funghi_nota || ''),
+      m.funghi_nota && h('p', { class: 'tenue' }, m.funghi_nota),
       ...m.funghi.map(x => h('div', { class: 'riquadro' }, h('h3', {}, x.nome), fonti(x.fonti), x.pagina ? pagineDi([x.pagina]) : null))) : null,
     (m.limiti || []).length ? h('div', { class: 'riquadro avviso' }, h('strong', {}, 'Limiti e cose non verificate'), h('ul', {}, m.limiti.map(l => h('li', {}, l)))) : null,
     h('p', { class: 'tenue' }, 'Sono ipotesi di ricerca da verificare, non indicazioni di cura.'));
