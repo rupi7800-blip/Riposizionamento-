@@ -51,11 +51,12 @@ function fonti(lista) {
     const et = `${f.tipo || 'fonte'} ${f.id || ''}`.trim();
     const ok = f.verificata === true;
     const a = link(et, urlFonte(f));
+    const livello = f.livello ? h('span', { class: 'pillola' + (f.indiretta ? ' avviso' : '') }, `livello ${f.livello}${f.indiretta ? ' · prova indiretta' : ''}`) : null;
     const stato = !ok ? 'non verificata' : f.esito === 'parziale' ? 'verificata solo in parte' : 'verificata';
     const dettagli = !(f.titolo || f.nota || f.tipo === 'PMID') ? null : h('details', {}, h('summary', {}, (f.titolo ? f.titolo + (f.anno ? ` (${f.anno})` : '') : 'dettagli')),
       f.nota && h('p', {}, f.nota),
       f.tipo === 'PMID' && h('p', { class: 'tenue' }, f.referto ? `Revisioni scientifiche: lo studio risulta «${REFERTO[f.referto.stato] || f.referto.stato}» (${f.referto.slug}); indirizzo del referto da definire.` : 'Revisioni scientifiche: studio non presente nell\'indice.'));
-    return h('div', { class: ok ? '' : 'nv' }, a || et, ' · ' + stato, dettagli);
+    return h('div', { class: ok ? '' : 'nv' }, a || et, ' · ' + stato, ' ', livello, dettagli);
   }));
 }
 const pagineDi = lista => lista && lista.length ? h('div', { class: 'fonti' }, lista.map(p => link(`${p.piattaforma || 'pagina'}: ${p.titolo || p.url}`, p.url))) : null;
@@ -282,7 +283,9 @@ function vistaPiano() {
           mec.nota && h('p', {}, mec.nota),
           (mec.bersagli_pdf || []).length > 0 && h('p', { class: 'tenue' }, 'Bersagli cercati nel PDF: ' + mec.bersagli_pdf.join(', ')),
           l.length ? h('ul', {}, l.map(riga)) : h('p', { class: 'tenue' }, 'Nessun farmaco del PDF abbinato.')); }),
-      ...(mod.temi || []).map(t => h('details', {}, h('summary', {}, `${t.nome} (${t.fonti.length} fonti)`), fonti(t.fonti))),
+      mod.criterio_ordine && h('div', { class: 'riquadro' }, h('strong', {}, 'Come sono ordinati i temi'), h('p', {}, mod.criterio_ordine),
+        h('ul', {}, Object.entries(mod.livelli_prova || {}).map(([k, v]) => h('li', {}, `Livello ${k}: ${v}`)))),
+      ...(mod.temi || []).map((t, i) => h('details', {}, h('summary', {}, `${i + 1}. ${t.nome} · prova più forte: livello ${t.prova_piu_forte}${t.indiretta_soltanto ? ' (solo prove indirette, non su pazienti con cancro)' : ''} · ${t.fonti.length} fonti`), fonti(t.fonti))),
       (mod.lacune || []).length ? h('details', {}, h('summary', {}, `Cosa non abbiamo trovato (${mod.lacune.length})`), h('ul', {}, mod.lacune.map(l => h('li', {}, l)))) : null,
       h('p', {}, h('strong', {}, 'Leve dell\u2019ospite: '), mod.leve_ospite.join(', ')))),
     (piano.avvertenze || []).length ? h('div', { class: 'riquadro avviso' }, h('h2', {}, 'Avvertenze sulle fonti della conversazione'), ...piano.avvertenze.map(a => h('div', {}, h('p', {}, a.testo), fonti(a.fonti)))) : null,

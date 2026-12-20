@@ -55,3 +55,8 @@
 - Modello a comparti e codice Python: nel sito come «solo didattico», copiati senza modifiche.
 - M4: 32 temi, 156 fonti cercate su PubMed da sotto-agenti Haiku e rilette una seconda volta da altri tre. Le fonti con dettagli non confermati dall'abstract sono «verificata solo in parte» con la nota di rilettura. Escluse: un editoriale senza abstract (39801944) e una scoping review incoerente (39717397). Dove le prove mancano (grounding in pazienti, miochine in pazienti, forest bathing in pazienti…) lo dice la sezione «Cosa non abbiamo trovato».
 - Non sono state lette le note di correzione di alcune pubblicazioni (segnalate nel record PubMed): i verdetti su quelle fonti sono provvisori.
+
+## 2026-12-20 (M4 riordinato per forza delle prove)
+- Scelta di Roberto: M4 ordinato per forza delle prove. Ogni fonte ha un livello da 1 a 6 assegnato da una REGOLA AUTOMATICA sul tipo di studio scritto nella fonte (1 linee guida e revisioni/metanalisi di RCT; 2 singolo RCT; 3 revisioni/metanalisi di studi osservazionali e consensus; 4 studi osservazionali; 5 revisioni narrative, scoping review, commenti, case report; 6 animali o in vitro). Non è GRADE e non misura la qualità né l'esito: la regola può sbagliare e va controllata.
+- Le fonti che non riguardano pazienti con cancro sono segnate «prova indiretta» e vengono dopo le dirette. I temi con sole prove indirette vanno in fondo (grounding, sedentarietà nella popolazione generale, lavoro a turni, luce notturna, rischi dei probiotici in pazienti gravi).
+- Ordine dei temi: prova più forte tra le fonti dirette, poi numero di fonti di livello 1–2, poi numero di fonti dirette.

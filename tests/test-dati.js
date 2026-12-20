@@ -67,5 +67,8 @@ const m4 = piano.moduli.find(x => x.id === 'M4');
 ok((m4.temi || []).length > 0 && m4.temi.every(t => t.nome && t.fonti.length && t.fonti.every(fonteOk)), 'piano M4: temi con fonti ben formate');
 ok(m4.temi.every(t => t.fonti.every(s => s.tipo === 'PMID' && /^\d+$/.test(s.id) && s.nota && ['confermata', 'parziale'].includes(s.esito))), 'piano M4: ogni fonte ha PMID, esito e nota');
 ok((piano.trial || []).every(t => ids.has(t.farmaco_id) && t.fonti.every(s => s.tipo === 'NCT' && /^NCT\d{8}$/.test(s.id) && fonteOk(s))), 'piano: trial con codice NCT valido e farmaco esistente');
+ok(m4.temi.every(t => t.fonti.every(s => s.livello >= 1 && s.livello <= 6 && typeof s.indiretta === 'boolean')), 'piano M4: ogni fonte ha livello di prova 1–6 e prova diretta/indiretta');
+ok(m4.temi.every(t => t.fonti.every((s, i, a) => i === 0 || a[i - 1].livello <= s.livello || a[i - 1].indiretta !== s.indiretta)), 'piano M4: fonti ordinate per livello di prova dentro il tema');
+ok(m4.temi.every((t, i, a) => i === 0 || !(a[i - 1].indiretta_soltanto && !t.indiretta_soltanto)), 'piano M4: i temi con sole prove indirette vengono dopo gli altri');
 console.log(errori ? `\n${errori} errori` : `\nTutto a posto (${m.length} match)`);
 process.exit(errori ? 1 : 0);
