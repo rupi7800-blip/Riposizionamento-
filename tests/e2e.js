@@ -34,6 +34,13 @@ const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2
   await p.goto(base + '#/farmaco/lithium'); await p.waitForSelector('h1');
   ok((await p.content()).includes('DrugBank: «Not found» nel PDF'), 'Litio: avviso DrugBank «Not found» come nel PDF');
   ok((await p.content()).includes('non riporta bersagli'), 'Litio: avviso bersagli assenti, nessuno inventato');
+  await p.goto(base + '#/piano'); await p.waitForSelector('h1');
+  await p.evaluate(() => document.querySelectorAll('details').forEach(d => d.open = true));
+  const pg = await p.content();
+  ok(pg.includes('ONC-SYS-04') && ['M1 ·', 'M2 ·', 'M3 ·', 'M4 ·'].every(t => pg.includes(t)), 'piano: quattro pilastri mostrati');
+  ok(pg.includes('verificato') && pg.includes('non verificato') && pg.includes('citato da Gemini'), 'piano: etichette verificato / non verificato e origine Gemini');
+  ok(await p.locator('a[href="#/farmaco/propranolol"]').count() >= 1, 'piano: link alla scheda del propranololo');
+  await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/piano.png' });
   await p.goto(base + '#/patologie'); await p.waitForSelector('h1');
   ok((await p.content()).includes('Carcinoma mammario con metastasi ossee'), 'patologie: il match reale è elencato');
   await p.fill('input[aria-label=Patologia]', 'osteoporosi'); await p.click('text=Prepara la richiesta');

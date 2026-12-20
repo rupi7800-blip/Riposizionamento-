@@ -42,3 +42,9 @@
 - Il service worker risponde con errore di rete pulito se la risorsa non è in cache; `referti.py` ignora record senza stato o indirizzo.
 - Il test dei dati richiede una nota per ogni fonte parziale; il test nel browser prova ora anche non collegati, fuori lista, naturali, funghi e referto.
 - Non ancora trattati: rischi e controindicazioni (domanda aperta a Roberto).
+
+## 2026-12-20 (sezione «Piano»)
+- Nuova sezione «Piano» (`dati/piano.json`, formato `piano-v1`): i quattro pilastri M1–M4 del file JSON di Roberto, che viene da una conversazione con Gemini. Dichiarato nel sito: non verificato su fonti.
+- I farmaci sono abbinati dal PDF per sovrapposizione di bersagli (simboli scelti per ogni meccanismo, scritti in `piano.json`); più quelli citati da Gemini. Dove il PDF non ha un bersaglio adatto (evasione immunitaria, selezione clonale, M4) non è stato aggiunto nulla.
+- «Verificato» = il farmaco ha almeno una fonte riletta in un match (calcolato dall'app); «non verificato» altrimenti. Non vuol dire che il farmaco funzioni.
+- Esclusi, su scelta di Roberto («procedi con le tue proposte»): i trial NCT della conversazione (da rileggere su ClinicalTrials.gov), il modello matematico e il codice Python. M4 senza farmaci né contenuti: da scrivere con Roberto.

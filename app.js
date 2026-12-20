@@ -13,7 +13,7 @@ const CONTA = EVIDENZE.filter(([k]) => k !== 'umano');
 const VALORI = { Yes: 'Sì', No: 'No', Unclear: 'Incerto', 'N/A': 'Non applicabile' };
 const PAGINA = 60; // schede mostrate per volta
 
-let farmaci = [], match = [], indice = new Map(), tuttiBersagli = [];
+let piano = null, farmaci = [], match = [], indice = new Map(), tuttiBersagli = [];
 const app = document.getElementById('app');
 
 function h(tag, att, ...figli) {
@@ -244,6 +244,48 @@ function vistaMatch(id) {
     h('p', { class: 'tenue' }, 'Sono ipotesi di ricerca da verificare, non indicazioni di cura.'));
 }
 
+/* ---------- piano ---------- */
+// «verificato»: il farmaco ha almeno una fonte riletta (verificata: true) in un match. Non vuol dire che funzioni.
+function verificaFarmaco(id) {
+  const trovati = [];
+  for (const m of match) {
+    const voci = [...(m.farmaci || []), ...(m.non_collegati || [])].filter(x => x.farmaco_id === id && (x.fonti || []).some(s => s.verificata === true));
+    if (voci.length) trovati.push({ m, gruppo: (m.farmaci || []).find(x => x.farmaco_id === id)?.gruppo });
+  }
+  return trovati;
+}
+function vistaPiano() {
+  if (!piano) return app.replaceChildren(h('div', { class: 'vuoto' }, 'Piano non disponibile.'));
+  const farmaciDel = mec => {
+    const b = new Set(mec.bersagli_pdf || []);
+    const dalPdf = farmaci.filter(f => f.bersagli.some(x => b.has(x))).map(f => ({ f, comuni: f.bersagli.filter(x => b.has(x)), citato: (mec.citati || []).includes(f.id) }));
+    const ids = new Set(dalPdf.map(x => x.f.id));
+    const soloCitati = (mec.citati || []).filter(id => !ids.has(id) && indice.has(id)).map(id => ({ f: indice.get(id), comuni: [], citato: true }));
+    return [...dalPdf, ...soloCitati].map(x => ({ ...x, ver: verificaFarmaco(x.f.id) }))
+      .sort((a, b) => (b.ver.length > 0) - (a.ver.length > 0) || (b.citato - a.citato) || a.f.farmaco.localeCompare(b.f.farmaco));
+  };
+  const riga = x => h('li', {},
+    h('a', { href: '#/farmaco/' + encodeURIComponent(x.f.id) }, x.f.farmaco), ' ',
+    h('span', { class: 'pillola ' + (x.ver.length ? '' : 'avviso') }, x.ver.length ? 'verificato' : 'non verificato'),
+    x.citato && h('span', { class: 'pillola' }, 'citato da Gemini'),
+    x.comuni.length > 0 && h('span', { class: 'tenue' }, ' bersagli in comune: ' + x.comuni.join(', ')),
+    x.ver.map(v => h('div', { class: 'tenue' }, 'Fonti rilette nel match: ', h('a', { href: '#/match/' + encodeURIComponent(v.m.id) }, v.m.patologia), v.gruppo ? ` (gruppo ${v.gruppo})` : '')));
+  app.replaceChildren(
+    h('h1', {}, 'Piano'), h('p', { class: 'tenue' }, `${piano.codice} · ${piano.titolo}`),
+    h('div', { class: 'riquadro avviso' }, piano.avviso),
+    h('div', { class: 'riquadro' }, h('strong', {}, 'Da dove viene'), h('p', {}, piano.origine), h('strong', {}, 'Come leggere «verificato»'), h('p', {}, piano.legenda)),
+    ...piano.moduli.map(mod => h('div', { class: 'riquadro' },
+      h('h2', {}, `${mod.id} · ${mod.nome}`), h('p', { class: 'tenue' }, 'Analogia planetaria: ' + mod.analogia),
+      mod.nota && h('p', {}, mod.nota),
+      ...mod.meccanismi.map(mec => { const l = farmaciDel(mec);
+        return h('details', {}, h('summary', {}, `${mec.testo} (${l.length} farmaci del PDF, ${l.filter(x => x.ver.length).length} verificati)`),
+          mec.nota && h('p', {}, mec.nota),
+          (mec.bersagli_pdf || []).length > 0 && h('p', { class: 'tenue' }, 'Bersagli cercati nel PDF: ' + mec.bersagli_pdf.join(', ')),
+          l.length ? h('ul', {}, l.map(riga)) : h('p', { class: 'tenue' }, 'Nessun farmaco del PDF abbinato.')); }),
+      h('p', {}, h('strong', {}, 'Leve dell\u2019ospite: '), mod.leve_ospite.join(', ')))),
+    h('p', { class: 'tenue' }, 'Sono ipotesi di ricerca da verificare, non indicazioni di cura.'));
+}
+
 /* ---------- informazioni ---------- */
 function vistaInfo(meta) {
   app.replaceChildren(
@@ -268,6 +310,7 @@ function vista() {
   if (sez === 'farmaco') vistaFarmaco(dec(arg));
   else if (sez === 'patologie') vistaPatologie();
   else if (sez === 'match') vistaMatch(dec(arg));
+  else if (sez === 'piano') vistaPiano();
   else if (sez === 'info') vistaInfo(meta);
   else { if (sez === 'farmaci') leggiQuery(hash); vistaElenco(); }
   window.scrollTo(0, 0);
@@ -275,11 +318,12 @@ function vista() {
 
 async function avvia() {
   try {
-    const [rf, rm] = await Promise.all([fetch('dati/farmaci.json'), fetch('dati/match.json').catch(() => null)]);
+    const [rf, rm, rp] = await Promise.all([fetch('dati/farmaci.json'), fetch('dati/match.json').catch(() => null), fetch('dati/piano.json').catch(() => null)]);
     if (!rf.ok) throw new Error('farmaci.json: ' + rf.status);
     const d = await rf.json();
     farmaci = d.farmaci; meta = { correzioni: d.correzioni || [], avvisi: d.avvisi || [] };
     match = rm && rm.ok ? (await rm.json()).match || [] : [];
+    piano = rp && rp.ok ? await rp.json() : null;
   } catch (e) {
     app.replaceChildren(h('div', { class: 'riquadro avviso' }, 'Non riesco a caricare i dati. Se hai aperto il file direttamente, avvia un piccolo server locale (python3 -m http.server).'));
     return;

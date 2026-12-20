@@ -12,7 +12,10 @@ Aggiornato: 2026-12-20
 - Ogni fonte PMID è stata riletta su PubMed (abstract) in un primo giro da sotto-agenti e, per i punti chiave, da me; una seconda rilettura indipendente è stata fatta sulle frasi scritte nel match. Esito e correzioni: vedi DECISIONI.md.
 - `scripts/referti.py` segna per ogni PMID lo stato del referto in «Revisioni scientifiche» (lettura dell'indice, nessuna modifica a quel repository).
 
+- Sezione «Piano» (prova): quattro pilastri da Gemini, farmaci del PDF per bersaglio, etichette verificato / non verificato.
+
 ## Manca
+- Piano: M4 senza contenuti; meccanismi e trial della conversazione non verificati; scegliere se estendere i bersagli cercati per meccanismo.
 - Altre patologie: si fanno su richiesta di Roberto.
 - Indirizzo pubblico dei referti di Revisioni scientifiche: «da definire» (compare per ogni PMID).
 - NCT00869206 e NCT00321464 non riletti su ClinicalTrials.gov: non compaiono tra le fonti.

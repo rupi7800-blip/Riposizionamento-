@@ -1,5 +1,5 @@
 // Prima la rete (così codice e match nuovi compaiono subito), la cache serve solo senza connessione.
-const VERSIONE = 'v3';
+const VERSIONE = 'v4';
 const GUSCIO = ['./', 'index.html', 'style.css', 'app.js', 'icona.svg', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(VERSIONE).then(c => c.addAll(GUSCIO)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(

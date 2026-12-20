@@ -1,0 +1,188 @@
+{
+ "formato": "piano-v1",
+ "codice": "ONC-SYS-04",
+ "titolo": "Contenimento sistemico del cancro: piano a 4 pilastri",
+ "avviso": "Materiale formativo/modellistico; non sostituisce linee guida o protocolli oncologici. Ipotesi di ricerca da verificare, non indicazioni di cura.",
+ "origine": "Il piano, i meccanismi e gli esempi di farmaci vengono da una conversazione con Gemini (metafora del cancro come essere vivente sul pianeta): non sono stati verificati su fonti. Roberto ha fornito il file JSON dei quattro moduli il 2026-12-20.",
+ "legenda": "I farmaci sono scelti dal PDF in base al bersaglio: compaiono se condividono almeno un bersaglio con il meccanismo (sovrapposizione di simboli, non prova di effetto né del verso dell'azione: un bersaglio può essere bloccato o attivato). «Verificato» = per quel farmaco esiste almeno una fonte riletta su PubMed nei nostri match (la patologia dei match è indicata); non significa che funzioni. «Non verificato» = nessuna fonte riletta finora.",
+ "moduli": [
+  {
+   "id": "M1",
+   "nome": "Taglio dei rifornimenti e rendimento energetico",
+   "analogia": "Anti-angiogenesi e riduzione del rendimento netto",
+   "meccanismi": [
+    {
+     "testo": "insulina/IGF-1/mTOR",
+     "bersagli_pdf": [
+      "MTOR",
+      "IGF1R",
+      "INSR",
+      "PRKAA1",
+      "PRKAA2",
+      "PRKAB1",
+      "PRKAG1",
+      "RPTOR"
+     ],
+     "citati": [
+      "metformin"
+     ]
+    },
+    {
+     "testo": "via del mevalonato",
+     "bersagli_pdf": [
+      "HMGCR",
+      "FDPS",
+      "GGPS1",
+      "FDFT1",
+      "SQLE"
+     ],
+     "citati": [
+      "atorvastatin",
+      "simvastatin"
+     ]
+    },
+    {
+     "testo": "neo-angiogenesi",
+     "bersagli_pdf": [
+      "VEGFA",
+      "KDR",
+      "FLT1",
+      "FLT4",
+      "ANGPT2",
+      "TEK",
+      "HIF1A",
+      "VEGFB",
+      "PGF"
+     ],
+     "citati": []
+    }
+   ],
+   "leve_ospite": [
+    "controllo glicemico",
+    "carico metabolico"
+   ]
+  },
+  {
+   "id": "M2",
+   "nome": "Riattivazione dei checkpoint e sorveglianza immunitaria",
+   "analogia": "Trasparenza delle esternalità e controllo dei segnali",
+   "meccanismi": [
+    {
+     "testo": "COX-2/PGE2",
+     "bersagli_pdf": [
+      "PTGS2",
+      "PTGES",
+      "PTGER4",
+      "PTGER2"
+     ],
+     "citati": [
+      "acetylsalicylic-acid",
+      "celecoxib",
+      "ibuprofen",
+      "diclofenac"
+     ]
+    },
+    {
+     "testo": "tono beta-adrenergico",
+     "bersagli_pdf": [
+      "ADRB1",
+      "ADRB2",
+      "ADRB3"
+     ],
+     "citati": [
+      "propranolol"
+     ]
+    },
+    {
+     "testo": "evasione immunitaria",
+     "bersagli_pdf": [],
+     "citati": [],
+     "nota": "Nessun bersaglio del PDF è stato associato: i punti di controllo immunitario (PD-1, CTLA-4) non sono nella lista, e non abbiamo scelto simboli a caso."
+    }
+   ],
+   "leve_ospite": [
+    "gestione stress",
+    "sonno",
+    "composizione corporea"
+   ]
+  },
+  {
+   "id": "M3",
+   "nome": "Blocco dell'adattamento, del riciclo e della resistenza",
+   "analogia": "Prevenzione di arbitraggio, rimbalzo e cloni resistenti",
+   "meccanismi": [
+    {
+     "testo": "autofagia",
+     "bersagli_pdf": [
+      "ULK1",
+      "BECN1",
+      "ATG4B",
+      "PIK3C3",
+      "ATG7",
+      "MAP1LC3B"
+     ],
+     "citati": [
+      "hydroxychloroquine",
+      "chloroquine"
+     ],
+     "nota": "Clorochina e idrossiclorochina sono citate nella conversazione, ma nel PDF non hanno bersagli di autofagia: l'abbinamento viene solo da Gemini."
+    },
+    {
+     "testo": "acidificazione microambiente",
+     "bersagli_pdf": [
+      "CA9",
+      "CA12",
+      "ATP6V1A",
+      "SLC9A1",
+      "SLC16A1",
+      "ATP4A",
+      "ATP4B"
+     ],
+     "citati": [
+      "omeprazole",
+      "doxycycline"
+     ],
+     "nota": "La doxiciclina è citata nella conversazione (biogenesi mitocondriale), ma il PDF non indica bersagli per essa."
+    },
+    {
+     "testo": "selezione clonale",
+     "bersagli_pdf": [],
+     "citati": [],
+     "nota": "Concetto di strategia (terapie combinate, monitoraggio), non un bersaglio molecolare."
+    }
+   ],
+   "leve_ospite": [
+    "terapie combinate",
+    "monitoraggio evolutivo"
+   ]
+  },
+  {
+   "id": "M4",
+   "nome": "Protezione dell'ospite e riserva rigenerativa",
+   "analogia": "Tutela del substrato S_t contro la tossicità sistemica",
+   "meccanismi": [
+    {
+     "testo": "riserva fisiologica",
+     "bersagli_pdf": [],
+     "citati": []
+    },
+    {
+     "testo": "asse intestino-immunità",
+     "bersagli_pdf": [],
+     "citati": []
+    },
+    {
+     "testo": "ritmi circadiani",
+     "bersagli_pdf": [],
+     "citati": []
+    }
+   ],
+   "leve_ospite": [
+    "forza/miochine",
+    "microbiota",
+    "recupero"
+   ],
+   "nota": "Pilastro senza farmaci: sono leve dell'ospite. Contenuti da scrivere con Roberto (allenamento, sonno, recupero); nessun dato aggiunto da noi."
+  }
+ ]
+}

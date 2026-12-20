@@ -56,5 +56,12 @@ for (const x of m) {
   const pag = [...(x.naturali || []), ...(x.funghi || [])].map(y => y.pagina).filter(Boolean);
   ok(pag.every(paginaOk), `match ${x.id}: pagine dei funghi in https`);
 }
+// piano (vedi dati/piano.json)
+const piano = JSON.parse(fs.readFileSync(path.join(dir, 'piano.json'), 'utf8'));
+const simboli = new Set(f.flatMap(x => x.bersagli));
+ok(piano.formato === 'piano-v1' && piano.codice && piano.avviso && piano.origine && piano.legenda, 'piano: formato, codice, avviso, origine e legenda');
+ok(piano.moduli.length === 4 && piano.moduli.every(x => /^M\d$/.test(x.id) && x.nome && x.analogia && x.meccanismi.length && x.leve_ospite.length), 'piano: quattro moduli completi');
+ok(piano.moduli.every(x => x.meccanismi.every(y => y.testo && (y.citati || []).every(c => ids.has(c)))), 'piano: i farmaci citati esistono nella lista');
+ok(piano.moduli.every(x => x.meccanismi.every(y => (y.bersagli_pdf || []).length === 0 || (y.bersagli_pdf || []).some(b => simboli.has(b)))), 'piano: almeno un bersaglio cercato esiste nel PDF per ogni meccanismo');
 console.log(errori ? `\n${errori} errori` : `\nTutto a posto (${m.length} match)`);
 process.exit(errori ? 1 : 0);
