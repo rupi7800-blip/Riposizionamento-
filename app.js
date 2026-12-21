@@ -52,11 +52,12 @@ function fonti(lista) {
     const ok = f.verificata === true;
     const a = link(et, urlFonte(f));
     const livello = f.livello ? h('span', { class: 'pillola' + (f.indiretta ? ' avviso' : '') }, `livello ${f.livello}${f.indiretta ? ' · prova indiretta' : ''}`) : null;
+    const ritr = f.ritrattata ? h('span', { class: 'pillola avviso' }, 'RITRATTATO') : null;
     const stato = !ok ? 'non verificata' : f.esito === 'parziale' ? 'verificata solo in parte' : 'verificata';
     const dettagli = !(f.titolo || f.nota || f.tipo === 'PMID') ? null : h('details', {}, h('summary', {}, (f.titolo ? f.titolo + (f.anno ? ` (${f.anno})` : '') : 'dettagli')),
       f.nota && h('p', {}, f.nota),
       f.tipo === 'PMID' && h('p', { class: 'tenue' }, f.referto ? `Revisioni scientifiche: lo studio risulta «${REFERTO[f.referto.stato] || f.referto.stato}» (${f.referto.slug}); indirizzo del referto da definire.` : 'Revisioni scientifiche: studio non presente nell\'indice.'));
-    return h('div', { class: ok ? '' : 'nv' }, a || et, ' · ' + stato, ' ', livello, dettagli);
+    return h('div', { class: ok ? '' : 'nv' }, a || et, ' · ' + stato, ' ', ritr, livello, dettagli);
   }));
 }
 const pagineDi = lista => lista && lista.length ? h('div', { class: 'fonti' }, lista.map(p => link(`${p.piattaforma || 'pagina'}: ${p.titolo || p.url}`, p.url))) : null;
@@ -214,6 +215,11 @@ function vistaPatologie() {
   aggiorna();
 }
 
+function schedaFarmaco(x, indice) { const fn = x => { const f = indice.get(x.farmaco_id); return h('div', { class: 'riquadro' },
+      h('h3', {}, f ? h('a', { href: '#/farmaco/' + encodeURIComponent(f.id) }, f.farmaco) : h('span', { class: 'pillola avviso' }, 'Farmaco non presente nella lista: ' + x.farmaco_id)),
+      h('p', { class: 'tenue' }, `Gruppo ${x.gruppo || '—'}${x.stato ? ': ' + x.stato : ''}`),
+      (x.bersagli_in_comune || []).length > 0 && h('div', { class: 'bersagli' }, x.bersagli_in_comune.map(b => h('span', { class: 'pillola' }, b))),
+      h('p', {}, x.motivo), x.evidenza && h('p', { class: 'tenue' }, 'Evidenza: ' + x.evidenza), fonti(x.fonti), pagineDi(x.pagine_revisionate)); }; return fn(x); }
 function vistaMatch(id) {
   const m = match.find(x => x.id === id);
   if (!m) return app.replaceChildren(h('a', { class: 'indietro', href: '#/patologie' }, '← Patologie'), h('div', { class: 'vuoto' }, 'Match non trovato.'));
@@ -224,13 +230,12 @@ function vistaMatch(id) {
     m.sintesi && h('div', { class: 'riquadro' }, m.sintesi),
     h('h2', {}, 'Meccanismi della patologia'),
     ...(m.meccanismi_patologia || []).map(x => h('div', { class: 'riquadro' }, h('p', {}, x.testo), fonti(x.fonti), pagineDi(x.pagine_revisionate))),
-    h('h2', {}, 'Farmaci abbinati'),
-    ...(m.farmaci || []).map(x => { const f = indice.get(x.farmaco_id); return h('div', { class: 'riquadro' },
-      h('h3', {}, f ? h('a', { href: '#/farmaco/' + encodeURIComponent(f.id) }, f.farmaco) : h('span', { class: 'pillola avviso' }, 'Farmaco non presente nella lista: ' + x.farmaco_id)),
-      h('p', { class: 'tenue' }, `Gruppo ${x.gruppo || '—'}${x.stato ? ': ' + x.stato : ''}`),
-      (x.bersagli_in_comune || []).length > 0 && h('div', { class: 'bersagli' }, x.bersagli_in_comune.map(b => h('span', { class: 'pillola' }, b))),
-      h('p', {}, x.motivo), x.evidenza && h('p', { class: 'tenue' }, 'Evidenza: ' + x.evidenza), fonti(x.fonti), pagineDi(x.pagine_revisionate)); }),
-    (m.non_collegati || []).length ? h('div', {}, h('h2', {}, 'Cercati o considerati, senza collegamento documentato'),
+    ...((m.farmaci || []).some(x => x.gruppo === 'A') ? [h('h2', {}, 'Già standard o già in indicazione (non è riposizionamento)')] : []),
+    ...(m.farmaci || []).filter(x => x.gruppo === 'A').map(x => schedaFarmaco(x, indice)),
+    h('h2', {}, 'Farmaci abbinati (gruppi B e C)'),
+    ...(m.farmaci || []).filter(x => x.gruppo !== 'A').map(x => schedaFarmaco(x, indice)),
+    (m.non_collegati || []).length ? h('div', {}, h('h2', {}, m.non_collegati_titolo || 'Cercati o considerati, senza collegamento documentato'),
+      m.non_collegati_nota && h('p', { class: 'tenue' }, m.non_collegati_nota),
       ...m.non_collegati.map(x => { const f = indice.get(x.farmaco_id); return h('div', { class: 'riquadro' },
         h('h3', {}, f ? h('a', { href: '#/farmaco/' + encodeURIComponent(f.id) }, f.farmaco) : x.farmaco_id), h('p', {}, x.motivo), x.fonti && fonti(x.fonti)); })) : null,
     (m.fuori_lista || []).length ? h('div', {}, h('h2', {}, 'Fuori dalla lista del PDF'),
@@ -238,9 +243,9 @@ function vistaMatch(id) {
     (m.naturali || []).length ? h('div', {}, h('h2', {}, 'Prodotti naturali e integratori (sezione separata)'),
       m.naturali_nota && h('p', { class: 'tenue' }, m.naturali_nota),
       ...m.naturali.map(x => h('div', { class: 'riquadro' }, h('h3', {}, x.nome), x.livello_galenic && h('p', { class: 'tenue' }, 'Livello nella piattaforma Galenic: ' + x.livello_galenic), fonti(x.fonti)))) : null,
-    (m.funghi || []).length ? h('div', {}, h('h2', {}, 'Funghi (Manuale di Micologia)'),
+    ((m.funghi || []).length || m.funghi_nota) ? h('div', {}, h('h2', {}, 'Funghi (Manuale di Micologia)'),
       m.funghi_nota && h('p', { class: 'tenue' }, m.funghi_nota),
-      ...m.funghi.map(x => h('div', { class: 'riquadro' }, h('h3', {}, x.nome), fonti(x.fonti), x.pagina ? pagineDi([x.pagina]) : null))) : null,
+      ...(m.funghi || []).map(x => h('div', { class: 'riquadro' }, h('h3', {}, x.nome), fonti(x.fonti), x.pagina ? pagineDi([x.pagina]) : null))) : null,
     (m.limiti || []).length ? h('div', { class: 'riquadro avviso' }, h('strong', {}, 'Limiti e cose non verificate'), h('ul', {}, m.limiti.map(l => h('li', {}, l)))) : null,
     h('p', { class: 'tenue' }, 'Sono ipotesi di ricerca da verificare, non indicazioni di cura.'));
 }

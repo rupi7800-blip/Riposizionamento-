@@ -34,7 +34,7 @@ for (const x of m) {
   ok(/^[a-z0-9]+(-[a-z0-9]+)*$/.test(x.id || ''), `match ${x.id}: id solo minuscole, cifre e trattini`);
   ok(x.id && x.patologia && /^\d{4}-\d{2}-\d{2}$/.test(x.data || ''), `match ${x.id}: id, patologia, data`);
   ok((x.farmaci || []).every(y => ids.has(y.farmaco_id)), `match ${x.id}: tutti i farmaci esistono nella lista`);
-  ok((x.farmaci || []).every(y => y.motivo && (y.fonti || []).length && y.fonti.every(fonteOk)), `match ${x.id}: ogni farmaco ha motivo e fonti ben formate`);
+  ok((x.farmaci || []).every(y => y.motivo && ((y.fonti || []).length || (y.gruppo === 'C' && y.senza_fonti === true)) && (y.fonti || []).every(fonteOk)), `match ${x.id}: ogni farmaco ha motivo e fonti ben formate`);
   ok((x.farmaci || []).every(y => (y.pagine_revisionate || []).every(paginaOk)), `match ${x.id}: link alle pagine revisionate in https`);
   ok((x.farmaci || []).every(y => (y.bersagli_in_comune || []).every(b => (bers.get(y.farmaco_id) || new Set()).has(b))), `match ${x.id}: i bersagli in comune sono davvero bersagli del farmaco nel PDF`);
   ok((x.meccanismi_patologia || []).every(y => (y.pagine_revisionate || []).every(paginaOk)), `match ${x.id}: pagine revisionate dei meccanismi in https`);

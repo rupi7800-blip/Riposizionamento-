@@ -34,3 +34,9 @@ Tipi di fonte con link automatico: `PMID`, `NCT`, `DOI`, `PMCID`; per altro si i
 Per fonte: `titolo`, `anno`, `nota`, `esito` (`confermata` | `parziale`, obbligatorio se `verificata: true`), `referto` (solo PMID, scritto da `scripts/referti.py`: `{stato, slug}` oppure `null`).
 Per farmaco: `gruppo` (`A` bisfosfonati/standard, `B` collegamento documentato, `C` solo bersaglio in comune), `stato` (testo).
 Sezioni facoltative del match: `non_collegati[{farmaco_id,motivo,fonti?}]`, `fuori_lista[{nome,motivo,fonti}]`, `naturali[{nome,livello_galenic?,fonti}]`, `funghi[{nome,slug?,pagina?,fonti}]`.
+
+## Estensioni (secondo match, osteoporosi)
+- Farmaco di gruppo C: `senza_fonti: true` ammesso solo se nessuno studio è stato trovato (il motivo lo dice); per gli altri le fonti restano obbligatorie.
+- Fonte: `ritrattata: true` mostra la pillola «RITRATTATO» accanto alla fonte (che non vale come prova).
+- Match: `naturali_nota`, `funghi_nota` (note di sezione, la sezione funghi si mostra anche vuota se c'è la nota), `non_collegati_titolo` e `non_collegati_nota` (per dire se i farmaci «non collegati» sono risultati negativi o NON cercati).
+- Gruppo A: nel sito sta in una sezione a parte («già standard o già in indicazione»).

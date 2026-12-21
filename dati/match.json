@@ -2752,6 +2752,3379 @@
    ],
    "naturali_nota": "Dalle piattaforme Galenic e research-platform, riletti su PubMed. Nessuno ha dati sull'uomo per le metastasi ossee. Omega-3, melatonina e vitamina D sono invece tra i farmaci abbinati perché sono nel PDF.",
    "funghi_nota": "Specie le cui schede del Manuale di Micologia citano termini legati al carcinoma mammario o all'osso. Nessuna scheda ha passaggi sulle metastasi ossee. Per Phellinus igniarius la fonte riguardava un'altra specie (Pholiota adiposa) ed è stata tolta."
+  },
+  {
+   "id": "osteoporosi",
+   "patologia": "Osteoporosi",
+   "data": "2026-12-21",
+   "sintesi": "Per l'osteoporosi i meccanismi centrali sono la perdita di estrogeni, l'asse RANKL/RANK/OPG, la sclerostina/Wnt, lo stimolo anabolico del PTH e il riassorbimento osteoclastico (via del mevalonato). Nel PDF 9 farmaci sono già indicati per l'osso (gruppo A: bisfosfonati, raloxifene, bazedoxifene, menatetrenone, clodronato): non sono riposizionamento. Gli altri farmaci incontrano la patologia in due modi: (B) con un collegamento documentato da fonti rilette, ma con verso diverso (alcuni segnalano DANNO all'osso: pioglitazone, rosiglitazone, megestrolo; molti sono neutri o incerti) e (C) con solo un bersaglio in comune o senza studi ossei (calcitriolo, paricalcitolo, metazolamide, pentossifillina, losartan). I farmaci biologici centrali (denosumab, romosozumab, teriparatide) non sono nel PDF. Sono ipotesi di ricerca, non indicazioni di cura.",
+   "meccanismi_patologia": [
+    {
+     "testo": "Carenza di estrogeni (menopausa): favorisce la formazione degli osteoclasti e quindi la perdita di osso. È il meccanismo di base dell'osteoporosi postmenopausale secondo la scheda Galenic.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19484205",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Pathophysiology of osteoporosis.",
+       "anno": 2009,
+       "nota": "Review; umani (revisione, include dati animali e cellulari nel MeSH). L'abstract dice che la carenza estrogenica favorisce l'osteoclastogenesi. Non menziona gli osteoblasti: compaiono solo nei termini MeSH. Verso: danno sull'osso (perdita di massa).",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "testo": "Asse RANKL/RANK/OPG: RANKL si lega a RANK sui precursori degli osteoclasti e ne attiva formazione e attività; l'osteoprotegerina (OPG) è un recettore esca che lega RANKL. Il blocco di RANKL con denosumab riduce le fratture nelle donne in postmenopausa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19671655",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Denosumab for prevention of fractures in postmenopausal women with osteoporosis.",
+       "anno": 2009,
+       "nota": "RCT multicentrico (FREEDOM); umani, donne in postmenopausa con osteoporosi, n=7868. Denosumab riduce fratture vertebrali (RR 0,32), di femore (HR 0,60) e non vertebrali (HR 0,80). Verso: beneficio. Correzione pubblicata: N Engl J Med 2009;361(19):1914 (contenuto non riletto). Nessuna ritrattazione.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "22664871",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Crystal structure of human RANKL complexed with its decoy receptor osteoprotegerin.",
+       "anno": 2012,
+       "nota": "strutturale e in vitro (cristallografia, affinità, saggio di differenziazione osteoclastica) (proteine umane ricombinanti e cellule (saggio in vitro)). Riferimento di meccanismo, non citato nelle due sezioni richieste. Mostra che OPG lega RANKL e blocca l'interazione con RANK. DOI: 10.4049/jimmunol.1103387",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "9573043",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "osteoprotegerin-deficient mice develop early onset osteoporosis and arterial calcification.",
+       "anno": 1998,
+       "nota": "animale (knockout) (topi (OPG-/-)). Riferimento di meccanismo, non citato nelle due sezioni richieste. Topi senza OPG perdono massa ossea e sviluppano calcificazione arteriosa. DOI: 10.1101/gad.12.9.1260",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "10952716",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Osteoprotegerin reverses osteoporosis by inhibiting endosteal osteoclasts and prevents vascular calcification by blocking a process resembling osteoclastogenesis.",
+       "anno": 2000,
+       "nota": "animale (topi transgenici e iniezione di OPG ricombinante) (topi (OPG-/- e wild-type)). Riferimento di meccanismo, non citato nelle due sezioni richieste. OPG somministrata nei topi knockout corregge l'osteoporosi, ma non la calcificazione arteriosa già presente. DOI: 10.1084/jem.192.4.463",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      },
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Osteoprotegerina e stile di vita» (data/ricerche/osteoprotegerina-stile-di-vita-osso.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "OncoPlatform",
+       "titolo": "Meccanismo «RANKL/RANK e metastasi ossee» (reports/src/rankl_rank_metastasi_ossee.json): riguarda le metastasi ossee, citato solo per il meccanismo RANKL",
+       "url": "https://github.com/rupi7800-blip/OncoPlatform/blob/main/reports/src/rankl_rank_metastasi_ossee.json"
+      }
+     ]
+    },
+    {
+     "testo": "Sclerostina e via Wnt: la sclerostina frena la formazione ossea; l'anticorpo anti-sclerostina (romosozumab) aumenta la formazione e riduce il riassorbimento.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27641143",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Romosozumab Treatment in Postmenopausal Women with Osteoporosis.",
+       "anno": 2016,
+       "nota": "RCT multicentrico (FRAME); umani, donne in postmenopausa con osteoporosi, n=7180. Romosozumab riduce le fratture vertebrali a 12 mesi (73%) e quelle cliniche (36%). Verso: beneficio. Nessuna nota di correzione o ritrattazione.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28755782",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Romosozumab (sclerostin monoclonal antibody) versus teriparatide in postmenopausal women with osteoporosis transitioning from oral bisphosphonate therapy: a randomised, open-label, phase 3 trial.",
+       "anno": 2017,
+       "nota": "RCT open-label fase 3 (STRUCTURE); umani, donne in postmenopausa in passaggio da bisfosfonati, n=432. Esito primario: BMD dell'anca a 12 mesi, non fratture. Romosozumab dà guadagni di BMD d'anca non osservati con teriparatide. Verso: beneficio sulla BMD. Nessuna nota.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-28755782"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "testo": "Stimolo anabolico dell'ormone paratiroideo: PTH(1-34) a dosi giornaliere intermittenti aumenta la formazione ossea e riduce le fratture vertebrali.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11346808",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of parathyroid hormone (1-34) on fractures and bone mineral density in postmenopausal women with osteoporosis.",
+       "anno": 2001,
+       "nota": "RCT multicentrico; umani, donne in postmenopausa con fratture vertebrali pregresse, n=1637. PTH 1-34 riduce le fratture vertebrali e non vertebrali e aumenta la BMD. Verso: beneficio. Nessuna nota di correzione o ritrattazione.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "testo": "Osteocalcina e vitamina K: la vitamina K è cofattore della carbossilazione dell'osteocalcina, che favorisce la mineralizzazione. Sostegno clinico solo in parte (vedi fonte).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36033779",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Efficacy of vitamin K2 in the prevention and treatment of postmenopausal osteoporosis: A systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2022,
+       "nota": "Meta-analisi di RCT; umani, donne in postmenopausa, 16 RCT, n=6425. Sostenuto per la BMD lombare. Sulle fratture, la metanalisi complessiva non è significativa (RR 0,96; P=0,65). Diventa significativa (RR 0,43) solo escludendo uno studio eterogeneo. Verso: beneficio incerto. Nessuna nota.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-36033779"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "testo": "Riassorbimento osteoclastico e via del mevalonato: i bisfosfonati azotati riducono l'attività degli osteoclasti e le fratture. I bersagli FDPS/GGPS1 sono quelli indicati nel PDF; il collegamento FDPS → osteoclasti non è stato riletto in una fonte a parte.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "8950879",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Randomised trial of effect of alendronate on risk of fracture in women with existing vertebral fractures. Fracture Intervention Trial Research Group.",
+       "anno": 1996,
+       "nota": "RCT; umani, donne in postmenopausa con fratture vertebrali pregresse, n=2027. Alendronato riduce le fratture vertebrali morfometriche (RR 0,53) e cliniche vertebrali (HR 0,45). Verso: beneficio. Nessuna nota di correzione.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-8950879"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "17476007",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis.",
+       "anno": 2007,
+       "nota": "RCT (HORIZON-PFT); umani, donne in postmenopausa con osteoporosi, n=7765. Acido zoledronico annuale riduce le fratture vertebrali (RR 0,30) e di femore (HR 0,59). Verso: beneficio, con danno segnalato: fibrillazione atriale seria più frequente (50 vs 20). Nessuna nota di correzione.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-17476007"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "30907953",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline.",
+       "anno": 2019,
+       "nota": "Linea guida di pratica clinica; umani, donne in postmenopausa. Le linee guida dicono che più terapie farmacologiche riducono le fratture e che nutrizione, stile di vita e prevenzione cadute accompagnano sempre la terapia. Nessuna nota.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-30907953"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "testo": "Carico meccanico ed esercizio: lo stimolo meccanico agisce sull'osso e modifica OPG; il quadro nell'uomo è discordante (vedi naturali e stile di vita).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "21823052",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Physical training increases osteoprotegerin in postmenopausal women.",
+       "anno": 2012,
+       "nota": "RCT (randomizzato, controllo sedentario, 1 anno) (umani: donne in postmenopausa (112 randomizzate, 92 completate)). OPG +7,55 pg/mL rispetto ai controlli (p=0,007). RANKL e sclerostina non significativi; CTX e BALP in calo non significativo. Campione piccolo. DOI: 10.1007/s00774-011-0304-6",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39787500",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Alternating Aerobics with Resistance Exercise Improves Bone Density and Circulating Irisin Levels in Postmenopausal Women.",
+       "anno": 2025,
+       "nota": "intervento prospettico prima-dopo (24 settimane; gruppo di controllo non descritto nell'abstract) (umani: 29 donne in postmenopausa). OPG (p=0,041) e RANKL (p<0,001) sierici diminuiti, con aumento della densità ossea degli arti. Senza controllo nell'abstract: non si può attribuire con certezza all'esercizio. DOI: 10.1249/MSS.0000000000003627",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "30582576",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of Resistance Exercise on Serum Osteoprotegerin Levels and Insulin Resistance in Middle-Aged Women with Metabolic Syndrome.",
+       "anno": 2018,
+       "nota": "studio non randomizzato con gruppo di controllo (12 con sindrome metabolica, 12 controlli) (umani: donne di mezza età, 24 in totale). Dopo 8 settimane OPG sierica più alta nel gruppo con sindrome metabolica rispetto ai controlli. L'abstract non riporta il confronto con il basale. DOI: 10.12659/MSM.911548",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "research-platform",
+       "titolo": "Ricerca «Osteoprotegerina e stile di vita» (data/ricerche/osteoprotegerina-stile-di-vita-osso.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/research-platform"
+      },
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    }
+   ],
+   "farmaci": [
+    {
+     "farmaco_id": "cholecalciferol",
+     "gruppo": "B",
+     "stato": "Effetto neutro nelle fonti lette",
+     "bersagli_in_comune": [
+      "VDR"
+     ],
+     "motivo": "Vitamina D3: nelle revisioni non emerge un effetto clinico sulla DMO (beneficio al collo del femore minimo nella meta-analisi Lancet 2013); nessun dato solido su fratture.",
+     "evidenza": "Verso: neutro. Tipi di prova: revisione sistematica Cochrane di RCT; meta-analisi di RCT; revisione sistematica di RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36705288",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Calcium and vitamin D for increasing bone mineral density in premenopausal women.",
+       "anno": 2023,
+       "nota": "revisione sistematica Cochrane di RCT (7 RCT, 941 partecipanti) (umani (donne premenopausali sane)). Abstract: nessuna differenza clinica di DMO vs placebo per calcio, vitamina D o combinazione; certezza da bassa a moderata. Popolazione non osteoporotica: corretto. DOI: 10.1002/14651858.CD012664.pub2",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "24119980",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of vitamin D supplements on bone mineral density: a systematic review and meta-analysis.",
+       "anno": 2014,
+       "nota": "meta-analisi di RCT (23 studi, 4082 partecipanti) (umani (adulti, 92% donne, eta media 59 anni)). Abstract: beneficio piccolo al collo del femore (+0,8%), nessun effetto negli altri siti; gli autori segnalano bias verso risultati positivi. DOI: 10.1016/S0140-6736(13)61647-5",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37544189",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Supplementation of vitamin D isolated or calcium-associated with bone remodeling and fracture risk in postmenopausal women without osteoporosis: A systematic review of randomized clinical trials.",
+       "anno": 2023,
+       "nota": "revisione sistematica di RCT (9 studi) (umani (donne in postmenopausa senza osteoporosi)). Abstract: 25(OH)D e rimodellamento osseo migliorano; non si puo affermare riduzione del rischio di frattura; solo uno studio riporta riduzione. DOI: 10.1016/j.nut.2023.112151",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "calcitriol",
+     "gruppo": "C",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "VDR"
+     ],
+     "motivo": "Forma attiva della vitamina D (1,25(OH)2D3): effetto su osteoclasti in vitro (vedi calcipotriolo) e aumento di DMO solo in osteomalacia, non in osteoporosi. Nessun RCT su osteoporosi trovato. Gruppo C: ipotesi debole, nessuno studio osseo solido trovato in questo giro.",
+     "evidenza": "Verso: incerto. Tipi di prova: case report.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38056928",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Marked increase in bone mineral density with oral phosphate and calcitriol in tumour-induced osteomalacia.",
+       "anno": 2023,
+       "nota": "case report (2 pazienti) (umani (osteomalacia ipofosfatemica tumorale, non osteoporosi)). Abstract: aumento di DMO con fosfato orale e calcitriolo in due pazienti con osteomalacia tumorale; casistica minima, non generalizzabile. DOI: 10.1136/bcr-2023-255355",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "paricalcitol",
+     "gruppo": "C",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "VDR"
+     ],
+     "motivo": "Attivatore selettivo del recettore VDR che riduce PTH con poca variazione di calcio e fosforo; i dati riletti riguardano marcatori del metabolismo minerale in insufficienza renale cronica, non DMO né fratture. Gruppo C: ipotesi debole, nessuno studio osseo solido trovato in questo giro.",
+     "evidenza": "Verso: incerto. Tipi di prova: revisione narrativa; studio retrospettivo in due gruppi per regime terapeutico.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26705959",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The pleiotropic effects of paricalcitol: Beyond bone-mineral metabolism.",
+       "anno": 2016,
+       "nota": "revisione narrativa (umani (pazienti con malattia renale cronica e iperparatiroidismo secondario)). Abstract: riduce PTH con poca variazione di Ca e P; benefici riportati cardiovascolari e di sopravvivenza. Nessun dato su DMO o fratture nell'abstract. DOI: 10.1016/j.nefro.2015.11.003",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37771325",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of paricalcitol combined with hemodiafiltration on bone-metabolism-related indexes in patients with diabetic nephropathy and chronic renal failure.",
+       "anno": 2023,
+       "nota": "studio retrospettivo in due gruppi per regime terapeutico (non randomizzato) (umani (94 pazienti con nefropatia diabetica e insufficienza renale cronica)). Abstract: nel gruppo combinato PINP, PTH e fosforo piu bassi; nessuna misura di DMO o fratture. Disegno non randomizzato: retrospettivo, come da abstract. DOI: 10.4239/wjd.v14.i9.1385",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "calcipotriol",
+     "gruppo": "B",
+     "stato": "Segnali discordanti nelle fonti lette: beneficio (animali); incerto (cellule umane)",
+     "bersagli_in_comune": [
+      "VDR"
+     ],
+     "motivo": "Analogo della vitamina D: in topi aumenta la Csta epidermica (ormone cutaneo che favorisce progenitori osteoblastici e inibisce la differenziazione osteoclastica); in vitro favorisce la formazione di cellule simil-osteoclasti.",
+     "evidenza": "Verso: beneficio (animali); incerto (cellule umane). Tipi di prova: studio sperimentale su modello murino e cellule; studio in vitro.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37118283",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Skin chronological aging drives age-related bone loss via secretion of cystatin-A.",
+       "anno": 2022,
+       "nota": "studio sperimentale su modello murino e cellule (animali (topi) e cellule). Abstract: calcipotriolo topico stimola Csta nell'epidermide e allevia l'osteoporosi senile; la specie e esplicita solo per il modello di invecchiamento. Correzioni 37365344 e 42521875 solo nei notice, non lette. DOI: 10.1038/s43587-022-00285-x",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "2222427",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "1,25(OH)2D3 and calcipotriol (MC903) have similar effects on the induction of osteoclast-like cell formation in human bone marrow cultures.",
+       "anno": 1990,
+       "nota": "studio in vitro (colture di midollo osseo umano) (cellule umane). Abstract conferma induzione di cellule simil-osteoclasti a 10^-8/10^-12 M. Non riporta effetto riassorbente ne danno; 'possibile danno' e 'non dimostrato in vivo' sono interpretazioni non presenti. DOI: 10.1016/0006-291x(90)90791-k",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "melatonin",
+     "gruppo": "B",
+     "stato": "Segnale di beneficio (solo preclinico)",
+     "bersagli_in_comune": [
+      "ESR1"
+     ],
+     "motivo": "Inibisce osteoclastogenesi e induce apoptosi degli osteoclasti (via BMAL1/ROS/MAPK-p38 o ERK/SMAD/NF-κB); aumenta l'attività osteoblastica nei modelli animali.",
+     "evidenza": "Verso: beneficio (solo preclinico). Tipi di prova: revisione narrativa; studio animale; studio su cellule RAW264.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34502344",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Melatonin Inhibits Osteoclastogenesis and Osteolytic Bone Metastasis: Implications for Osteoporosis.",
+       "anno": 2021,
+       "nota": "revisione narrativa (cellule, animali e dati clinici (sintesi)). Abstract: effetti riportati includono inibizione dell'osteoclastogenesi; per l'osteoporosi clinica l'abstract parla solo di possibilita. DOI: 10.3390/ijms22179435",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31462213",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Melatonin prevents bone destruction in mice with retinoic acid-induced osteoporosis.",
+       "anno": 2019,
+       "nota": "studio animale (topi con osteoporosi da acido retinoico) e cellule (animali (topi) e cellule MC3T3-E1 e RAW264.7). Solo modello murino: aumento di massa e densita ossea, meno osteoclasti; alendronato come controllo positivo. Correzione 34702160 presente nei notice, non letta. DOI: 10.1186/s10020-019-0107-0",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37907083",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Melatonin induces RAW264.7 cell apoptosis via the BMAL1/ROS/MAPK-p38 pathway to improve postmenopausal osteoporosis.",
+       "anno": 2023,
+       "nota": "studio su cellule RAW264.7 e topi ovariectomizzati (cellule e animali (topi)). Abstract: melatonina induce apoptosi dei precursori osteoclastici via BMAL1 e riduce la perdita ossea nei topi ovariectomizzati. Solo dati preclinici. DOI: 10.1302/2046-3758.1211.BJR-2022-0425.R3",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "ospemifene",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "ESR1"
+     ],
+     "motivo": "SERM con effetto antiriassorbitivo: riduce marcatori di turnover osseo come raloxifene; nei ratti ovariectomizzati riduce la perdita ossea. Nessun dato su DMO o fratture nell'uomo.",
+     "evidenza": "Verso: incerto. Tipi di prova: revisione sistematica; revisione narrativa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31294631",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of ospemifene on bone in postmenopausal women.",
+       "anno": 2019,
+       "nota": "revisione sistematica (sintesi di studi di fase 3 e biomarcatori) (umani (donne in postmenopausa)). Abstract: ospemifene 60 mg riduce 7 su 9 marcatori di riassorbimento vs placebo; gli autori avvertono che i dati sono solo biochimici, mancano DMO e fratture. DOI: 10.1080/13697137.2019.1631789",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "27045700",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of ospemifene on bone parameters including clinical biomarkers in postmenopausal women.",
+       "anno": 2016,
+       "nota": "revisione narrativa (preclinica e trial di fase 1-2) (ratti ovariectomizzati e donne in postmenopausa). Abstract: nei ratti OVX riduce perdita ossea; nei trial di fase 1-2 abbassa i marcatori in modo comparabile al raloxifene; servono trial su fratture e DMO. DOI: 10.1097/GME.0000000000000619",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "ormeloxifene",
+     "gruppo": "B",
+     "stato": "Segnali discordanti nelle fonti lette: beneficio (animali, a breve termine); danno (ratti pubere, 7 mesi)",
+     "bersagli_in_comune": [
+      "ESR1",
+      "ESR2"
+     ],
+     "motivo": "SERM (centchroman): inibisce osteoclastogenesi e induce apoptosi degli osteoclasti, con aumento di TGF-β3 nei modelli ovariectomizzati; nei ratti pubere a lungo termine la massa ossea diminuisce.",
+     "evidenza": "Verso: beneficio (animali, a breve termine); danno (ratti pubere, 7 mesi). Tipi di prova: studio animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "16797179",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of ormeloxifene on ovariectomy-induced bone resorption, osteoclast differentiation and apoptosis and TGF beta-3 expression.",
+       "anno": 2006,
+       "nota": "studio animale (ratti ovariectomizzati) e colture cellulari (animali (ratti) e cellule murine). Abstract: ormeloxifene inibisce osteoclastogenesi e causa apoptosi degli osteoclasti; previene la perdita ossea da ovariectomia nei ratti. Solo dati preclinici. DOI: 10.1016/j.jsbmb.2006.03.009",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "15261309",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "In vitro anti-resorptive activity and prevention of ovariectomy-induced osteoporosis in female Sprague-Dawley rats by ormeloxifene, a selective estrogen receptor modulator.",
+       "anno": 2004,
+       "nota": "studio animale (ratti) e in vitro su ossa fetali (animali (ratti) e tessuto osseo fetale). Abstract: previene la perdita di DMO da ovariectomia e inibisce il riassorbimento indotto da PTH; la relazione dose-risposta non e chiara finche non si usa il T/Z-score. DOI: 10.1016/j.jsbmb.2004.02.010",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37664835",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Hormonal and non-hormonal oral contraceptives given long-term to pubertal rats differently affect bone mass, quality and metabolism.",
+       "anno": 2023,
+       "nota": "studio animale (ratti pubescenti, 3 e 7 mesi) (animali (ratti)). Abstract: ormeloxifene (NHC) aumenta la massa ossea a 3 mesi, guadagno perso a 7 mesi; a 7 mesi entrambi i contraccettivi riducono la massa ossea. Solo modello animale. DOI: 10.3389/fendo.2023.1233613",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "clomifene",
+     "gruppo": "B",
+     "stato": "Segnali discordanti nelle fonti lette: danno (dati osservazionali); incerto (revisione)",
+     "bersagli_in_comune": [
+      "ESR1"
+     ],
+     "motivo": "Modulatore dei recettori estrogenici che aumenta LH/FSH e testosterone; nei dati riletti le variazioni di DMO sono discordanti e riguardano uomini, non donne in postmenopausa.",
+     "evidenza": "Verso: danno (dati osservazionali); incerto (revisione). Tipi di prova: studio retrospettivo; revisione narrativa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "24161998",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bone mineral density and response to treatment in men younger than 50 years with testosterone deficiency and sexual dysfunction or infertility.",
+       "anno": 2014,
+       "nota": "studio retrospettivo (revisione di cartelle, 399 uomini) (umani (uomini sotto i 50 anni con deficit di testosterone)). Abstract: nei 21 uomini trattati con clomifene o anastrozolo (riuniti) perdita significativa di DMO lombare; il clomifene da solo non e separabile. DOI: 10.1016/j.juro.2013.10.070",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "30522888",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Clomiphene Citrate for the Treatment of Hypogonadism.",
+       "anno": 2019,
+       "nota": "revisione narrativa (letteratura fino a settembre 2018) (umani (uomini con ipogonadismo)). Confermato: miglioramento della DMO in alcuni studi, risultati misti. Manca: il contrasto con lo studio retrospettivo non compare nell'abstract. DOI: 10.1016/j.sxmr.2018.10.001",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "spironolactone",
+     "gruppo": "B",
+     "stato": "Segnale di beneficio (osservazionale, in iperaldosteronismo o ipertensione)",
+     "bersagli_in_comune": [
+      "ESR1"
+     ],
+     "motivo": "Antagonista dei recettori dei mineralcorticoidi: il ritorno alla normalità dell'aldosterone in eccesso riduce turnover osseo e PTH; l'effetto diretto su osso sano non è dimostrato.",
+     "evidenza": "Verso: beneficio (osservazionale, in iperaldosteronismo o ipertensione). Tipi di prova: studio osservazionale; studio di coorte longitudinale osservazionale; revisione sistematica con meta-analisi.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38882049",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effectiveness of Spironolactone in Reducing Osteoporosis and Future Fracture Risk in Middle-Aged and Elderly Hypertensive Patients.",
+       "anno": 2024,
+       "nota": "studio osservazionale (utilizzatori vs non utilizzatori con propensity score 1:4) (umani (ipertesi di eta media e anziani)). Confermato: OR post-match 0,385 per osteoporosi con spironolattone. Manca: il confondimento per indicazione non e nell'abstract; il termine osservazionale non compare. DOI: 10.2147/DDDT.S466904",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32594379",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Spironolactone reduces biochemical markers of bone turnover in postmenopausal women with primary aldosteronism.",
+       "anno": 2020,
+       "nota": "studio di coorte longitudinale osservazionale (36 donne) (umani (donne in postmenopausa con iperaldosteronismo primario)). Abstract: dopo 1 anno con spironolattone calano marcatori di riassorbimento e formazione nell'iperaldosteronismo bilaterale; nessuna misura di DMO o fratture. DOI: 10.1007/s12020-020-02348-8",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33101208",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Primary Aldosteronism and Bone Metabolism: A Systematic Review and Meta-Analysis.",
+       "anno": 2020,
+       "nota": "revisione sistematica con meta-analisi (15 articoli) (umani (pazienti con iperaldosteronismo primario)). Confermato: PTH piu alto e rischio di frattura. La frase su antagonisti MR e nelle conclusioni dell'abstract, ma la meta-analisi pool solo PTH e calciuria: non supportata dai dati. DOI: 10.3389/fendo.2020.574151",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "metformin",
+     "gruppo": "B",
+     "stato": "Segnale di beneficio nelle fonti lette",
+     "bersagli_in_comune": [],
+     "motivo": "Negli studi trovati: BMD e marcatori di rimodellamento migliori rispetto a tiazolidinedioni e altri ipoglicemizzanti (confronti indiretti, non vs placebo). Negli animali: via AMPK/FoxO1 e YAP1/TAZ-HIF1alfa, con aumento di angiogenesi e funzione degli osteoblasti. Nell'uomo non trovato un RCT vs placebo su BMD o fratture.",
+     "evidenza": "Verso: beneficio. Tipi di prova: meta-analisi di 7 studi; meta-analisi di 19 RCT; revisione sistematica e network meta-analisi di RCT; meta-analisi di studi osservazionali.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37241136",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Comparison of the Effects of Metformin and Thiazolidinediones on Bone Metabolism: A Systematic Review and Meta-Analysis.",
+       "anno": 2023,
+       "nota": "meta-analisi di 7 studi (1656 pazienti), metformina vs TZD (umani (pazienti con diabete mellito)). Abstract: DMO piu alta con metformina fino a 52 settimane, inversione tra 52 e 76; CTX e PINP piu bassi con metformina. L'abstract scrive gli stessi valori sia come SMD sia come %: incoerente, non usarli. DOI: 10.3390/medicina59050904",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39063229",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impact of Different Anti-Hyperglycaemic Treatments on Bone Turnover Markers and Bone Mineral Density in Type 2 Diabetes Mellitus Patients: A Systematic Review and Meta-Analysis.",
+       "anno": 2024,
+       "nota": "meta-analisi di 19 RCT (4914 pazienti) (umani (diabete mellito tipo 2)). Abstract: rispetto alla metformina, l'effetto complessivo favorisce la metformina sulla DMO (SMD -0,23; IC 95% -0,39/-0,07); eterogeneita alta. DOI: 10.3390/ijms25147988",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "34721294",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of Anti-Diabetic Drugs on Fracture Risk: A Systematic Review and Network Meta-Analysis.",
+       "anno": 2021,
+       "nota": "revisione sistematica e network meta-analisi di RCT (117 RCT, 221.364 partecipanti) (umani (diabete mellito tipo 2)). La metformina non e citata nei risultati: 'comparabile' al placebo e inferito dalla frase sugli altri farmaci. Nelle conclusioni e elencata tra quelli che possono mostrare benefici. DOI: 10.3389/fendo.2021.735824",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31250977",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The use of metformin, insulin, sulphonylureas, and thiazolidinediones and the risk of fracture: Systematic review and meta-analysis of observational studies.",
+       "anno": 2019,
+       "nota": "meta-analisi di studi osservazionali (12 studi per metformina) (umani (diabete mellito tipo 2)). Abstract: RR 0,86 (IC 95% 0,75-0,99) con metformina; gli autori chiedono RCT di conferma. Dati osservazionali, non prova di causa. DOI: 10.1111/obr.12885",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "19292601",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bone health in diabetes: considerations for clinical management.",
+       "anno": 2009,
+       "nota": "revisione narrativa (letteratura dal 1970 al 2008) (umani (diabete mellito tipo 2)). Abstract: trial clinici con marcatori e DMO suggeriscono che metformina e glibenclamide riducono il rischio di frattura. E una revisione, non una meta-analisi. DOI: 10.1185/03007990902801147",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39500875",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Metformin improves HPRT1-targeted purine metabolism and repairs NR4A1-mediated autophagic flux by modulating FoxO1 nucleocytoplasmic shuttling to treat postmenopausal osteoporosis.",
+       "anno": 2024,
+       "nota": "modello in vitro (osteoblasti X/XO) con metabolomica e network pharmacology (cellule; dati umani solo da database). Abstract: metformina agisce su FoxO1/HPRT1 e riduce lo stress ossidativo negli osteoblasti. Effetto su modello cellulare, non clinico. DOI: 10.1038/s41419-024-07177-5",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40159493",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Metformin ameliorates osteoporosis by enhancing bone angiogenesis via the YAP1/TAZ-HIF1α axis.",
+       "anno": 2025,
+       "nota": "animale (topi osteoporotici) con esperimenti in vitro su HMEC (animali e cellule). Abstract: metformina aumenta massa e resistenza ossea e angiogenesi inibendo YAP1/TAZ; overespressione di YAP1/TAZ riduce in parte l'effetto. Solo modello animale. DOI: 10.1186/s10020-025-01169-7",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "simvastatin",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "HMGCR"
+     ],
+     "motivo": "Via mevalonato/isoprenoidi (come i bisfosfonati) con possibile effetto anabolico su BMP-2 e osteoblasti, dato dagli studi di meccanismo e dalle revisioni. Negli uomini gli studi trovati sono piccoli, in parte non randomizzati o trasversali, con esiti contrastanti. Negli animali c'e protezione dell'osso alveolare.",
+     "evidenza": "Verso: incerto. Tipi di prova: studio longitudinale di 12 mesi con gruppo di controllo non randomizzato; studio trasversale controllato; studio prospettico con gruppo di confronto; animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12689687",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of simvastatin treatment on bone mineral density and bone turnover in hypercholesterolemic postmenopausal women: a 1-year longitudinal study.",
+       "anno": 2003,
+       "nota": "studio longitudinale di 12 mesi con gruppo di controllo non randomizzato (umani: 30 donne postmenopausali ipercolesterolemiche trattate, 30 controlli). BMD lombare e collo femorale aumentano con simvastatina a 12 mesi e calano nei controlli; differenza significativa solo a 12 mesi. Campione piccolo. DOI: 10.1016/s8756-3282(03)00034-6",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17490923",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of simvastatin use on bone mineral density in women with type 2 diabetes.",
+       "anno": 2007,
+       "nota": "studio trasversale controllato (umani: 37 donne con diabete tipo 2 in simvastatina, con 2 controlli per caso). Differenze di BMD non significative; gli autori non dimostrano un effetto positivo a lungo termine della simvastatina. DOI: 10.4158/EP.13.2.114",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28681228",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The effect of simvastatin on periprosthetic bone mineral density in the hypercholesterolaemic patients after total hip arthroplasty.",
+       "anno": 2018,
+       "nota": "studio prospettico con gruppo di confronto (umani: 42 pazienti dopo protesi d'anca, 21 per gruppo). Perdita di BMD periprotesica minore con simvastatina per 1 anno. Campione piccolo; gruppo di confronto non descritto come randomizzato. DOI: 10.1007/s00264-017-3551-x",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33936284",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Simvastatin intervention mitigates hypercholesterolemia-induced alveolar bone resorption in rats.",
+       "anno": 2021,
+       "nota": "animale (ratti con dieta ipercolesterolemica) con dati osservazionali su 100 pazienti (animali e umani (periodontite)). Riduce la perdita di osso alveolare nei ratti ipercolesterolemici. Riguarda l'osso alveolare dentale, non lo scheletro sistemico. DOI: 10.3892/etm.2021.10060",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17409043",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of statins on bone mineral density: a meta-analysis of clinical studies.",
+       "anno": 2007,
+       "nota": "meta-analisi (prevalentemente studi osservazionali, 3 RCT) (umani, soprattutto donne postmenopausali osteopeniche). Aumento modesto di BMD all'anca e al collo femorale; le statine lipofile (simvastatina, lovastatina) trainano l'effetto. Dato di classe che include la simvastatina. DOI: 10.1016/j.bone.2007.02.019",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "27258488",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of Statins on Bone Mineral Density and Fracture Risk: A PRISMA-compliant Systematic Review and Meta-Analysis.",
+       "anno": 2016,
+       "nota": "meta-analisi di RCT (7 trial) (umani adulti). BMD +0,03 g/cm2 (I2 99,2%) e fratture HR 1,00 sono dati di tutte le statine, non della simvastatina da sola. Manca la separazione per farmaco. DOI: 10.1097/MD.0000000000003042",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40688824",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Efficacy of Statins in Postmenopausal Osteoporosis: A Systematic Review and Meta-Analysis.",
+       "anno": 2025,
+       "nota": "meta-analisi di RCT (6 trial, 1.032 partecipanti) (umani, donne in postmenopausa). Nessun miglioramento significativo di BMD lombare o di collo femorale, nessuna riduzione di fratture: dato di classe, non della simvastatina. Nell'abstract il dato MD lombare (13,72%) appare anomalo: da verificare nel testo. DOI: 10.7759/cureus.86425",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "atorvastatin",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "HMGCR"
+     ],
+     "motivo": "Negli animali (topi apoE-/-, conigli, ratti): via Sirt1-Runx2 e Wnt/beta-catenina con aumento di osteogenesi. Nell'uomo lo studio trovato misura solo marcatori di turnover, non BMD, con risultati parziali e contrastanti rispetto alla rosuvastatina.",
+     "evidenza": "Verso: incerto. Tipi di prova: RCT comparativo a braccia parallele; meta-analisi dose-risposta di RCT; animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38728464",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Comparison of the pleiotropic effect of atorvastatin and rosuvastatin on postmenopausal changes in bone turnover: A randomized comparative study.",
+       "anno": 2024,
+       "nota": "RCT comparativo a braccia parallele (umani: 34 donne postmenopausali con dislipidemia). Il PINP cala solo con rosuvastatina a 12 mesi, non con atorvastatina; gli autori suggeriscono atorvastatina come meno sfavorevole. Marcatore di turnover, non BMD; campione piccolo. DOI: 10.1097/MD.0000000000038122",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39494267",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The Effect of Statin Therapy on Bone Metabolism Markers and Mineral Density: Aa GRADE-Assessed Systematic Review and Dose-Response Meta-Analysis of Randomized Controlled Trials.",
+       "anno": 2024,
+       "nota": "meta-analisi dose-risposta di RCT (umani). Riduzione di B-ALP e BMD in più siti (WMD -0,06 g/cm2) e nessun effetto sulle fratture sono dati di classe (statine), non di atorvastatina. Effetto sfavorevole in classe. DOI: 10.34172/apb.2024.051",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32762716",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Atorvastatin promotes bone formation in aged apoE^-/-^ mice through the Sirt1-Runx2 axis.",
+       "anno": 2020,
+       "nota": "animale (topi apoE-/- anziani, 12 settimane) con esperimenti su BMSC (animali e cellule). Atorvastatina aumenta massa ossea trabecolare e osteocalcina; effetto ridotto con inibitore di Sirt1. Solo trabecolare, non corticale; modello animale. DOI: 10.1186/s13018-020-01841-0",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39005087",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "[Atorvastatin promotes the healing of alveolar bone defect in rats and its effect on Wnt/β-catenin signaling pathway].",
+       "anno": 2024,
+       "nota": "animale (ratti con difetto osseo alveolare) (animali). Accelera la guarigione del difetto alveolare; nell'abstract l'attivazione di Wnt/beta-catenin è indicata come possibile meccanismo (may be related). Articolo in cinese con abstract in inglese.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38097856",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of systemic atorvastatin on bone regeneration in critical-sized defects in hyperlipidemia: an experimental study.",
+       "anno": 2023,
+       "nota": "animale (conigli ipercolesterolemici con difetto mandibolare critico) (animali (16 conigli)). Atorvastatina aumenta l'area di osso nuovo nel difetto mandibolare. Studio sperimentale su pochi animali, osso mandibolare. DOI: 10.1186/s40729-023-00508-9",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "rosuvastatin",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "HMGCR"
+     ],
+     "motivo": "Negli studi trovati: effetti osteogenici locali (scaffold, cellule) e protettivi sull'osso alveolare nei ratti. Nell'uomo l'unico studio trovato mostra una riduzione del PINP a 12 mesi (marcatore di formazione), che va in direzione opposta alla protezione ossea.",
+     "evidenza": "Verso: incerto. Tipi di prova: RCT comparativo a braccia parallele; animale; in vitro su scaffold con cellule staminali mesenchimali.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38728464",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Comparison of the pleiotropic effect of atorvastatin and rosuvastatin on postmenopausal changes in bone turnover: A randomized comparative study.",
+       "anno": 2024,
+       "nota": "RCT comparativo a braccia parallele (umani: 34 donne postmenopausali con dislipidemia). Solo nel gruppo rosuvastatina il PINP scende significativamente a 12 mesi. Gli autori giudicano il calo sfavorevole per il turnover osseo; marcatore, non BMD. DOI: 10.1097/MD.0000000000038122",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28637984",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Anti-inflammatory effect of rosuvastatin decreases alveolar bone loss in experimental periodontitis.",
+       "anno": 2017,
+       "nota": "animale (ratti con periodontite indotta da legatura) (animali). Rosuvastatina riduce la perdita di osso alveolare e il numero di osteoclasti. Osso alveolare, modello di periodontite; non scheletro sistemico. DOI: 10.2334/josnusd.16-0398",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38521323",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Magnesium-oxide-enhanced bone regeneration: 3D-printing of gelatin-coated composite scaffolds with sustained Rosuvastatin release.",
+       "anno": 2024,
+       "nota": "animale (difetto di calvaria nel ratto) con scaffold 3D (animali e materiali in vitro). Il 87% di riempimento a 3 mesi è dello scaffold combinato rosuvastatina più MgO; nell'abstract non c'è un braccio con sola rosuvastatina, quindi l'effetto non è attribuibile da solo alla rosuvastatina. DOI: 10.1016/j.ijbiomac.2024.130995",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38351731",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Fabrication of Rosuvastatin-Incorporated Polycaprolactone -Gelatin Scaffold for Bone Repair: A Preliminary In Vitro Study.",
+       "anno": 2024,
+       "nota": "in vitro su scaffold con cellule staminali mesenchimali (cellule (HUC-MSC umane) e materiali). La rosuvastatina aumenta l'attività di ALP delle cellule su scaffold. Solo in vitro, nessun dato in vivo nell'abstract. DOI: 10.22074/cellj.2023.2009047.1391",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "lovastatin",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "HMGCR"
+     ],
+     "motivo": "Nei ratti ovariectomizzati la lovastatina riduce i marcatori di riassorbimento e inibisce il riassorbimento indotto da PTH in vitro (solo la forma acida). Nei cani con osteotomia migliora la guarigione, ma con infiammazione dei tessuti molli. Nell'uomo non trovato uno studio specifico sulla lovastatina.",
+     "evidenza": "Verso: incerto. Tipi di prova: animale; in vitro su cellule staminali mesenchimali di ratto; meta-analisi.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "17132207",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Distribution of lovastatin to bone and its effect on bone turnover in rats.",
+       "anno": 2006,
+       "nota": "animale (ratti ovariectomizzati) e test in vitro su osso di embrione di pollo (animali e tessuto in vitro). Riduce colesterolo, fosfatasi alcalina e crosslink urinari nei ratti; l'acido di lovastatina inibisce il riassorbimento in vitro. Marcatori, studio breve. DOI: 10.1211/jpp.58.11.0005",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "24307164",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Percutaneous lovastatin accelerates bone healing but is associated with periosseous soft tissue inflammation in a canine tibial osteotomy model.",
+       "anno": 2014,
+       "nota": "animale (cani con osteotomia tibiale) (animali). Iniezione locale accelera la guarigione ossea ma causa infiammazione dei tessuti molli periossei: beneficio osseo con danno locale da segnalare. DOI: 10.1002/jor.22502",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38963603",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Lovastatin Combination Therapy Increases the Survival and Proliferation of Rat Bone Marrow-Derived Mesenchymal Stem Cells Against the Inflammatory Activity of Lipopolysaccharide.",
+       "anno": 2024,
+       "nota": "in vitro su cellule staminali mesenchimali di ratto (cellule). La lovastatina 10 µM da sola aumenta sopravvivenza e proliferazione; in combinazione con LPS non cambia la proliferazione. Non è un dato osseo e il 'stress ossidativo' non è testato per la lovastatina da sola. DOI: 10.1007/s12013-024-01372-z",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17409043",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of statins on bone mineral density: a meta-analysis of clinical studies.",
+       "anno": 2007,
+       "nota": "meta-analisi (prevalentemente studi osservazionali, 3 RCT) (umani, soprattutto donne postmenopausali osteopeniche). Le statine lipofile (inclusa lovastatina) causano quasi interamente l'aumento di BMD all'anca (ES 0,20). Dato della meta-analisi, non studio specifico sulla lovastatina. DOI: 10.1016/j.bone.2007.02.019",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "pravastatin",
+     "gruppo": "B",
+     "stato": "Effetto neutro nelle fonti lette",
+     "bersagli_in_comune": [
+      "HMGCR"
+     ],
+     "motivo": "Nessuno studio sulla densità ossea trovato. L'unica fonte letta valuta le fratture in un RCT generico (LIPID) senza effetto; altri studi sulla pravastatina trovati non riguardano l'osso.",
+     "evidenza": "Verso: neutro. Tipi di prova: analisi secondaria di RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11229669",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of pravastatin on frequency of fracture in the LIPID study: secondary analysis of a randomised controlled trial. Long-term Intervention with Pravastatin in Ischaemic Disease.",
+       "anno": 2001,
+       "nota": "analisi secondaria di RCT (umani: 9.014 pazienti con cardiopatia ischemica, media 6 anni). HR 1,05 per ricovero e 0,94 per tutte le fratture: nessun effetto sul rischio di frattura. Popolazione non osteoporotica; gli autori sottolineano che le fratture sono un indice poco sensibile. DOI: 10.1016/s0140-6736(00)04042-3",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "pioglitazone",
+     "gruppo": "B",
+     "stato": "Segnale di danno all'osso",
+     "bersagli_in_comune": [
+      "PPARG"
+     ],
+     "motivo": "PPARgamma favorisce adipogenesi e inibisce osteoblastogenesi; nelle sperimentazioni cliniche RCT si osservano calo della BMD (soprattutto colonna e anca) e aumento del rischio di fratture, piu marcato nelle donne e nei sopravvissuti a ictus.",
+     "evidenza": "Verso: danno. Tipi di prova: meta-analisi di RCT; analisi di sicurezza di RCT; RCT; RCT in doppio cieco vs placebo, 12 mesi.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40115256",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Clinical implications of fracture severity risk with pioglitazone: a systematic review and meta-analysis of clinical randomized trials.",
+       "anno": 2025,
+       "nota": "meta-analisi di RCT (78 trial inclusi) (umani: diabete tipo 2, insulino-resistenza, ictus). RR 1,21, donne 1,56 e ictus 1,41 sono nell'abstract. Manca la precisazione dell'abstract: il rischio è significativo nel modello a effetti fissi, non in quello random. DOI: 10.3389/fphar.2025.1357309",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "27935736",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pioglitazone and Risk for Bone Fracture: Safety Data From a Randomized Clinical Trial.",
+       "anno": 2017,
+       "nota": "analisi di sicurezza di RCT (trial IRIS) (umani: 3.876 pazienti non diabetici dopo ictus o TIA, media 4,8 anni). A 5 anni HR 1,53 per fratture e aumento assoluto 4,9%. Dato di danno osseo, su popolazione post-ictus non diabetica. DOI: 10.1210/jc.2016-3237",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31538886",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pioglitazone Therapy Decreases Bone Mass Density and Increases Fat Mass: A Meta-Analysis.",
+       "anno": 2019,
+       "nota": "meta-analisi di RCT (6 trial, 749 pazienti) (umani: diabete tipo 2 e insulino-associati). Riduce BMD di corpo intero, colonna e anca totale e il PTH; nessuna differenza nelle fratture. Dato di danno osseo; il dato fratture è più debole di quello della meta-analisi 40115256. DOI: 10.2174/1381612825666190920123129",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "30073778",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of pioglitazone on bone mineral density in patients with nonalcoholic steatohepatitis: A 36-month clinical trial.",
+       "anno": 2019,
+       "nota": "RCT (18 mesi randomizzati vs placebo, poi estensione in aperto fino a 36 mesi) (umani). Abstract: a 18 mesi BMD colonna -3,5% (P=0,002); nessuna differenza vs placebo a collo femorale, anca e radio. Corrisponde. DOI: 10.1111/1753-0407.12833",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28735463",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Impact of pioglitazone on bone mineral density and bone marrow fat content.",
+       "anno": 2017,
+       "nota": "RCT in doppio cieco vs placebo, 12 mesi (umani). Abstract: anca totale -1,4% con pioglitazone e +0,8% con placebo; grasso midollare femorale +4,1%. Campione di 37 completati. DOI: 10.1007/s00198-017-4164-3",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "25173606",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Risk of fracture with thiazolidinediones: an updated meta-analysis of randomized clinical trials.",
+       "anno": 2014,
+       "nota": "meta-analisi di RCT (umani). Abstract: nelle donne OR fratture 1,73 con pioglitazone e 2,01 con rosiglitazone; negli uomini OR 1,02 non significativo. DOI: 10.1016/j.bone.2014.08.010",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31833873",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Pioglitazone Decreased Bone Mineral Density and Bone-Specific Alkaline Phosphatase: A Systematic Review and Meta-analysis.",
+       "anno": 2020,
+       "nota": "revisione sistematica e meta-analisi (pubblicata come Letter) (non indicata nel titolo). Solo titolo riletto: PubMed riporta 'Abstract not available'. Il titolo sostiene la frase, ma i numeri su BMD e fosfatasi non sono verificabili. DOI: 10.1097/MJT.0000000000001116",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "rosiglitazone",
+     "gruppo": "B",
+     "stato": "Segnale di danno all'osso",
+     "bersagli_in_comune": [
+      "PPARG"
+     ],
+     "motivo": "Stesso meccanismo PPARgamma dei TZD. Nei topi accelera la perdita ossea e aumenta il grasso midollare; nelle donne con DM2 provoca calo di BMD al collo femorale e aumento dei marcatori di riassorbimento. Il rischio di frattura e il dato piu forte, soprattutto nelle donne.",
+     "evidenza": "Verso: danno. Tipi di prova: RCT in doppio cieco vs metformina, 52 settimane + fase in aperto 24 settimane; revisione sistematica e meta-analisi di RCT; meta-analisi di RCT; revisione sistematica e network meta-analisi di RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "23450056",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Rosiglitazone decreases bone mineral density and increases bone turnover in postmenopausal women with type 2 diabetes mellitus.",
+       "anno": 2013,
+       "nota": "RCT in doppio cieco vs metformina, 52 settimane + fase in aperto 24 settimane (umani). Abstract: collo femorale -1,47% a 52 settimane; marcatori di riassorbimento in aumento; perdita attenuata dopo sospensione. Corrisponde. DOI: 10.1210/jc.2012-4018",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40115256",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Clinical implications of fracture severity risk with pioglitazone: a systematic review and meta-analysis of clinical randomized trials.",
+       "anno": 2025,
+       "nota": "revisione sistematica e meta-analisi di RCT (umani). Dato RR 1,42 (1,23-1,64) per rosiglitazone vs altri antiiperglicemici: confronto secondario in una meta-analisi sul pioglitazone. DOI: 10.3389/fphar.2025.1357309",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "25173606",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Risk of fracture with thiazolidinediones: an updated meta-analysis of randomized clinical trials.",
+       "anno": 2014,
+       "nota": "meta-analisi di RCT (umani). Abstract: nelle donne OR fratture 2,01 (1,61-2,51) con rosiglitazone. Stesso articolo della riga pioglitazone. DOI: 10.1016/j.bone.2014.08.010",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "34721294",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of Anti-Diabetic Drugs on Fracture Risk: A Systematic Review and Network Meta-Analysis.",
+       "anno": 2021,
+       "nota": "revisione sistematica e network meta-analisi di RCT (117 studi) (umani). Conclusioni: rosiglitazone tra i farmaci che 'may' aumentare il rischio di frattura. Il testo usa 'may', non una certezza. DOI: 10.3389/fendo.2021.735824",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28956370",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of Lobeglitazone, a New Thiazolidinedione, on Osteoblastogenesis and Bone Mineral Density in Mice.",
+       "anno": 2017,
+       "nota": "studio in vitro su cellule + in vivo su topi (cellule e animali (topi)). Abstract: rosiglitazone riduce ALP, RUNX2 e osteocalcina nelle cellule e accelera la perdita ossea nei topi; lobeglitazone senza effetto significativo. DOI: 10.3803/EnM.2017.32.3.389",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "27471493",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Exercise Regulation of Marrow Adipose Tissue.",
+       "anno": 2016,
+       "nota": "revisione (il dato sui topi e' riportato dagli autori) (animali (topi)). Abstract: nei topi trattati con rosiglitazone il grasso midollare femorale e' circa 5 volte (fivefold) quello dei controlli; l'esercizio lo riduce. DOI: 10.3389/fendo.2016.00094",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "telmisartan",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "PPARG",
+      "AGTR1"
+     ],
+     "motivo": "Telmisartan e parziale agonista PPARgamma; nei ratti ipertesi ovariectomizzati aumenta PPARgamma nell'osso e peggiora densita e microarchitettura. Nell'uomo lo studio con marcatori non mostra effetti significativi rispetto a losartan, e una coorte nazionale del 2026 trova meno osteoporosi con telmisartan rispetto ad altri ARB: risultati discordanti.",
+     "evidenza": "Verso: incerto. Tipi di prova: studio animale; studio clinico controllato; coorte nazionale osservazionale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31606379",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Telmisartan use in rats with preexisting osteoporotics bone disorders increases bone microarchitecture alterations via PPARγ.",
+       "anno": 2019,
+       "nota": "studio animale (ratti SHR ovariectomizzati) (animali (ratti)). Abstract: telmisartan peggiora densita' e microarchitettura nei ratti OVX (modello SHR ipertesi); aumenta PPARγ. Solo modello animale. DOI: 10.1016/j.lfs.2019.116890",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "27607362",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bone mineral density is reduced by telmisartan in male spontaneously hypertensive rats.",
+       "anno": 2016,
+       "nota": "studio animale (ratti SHR maschi, 8 settimane) (animali (ratti)). Abstract: riduce BMD di femore totale e vertebre lombari e peggiora la biomeccanica. Solo modello animale. DOI: 10.1016/j.pharep.2016.06.014",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31328615",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of telmisartan and losartan treatments on bone turnover markers in patients with newly diagnosed stage I hypertension.",
+       "anno": 2019,
+       "nota": "studio clinico controllato (12 settimane, 42 pazienti) (umani). Abstract: nessuna differenza tra telmisartan e losartan; cambiamenti attribuiti alla vitamina D 25-OH dopo correzione. Esito neutro. DOI: 10.1177/1470320319862741",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42944858",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Comparative Effectiveness of Individual Angiotensin Receptor Blockers on Osteoporosis and Osteoporotic Fracture Risk: A Nationwide Active-Comparator New-User Cohort Study.",
+       "anno": 2026,
+       "nota": "coorte nazionale osservazionale (Taiwan), con propensity score (umani). Abstract: osteoporosi aHR 0,60 (0,43-0,84); frattura d'anca aHR 0,37 (0,19-0,70) rispetto ad altri ARB. Studio osservazionale, non causale. DOI: 10.1007/s00223-026-01630-7",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "losartan",
+     "gruppo": "C",
+     "stato": "Nessuno studio su losartan nell'osteoporosi: solo dati di classe (ARB) e modelli animali",
+     "bersagli_in_comune": [
+      "AGTR1"
+     ],
+     "motivo": "Nessuno studio trovato sulla BMD o sulle fratture del losartan in osteoporosi umana. Nel modello murino di osteogenesi imperfetta blocca TGFbeta/SMAD2 e aumenta il volume osseo (dato non trasferibile all'osteoporosi). Le evidenze cliniche trovate riguardano la classe ARB, non il losartan da solo. Gruppo C: ipotesi debole, nessuno studio osseo solido trovato in questo giro.",
+     "evidenza": "Verso: nessuno studio trovato. Tipi di prova: studio animale; caso clinico singolo; revisione sistematica e meta-analisi di studi prospettici; caso-controllo annidato in coorte nazionale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39185375",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Losartan alters osteoblast differentiation and increases bone mass through inhibition of TGFB signalling in vitro and in an OIM mouse model.",
+       "anno": 2024,
+       "nota": "studio animale (topi OIM) + cellule (animali (topi) e cellule (fibroblasti e osteoblasti)). Modello di osteogenesi imperfetta, non popolazione generale. Abstract incoerente sulle unita' di TGFβ (g/L e ng/ml). Losartan riduce anche il numero di osteoblasti. DOI: 10.1016/j.bonr.2024.101795",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "35784539",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Improvement of Bone Health and Initiation of Puberty Development in Camurati-Engelmann Disease With Glucocorticoid and Losartan Treatment: A Case Report and Review of Literature.",
+       "anno": 2022,
+       "nota": "caso clinico singolo (1 paziente) + revisione della letteratura (umani). Abstract: dopo 28 mesi di prednisone e losartan, aumento di massa ossea a colonna e anca. Un solo caso, con prednisone insieme: effetto del losartan non separabile. DOI: 10.3389/fendo.2022.882144",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "35910069",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Angiotensin Receptor Blocker is Associated with a Lower Fracture Risk: An Updated Systematic Review and Meta-Analysis.",
+       "anno": 2022,
+       "nota": "revisione sistematica e meta-analisi di studi prospettici (9 studi) (umani). Abstract: ARB RR fratture composite 0,82; anca 0,85; ACEI RR 0,98 senza effetto. Corrisponde. DOI: 10.1155/2022/7581110",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38166774",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The impact of Renin-Angiotensin System Inhibitors on bone fracture risk: a nationwide nested case-control study.",
+       "anno": 2024,
+       "nota": "caso-controllo annidato in coorte nazionale (umani). Abstract: solo ARB vs mai usatori di RASi OR 0,65 (0,49-0,86). Corrisponde. DOI: 10.1186/s12891-023-07102-5",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37498346",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Angiotensin II receptor blockers and bone fracture in chronic kidney disease patients: the Fukuoka kidney disease Registry Study.",
+       "anno": 2023,
+       "nota": "studio trasversale su registro prospettico (CKD non in dialisi) (umani). Abstract: storia di fratture OR 0,68 (0,51-0,93) con ARB. Associazione trasversale, non causale. DOI: 10.1007/s10157-023-02385-3",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "35833952",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Fracture Risk and Use of Angiotensin-Converting Enzyme Inhibitors or Angiotensin II Receptor Blockers.",
+       "anno": 2022,
+       "nota": "coorte (Geelong Osteoporosis Study, analisi Cox) (umani). Abstract: nelle donne ACEI/ARB non associati a fratture; negli uomini ARB a dosi basse (DDD<=1) associati a piu fratture. Corrisponde. DOI: 10.1007/s00223-022-01004-9",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "acetylsalicylic-acid",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "PTGS1",
+      "HMGCR",
+      "PTGS2"
+     ],
+     "motivo": "Dati osservazionali (non RCT) con effetto modesto e non significativo sulla DMO; nessun RCT su DMO o fratture trovato. Meccanismo preclinico (inibizione COX, RANKL ridotto) riportato in revisioni narrative, non verificato in studi clinici di osteoporosi.",
+     "evidenza": "Verso: incerto. Tipi di prova: revisione sistematica e meta-analisi di studi osservazionali; coorte prospettica; studio trasversale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32086348",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Aspirin and fracture risk: a systematic review and exploratory meta-analysis of observational studies.",
+       "anno": 2020,
+       "nota": "revisione sistematica e meta-analisi di studi osservazionali (umani). Abstract: fratture OR 0,83 (0,70-0,99), 6 studi; BMD anca e colonna SMD 0,03-0,08 non significativi. Corrisponde. DOI: 10.1136/bmjopen-2018-026876",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "8770694",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Aspirin and NSAID use in older women: effect on bone mineral density and fracture risk. Study of Osteoporotic Fractures Research Group.",
+       "anno": 1996,
+       "nota": "coorte prospettica (Study of Osteoporotic Fractures, donne over 65) (umani). Abstract: aumento BMD 2,3-5,8% non aggiustato, 1,0-3,1% aggiustato (aspirina o FANS insieme); rischio di frattura d'anca RR aspirina 1,1 (0,7-1,6). Corrisponde. DOI: 10.1002/jbmr.5650110106",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "36725971",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "NHANES cross sectional study of aspirin and fractures in the elderly.",
+       "anno": 2023,
+       "nota": "studio trasversale (NHANES, 7132 anziani) (umani). Abstract: nessuna differenza significativa di BMD di femore e colonna per aspirina a basso dosaggio; nessun effetto sulle fratture da caduta (P=0,468). Corrisponde. DOI: 10.1038/s41598-023-29029-6",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "celecoxib",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "PTGS2",
+      "CA2"
+     ],
+     "motivo": "Segnale di danno sul rimodellamento (più osteoclasti attivi e perdita di massa nel ratto; associazione clinica con DMO più bassa in uomini anziani, da revisione), ma uno studio del 2025 sul topo non trova perdita di massa né peggioramento della consolidazione delle fratture. Evidenza in conflitto; nessun RCT su osteoporosi trovato.",
+     "evidenza": "Verso: incerto. Tipi di prova: studio animale; revisione narrativa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "26345380",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of dexamethasone, celecoxib, and methotrexate on the histology and metabolism of bone tissue in healthy Sprague Dawley rats.",
+       "anno": 2015,
+       "nota": "studio animale (ratti, 12 settimane) (animali (ratti)). Abstract: celecoxib stimola il riassorbimento, riduce la massa ossea e le proprieta' biomeccaniche del femore. Solo ratti sani. DOI: 10.2147/CIA.S85225",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40414473",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The effect of celecoxib and muMab911 on strain adaptive bone remodeling and fracture repair in female mice: implications for rapidly progressive osteoarthritis.",
+       "anno": 2025,
+       "nota": "studio animale (topi C57BL/6J femmine, 2 settimane) (animali (topi)). Abstract: celecoxib (da solo o con muMab911) riduce la formazione ossea indotta dal carico; minimi effetti su massa, struttura e consolidazione. Corrisponde. DOI: 10.1016/j.bone.2025.117542",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "19137124",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Celecoxib, NSAIDs and the skeleton.",
+       "anno": 2008,
+       "nota": "revisione narrativa (umani e animali (dati riportati dalla revisione)). La revisione scrive che i dati clinici 'suggest... may' ridurre la BMD negli anziani maschi: ipotesi, non associazione dimostrata. Studi originali non riletti. DOI: 10.1358/dot.2008.44.9.1251573",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "ibuprofen",
+     "gruppo": "B",
+     "stato": "Effetto neutro nelle fonti lette",
+     "bersagli_in_comune": [
+      "PTGS2",
+      "PTGS1",
+      "PPARG"
+     ],
+     "motivo": "Nei trial clinici di fratture l'ibuprofene non modifica DMO, marcatori del rimodellamento né consolidazione radiologica. Non sostenuto un effetto sulla DMO nell'osteoporosi: nessuno studio di osteoporosi trovato.",
+     "evidenza": "Verso: neutro. Tipi di prova: RCT; revisione sistematica di RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "31646668",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Influence of Ibuprofen on Bone Healing After Colles' Fracture: A Randomized Controlled Clinical Trial.",
+       "anno": 2020,
+       "nota": "RCT (umani). Nessuna differenza tra gruppi in DMO, istomorfometria del callo, osteocalcina e CrossLaps (abstract letto). DOI: 10.1002/jor.24498",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37740660",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pharmacological agents for bone fracture healing: talking points from recent clinical trials.",
+       "anno": 2023,
+       "nota": "revisione sistematica di RCT (opinione di esperti) (umani). Dato riletto: ibuprofene elencato tra gli agenti che non influenzano la guarigione ossea (19 RCT). DOI: 10.1080/13543784.2023.2263352",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31186121",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "No influence of ibuprofen on bone healing after Colles' fracture - A randomized controlled clinical trial.",
+       "anno": 2019,
+       "nota": "RCT (umani). Nessuna differenza su migrazione radiologica e funzione del polso; complicanze più alte nel gruppo 7 giorni vs placebo (P=0,043). DOI: 10.1016/j.injury.2019.06.011",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "acetazolamide",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "CA2"
+     ],
+     "motivo": "Nel topo l'acetazolamide non ha effetti scheletrici negativi ma non previene la perdita ossea da ipossia d'altitudine. Nei bambini con IIH trattati, possibile associazione con DMO più bassa, non significativa dopo aggiustamento. Meccanismo legato all'acidosi metabolica indotta (non verificato come effetto diretto sugli osteoclasti).",
+     "evidenza": "Verso: incerto. Tipi di prova: animale; coorte retrospettiva.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35222286",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of Acetazolamide and Zoledronate on Simulated High Altitude-Induced Bone Loss.",
+       "anno": 2022,
+       "nota": "animale (studio sperimentale su topi) (animali). Acetazolamide senza effetti scheletrici negativi, ma non previene la perdita di spessore corticale da ipossia; lo zoledronato sì. DOI: 10.3389/fendo.2022.831369",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42350680",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Acetazolamide-induced metabolic acidosis in pediatric idiopathic intracranial hypertension: associations with bone mineral density, growth, and kidney function.",
+       "anno": 2026,
+       "nota": "coorte retrospettiva (umani (pazienti pediatrici, n=41)). Acidosi in tutti; DMO ridotta/bassa nel 22,9% (dati su 35 pazienti); associazioni non significative dopo aggiustamento. Nessun gruppo di controllo. DOI: 10.1007/s00467-026-07431-2",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "methazolamide",
+     "gruppo": "C",
+     "stato": "Nessuno studio osseo trovato",
+     "bersagli_in_comune": [
+      "CA2"
+     ],
+     "motivo": "Nessuno studio su osso, densità ossea o fratture trovato su PubMed per la metazolamide: la ricerca per sola molecola dà 4 record, nessuno sull'osso. Il legame con la patologia resta il solo bersaglio in comune (CA2, anidrasi carbonica, presente nel riassorbimento osteoclastico). Gruppo C: ipotesi debole, nessuno studio osseo solido trovato in questo giro.",
+     "evidenza": "Verso: nessuno studio trovato. Tipi di prova: nessuna fonte letta.",
+     "fonti": [],
+     "pagine_revisionate": [],
+     "senza_fonti": true
+    },
+    {
+     "farmaco_id": "minocycline",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "IL1B"
+     ],
+     "motivo": "Effetto anti-osteoclastico descritto nel ratto (riassorbimento e numero di osteoclasti ridotti) e in vitro/zebrafish con le tetracicline, ma nessuno studio clinico su DMO o fratture. Una revisione del 2022 dichiara che l'effetto sull'osso non è chiaro e potenzialmente duraturo. Il sostegno al meccanismo è preclinico.",
+     "evidenza": "Verso: incerto. Tipi di prova: animale; cellule; revisione narrativa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "8613479",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Minocycline impairment of both osteoid tissue removal and osteoclastic resorption in a synchronized model of remodeling in the rat.",
+       "anno": 1996,
+       "nota": "animale (ratto) (animali). Riassorbimento e numero di osteoclasti ridotti (P<0,0007); lacune ridotte di oltre il 70%. Il testo segnala anche alterazione della rimozione dell'osteoide. DOI: 10.1002/(SICI)1097-4652(199605)167:2<359::AID-JCP22>3.0.CO;2-1",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42943307",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Comparative Pharmacological Effects of Tetracycline Derivatives on Osteoclast- and Osteoblast-Related Phenotypes and Skeletal Accumulation.",
+       "anno": 2026,
+       "nota": "cellule (osteoclasti umani primari, osteoblasti MSC, MG-63) e zebrafish (cellule e animali (zebrafish)). Tutti i derivati, minociclina inclusa, riducono formazione e attività degli osteoclasti in modo concentrazione-dipendente; ridotta area ALP osteoblastica; accumulo nell'osso. DOI: 10.3390/ph19101610",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "35248788",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Tetracyclines and bone: Unclear actions with potentially lasting effects.",
+       "anno": 2022,
+       "nota": "revisione narrativa (umani e animali (dati di letteratura)). Effetti sul rimodellamento osseo ampiamente sconosciuti; le tetracicline restano nella matrice ossea dopo la sospensione (affermazione storica riportata nell'abstract). DOI: 10.1016/j.bone.2022.116377",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "doxycycline",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [],
+     "motivo": "Risultati discordanti nei modelli animali: nessun effetto protettivo nel topo diabetico; miglioramento della densità corticale nel topo progeroide; effetti anti-osteoclastici in vitro e nell'osso di coniglio, ma con densità ossea più bassa. Nel periodonto un RCT trova un effetto solo in un sottogruppo, non sull'osteoporosi.",
+     "evidenza": "Verso: incerto. Tipi di prova: animale; RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25685827",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of long-term doxycycline on bone quality and strength in diabetic male DBA/2J mice.",
+       "anno": 2015,
+       "nota": "animale (topo) (animali). Doxiciclina a lungo termine non altera microarchitettura né resistenza dell'osso sano e non previene il danno da diabete. DOI: 10.1016/j.bonr.2014.10.001",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38686927",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Doxycycline decelerates aging in progeria mice.",
+       "anno": 2024,
+       "nota": "animale (topo, modello di progeria Zmpste24 KO) (animali). Prolunga la vita e attenua il calo della densità ossea corticale e della capacità di esercizio. Modello di progeria, non osteoporosi. DOI: 10.1111/acel.14188",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "20151804",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association of gingival crevicular fluid biomarkers during periodontal maintenance with subsequent progressive periodontitis.",
+       "anno": 2010,
+       "nota": "RCT (sottostudio di biomarcatori, doxiciclina subantimicrobica SDD) (umani (donne in postmenopausa con parodontite)). ICTP alto associato a perdita di densità dell'osso alveolare (OR 1,98) nel placebo, non nel gruppo SDD. Parodontite, non osteoporosi. DOI: 10.1902/jop.2009.090374",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "pentoxifylline",
+     "gruppo": "C",
+     "stato": "Nessuno studio nell'osteoporosi: solo osso mandibolare (osteonecrosi, osteoradionecrosi)",
+     "bersagli_in_comune": [
+      "TNF"
+     ],
+     "motivo": "Nessuno studio su osteoporosi, DMO o fratture trovato. Gli studi trovati riguardano osteonecrosi della mandibola da farmaci (MRONJ) e osteoradionecrosi, con il protocollo pentossifillina + tocoferolo, non osteoporosi. Non estendibile all'osteoporosi senza dati. Gruppo C: ipotesi debole, nessuno studio osseo solido trovato in questo giro.",
+     "evidenza": "Verso: nessuno studio trovato. Tipi di prova: revisione sistematica di studi osservazionali e serie di casi; serie di casi; animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32998853",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pentoxifylline and tocopherol protocol to treat medication-related osteonecrosis of the jaw: A systematic literature review.",
+       "anno": 2020,
+       "nota": "revisione sistematica di studi osservazionali e serie di casi (umani). Protocollo ben tollerato, sollievo dal dolore e nuova formazione ossea nella mandibola. Solo osservazionali e serie di casi, senza RCT. DOI: 10.1016/j.jcms.2020.09.008",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37436539",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Pentoxifylline and tocopherol as prophylaxis for osteonecrosis of the jaw due to bone-modifying agents in patients with cancer submitted to tooth extraction: a case series.",
+       "anno": 2023,
+       "nota": "serie di casi (senza gruppo di controllo) (umani (pazienti oncologici, n=17)). Profilassi ha ridotto la gravità. Mancante: l'abstract non dice quanti dei 3 pazienti con MRONJ stadio 1 sono guariti; riporta solo riparazione a 30 giorni. DOI: 10.1007/s00520-023-07906-0",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31414224",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of pentoxifylline and tocopherol on a rat-irradiated jaw model using micro-CT cortical bone analysis.",
+       "anno": 2019,
+       "nota": "animale (ratto irradiato) (animali). PTX+TP aumenta spessore, volume e superficie della corticale mandibolare rispetto ai gruppi irradiati (P<0,05). DOI: 10.1007/s00405-019-05600-8",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "propranolol",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "ADRB1",
+      "ADRB2"
+     ],
+     "motivo": "Meccanismo sostenuto nel topo: blocco dei recettori beta-adrenergici sugli osteoclasti e riduzione dell'inibizione simpatica sull'osso; la differenziazione degli osteoclasti è soppressa in vitro. Nel ratto ovariectomizzato il propranololo da solo non migliora la forza ossea e attenua la risposta trabecolare all'esercizio. Nessun RCT su DMO o fratture trovato. Una revisione sulla malattia renale cronica riporta risultati non univoci con i beta-bloccanti non selettivi.",
+     "evidenza": "Verso: incerto. Tipi di prova: animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30643142",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Prostaglandin E2 mediates sensory nerve regulation of bone homeostasis.",
+       "anno": 2019,
+       "nota": "animale (topo, modelli di denervazione sensoriale) (animali). Nei modelli di denervazione il tono simpatico è aumentato e il propranololo recupera la perdita ossea. DOI: 10.1038/s41467-018-08097-7",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "35122666",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Propranolol Promotes Bone Formation and Limits Resorption Through Novel Mechanisms During Anabolic Parathyroid Hormone Treatment in Female C57BL/6J Mice.",
+       "anno": 2022,
+       "nota": "animale (topo) e cellule in vitro (animali e cellule). Propranololo con PTH migliora la microarchitettura trabecolare oltre il solo PTH; sopprime la differenziazione degli osteoclasti in vitro. DOI: 10.1002/jbmr.4523",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17243867",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Combined effects of exercise and propranolol on bone tissue in ovariectomized rats.",
+       "anno": 2007,
+       "nota": "animale (ratto ovariectomizzato) (animali). Propranololo da solo non ha effetto significativo sulla forza ossea; ostacola la risposta trabecolare all'esercizio. DOI: 10.1359/jbmr.070117",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "lithium",
+     "gruppo": "B",
+     "stato": "Segnale di beneficio nelle fonti lette",
+     "bersagli_in_comune": [],
+     "motivo": "Associazione osservazionale ripetuta tra litio e DMO più alta (anche se non causale). Marcatori di turnover osseo più bassi nelle coorti. Il meccanismo proposto è la via GSK-3β/β-catenina/Wnt, sostenuta da una revisione e da dati preclinici, non verificata da RCT. Nessun RCT su osteoporosi o fratture trovato. Verso 'beneficio' riferito solo all'associazione osservazionale.",
+     "evidenza": "Verso: beneficio. Tipi di prova: studio trasversale; studio caso-controllo; revisione narrativa.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38240178",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Lithium use and bone health in women with bipolar disorder: A cross-sectional study.",
+       "anno": 2024,
+       "nota": "studio trasversale (umani (donne con disturbo bipolare, n=117)). DMO colonna +5,1%, anca totale +4,2% dopo aggiustamento; basso tasso di massa ossea 22,9% vs 43,9% (P=0,031). Trasversale, non causale. DOI: 10.1111/acps.13660",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "18992857",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Lithium's effect on bone mineral density.",
+       "anno": 2009,
+       "nota": "studio caso-controllo (75 trattati vs 75 controlli) (umani). DMO più alta con litio (colonna +4,5%, collo femorale +5,3%, trocantere +7,5%); ALP, osteocalcina e CTX più bassi. DOI: 10.1016/j.bone.2008.10.001",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "41663782",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Lithium and the Brain-Bone Axis: A Bridge between Osteoporosis and Alzheimer's Disease.",
+       "anno": 2026,
+       "nota": "revisione narrativa (umani e cellule (dati osservazionali, preclinici)). Studi osservazionali: meno fratture e più DMO. Via GSK-3β/WNT in neuroni e osteoblasti. Serve RCT (benefici solo osservazionali). DOI: 10.1007/s11914-026-00954-5",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "sirolimus",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "MTOR"
+     ],
+     "motivo": "Parzialmente: mTORC1 regola podosomi e riassorbimento negli osteoclasti (cellule e topi mutanti). Nei trapiantati, marcatori di turnover più bassi solo per confronto con ciclosporina; nessun dato di densità ossea trovato nella ricerca.",
+     "evidenza": "Verso: incerto. Tipi di prova: RCT in aperto; serie clinica osservazionale; animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "16101723",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Bone metabolism in renal transplant patients treated with cyclosporine or sirolimus.",
+       "anno": 2005,
+       "nota": "RCT in aperto (due studi di fase 2) (umani (trapiantati renali, n=115)). Osteocalcina e N-telopeptidi più alti con ciclosporina. Mancante: 'nessuna DMO' è dedotto (l'abstract chiede RCT con DMO); 'turnover minore' è una deduzione dal confronto. DOI: 10.1111/j.1432-2277.2005.00163.x",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "20534247",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Immunosuppressive agents and bone disease in renal transplant patients with hypercalcemia.",
+       "anno": 2010,
+       "nota": "serie clinica osservazionale (n=24) (umani (trapiantati renali con ipercalcemia)). Sirolimus+steroidi: esiti peggiori su fosfatasi alcalina e mineralometria. L'abstract attribuisce gran parte dell'effetto agli steroidi. DOI: 10.1016/j.transproceed.2010.03.069",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "29358671",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "TSC1 regulates osteoclast podosome organization and bone resorption through mTORC1 and Rac1/Cdc42.",
+       "anno": 2018,
+       "nota": "animale (topo) e cellule (animali e cellule). Nei topi con TSC1 deleto, la rapamicina ripristina podosomi e riassorbimento e attenua l'osteopetrosi. Modello di osteopetrosi, non di osteoporosi. DOI: 10.1038/s41418-017-0049-4",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "nitroglycerin",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [],
+     "motivo": "Ipotesi di donatore di ossido nitrico che frena il riassorbimento. Dati contrastanti: lo studio clinico favorevole (2011) è ritrattato, un RCT del 2009 è neutro sulla densità ossea; nei ratti ovariectomizzati c'è beneficio.",
+     "evidenza": "Verso: incerto. Tipi di prova: STUDIO RITRATTATO; RCT in doppio cieco; animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "21343579",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effect of nitroglycerin ointment on bone density and strength in postmenopausal women: a randomized trial.",
+       "anno": 2011,
+       "nota": "STUDIO RITRATTATO (JAMA 2016): non usare come prova. RCT in doppio cieco (umani (donne in postmenopausa, n=243)). AVVISO: articolo RITRATTATO (JAMA 2016, PMID 26719994). Il dato (+6,7% DMO lombare a 2 anni) corrisponde all'abstract, ma non usarlo come prova. DOI: 10.1001/jama.2011.176",
+       "ritrattata": true,
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "19549739",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Transdermal nitroglycerin therapy may not prevent early postmenopausal bone loss.",
+       "anno": 2009,
+       "nota": "RCT in doppio cieco (umani (donne in postmenopausa, n=186)). DMO lombare -2,1% attivo vs -2,5% placebo (P=0,59). Più cefalee con il farmaco (57% vs 14%). DOI: 10.1210/jc.2008-2225",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "12633786",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of nitric oxide donor nitroglycerin on bone mineral density in a rat model of estrogen deficiency-induced osteopenia.",
+       "anno": 2003,
+       "nota": "animale (ratto ovariectomizzato, 4 settimane) (animali). Nitroglicerina transdermica previene la perdita di DMO a femore e tibia, come nei controlli sham (abstract letto). DOI: 10.1016/s8756-3282(02)00955-9",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "ascorbic-acid",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [],
+     "motivo": "Solo in vitro, con effetti opposti: favorisce la differenziazione degli osteoclasti (via RANKL e fusione) e, in altre condizioni, ne riduce la vitalità con stress ossidativo. Nessuno studio clinico di densità ossea trovato in questa ricerca.",
+     "evidenza": "Verso: incerto. Tipi di prova: in vitro.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19932205",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Ascorbic acid accelerates osteoclast formation and death.",
+       "anno": 2010,
+       "nota": "in vitro (cellule) (cellule (midollo osseo murino e RAW 264.7)). Confermati effetto stimolante precoce e accelerazione della morte tardiva. Il riassunto dice anche che in vivo il riassorbimento è attenuato. DOI: 10.1016/j.bone.2009.11.021",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "9626628",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Osteoclast differentiation requires ascorbic acid.",
+       "anno": 1998,
+       "nota": "in vitro (co-colture) (cellule (murine)). Confermati aumento di fusione e durata di vita. «Senza AA non si formano osteoclasti» è più forte del riassunto, che dice solo che l'AA è il componente cruciale. DOI: 10.1359/jbmr.1998.13.6.970",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "17698058",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Osteoblast protects osteoclast devoid of sodium-dependent vitamin C transporters from oxidative cytotoxicity of ascorbic acid.",
+       "anno": 2007,
+       "nota": "in vitro (cellule) (cellule (murine)). Confermati riduzione di osteoclasti multinucleati per stress ossidativo e prevenzione parziale in co-coltura con osteoblasti (MC3T3-E1). DOI: 10.1016/j.ejphar.2007.07.041",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "artesunate",
+     "gruppo": "B",
+     "stato": "Segnale di beneficio (solo dati preclinici)",
+     "bersagli_in_comune": [],
+     "motivo": "Sostenuto in modelli preclinici: induce ferroptosi negli osteoclasti, ne riduce la differenziazione, attenua l'attività osteoclastica (via GPR37, IL-10, cGMP-PKG, TRAF6/NFATc1). Nessun dato clinico trovato.",
+     "evidenza": "Verso: beneficio (solo dati preclinici). Tipi di prova: sperimentale preclinico; animale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36433916",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Artesunate inhibits osteoclast differentiation by inducing ferroptosis and prevents iron overload-induced bone loss.",
+       "anno": 2023,
+       "nota": "sperimentale preclinico (cellule e modello di sovraccarico di ferro) (cellule e animali). Confermati ferroptosi via TfR1 e prevenzione della perdita ossea da ferro. Il riassunto non indica la specie animale. DOI: 10.1111/bcpt.13817",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39965073",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "GPR37 Activation Alleviates Bone Cancer Pain via the Inhibition of Osteoclastogenesis and Neuronal Hyperexcitability.",
+       "anno": 2025,
+       "nota": "animale (topi) e cellule (animali e cellule). Confermati GPR37, IL-10 e inibizione dell'osteoclastogenesi nel cancro osseo. Obiettivo principale è il dolore; i dati sui pazienti sono solo correlazioni plasmatiche. DOI: 10.1002/advs.202417367",
+       "referto": {
+        "stato": "anomalie_da_verificare",
+        "slug": "PMID-39965073"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "41447835",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Artesunate ameliorates leflunomide low-response against bone destruction in rheumatoid arthritis via cGMP-PKG signalling.",
+       "anno": 2026,
+       "nota": "animale (topi CIA) e cellule (animali e cellule). Confermati topi poco responsivi al leflunomide, combinazione con artesunato, vie cGMP-PKG e TRAF6/NFATc1. Studio preclinico, non sull'uomo. DOI: 10.1016/j.phymed.2025.157713",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "fostamatinib",
+     "gruppo": "B",
+     "stato": "Segnale di beneficio (solo marcatore di riassorbimento)",
+     "bersagli_in_comune": [
+      "MTOR",
+      "GSK3B",
+      "SRC"
+     ],
+     "motivo": "Parzialmente: la Syk è implicata nella maturazione degli osteoclasti (revisione); nello studio di fase III il farmaco riduce il marcatore di riassorbimento CTX-I, sia nel siero sia nelle colture di osteoclasti. Nessun dato di densità ossea o fratture trovato.",
+     "evidenza": "Verso: beneficio (solo marcatore di riassorbimento). Tipi di prova: biomarcatori di RCT di fase III; revisione.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "29669391",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Translational Biomarkers and Ex Vivo Models of Joint Tissues as a Tool for Drug Development in Rheumatoid Arthritis.",
+       "anno": 2018,
+       "nota": "biomarcatori di RCT di fase III (OSKIRA-1) e colture ex vivo (umani (siero) e cellule). Confermati calo di CTX-I nel siero e nelle colture di osteoclasti. Il riassunto non riporta effetti su C1M e C3M. DOI: 10.1002/art.40527",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "23994797",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Syk inhibitors.",
+       "anno": 2013,
+       "nota": "revisione (non applicabile (revisione)). Confermato il ruolo della Syk nella maturazione osteoclastica. Il dato riguarda la Syk in generale, non fostamatinib specificamente.",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "chloroquine",
+     "gruppo": "B",
+     "stato": "Effetto incerto o discordante nelle fonti lette",
+     "bersagli_in_comune": [
+      "TNF"
+     ],
+     "motivo": "Contrastante: in vitro la clorochina aumenta la resorbizione in una mutazione dell'osteopetrosi (ADO2), ma in vivo non cambia la densità ossea; la revisione riporta effetti netti eterogenei (possibile inibizione di osteoblasti e di osteoclasti).",
+     "evidenza": "Verso: incerto. Tipi di prova: animale; revisione.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "34464779",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Chloroquine increases osteoclast activity in vitro but does not improve the osteopetrotic bone phenotype of ADO2 mice.",
+       "anno": 2021,
+       "nota": "animale (topi ADO2) e in vitro (animali e cellule). Confermati aumento in vitro e nessun cambio in vivo di DMO, microarchitettura e marcatori. Modello di osteopetrosi, non di osteoporosi. DOI: 10.1016/j.bone.2021.116160",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40243121",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of chloroquine and hydroxychloroquine on bone health (Review).",
+       "anno": 2025,
+       "nota": "revisione (non applicabile (revisione)). Confermati effetti sull'osteoblasta e sull'osteoclasta e risultati eterogenei. È una revisione, non uno studio primario. DOI: 10.3892/mmr.2025.13533",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31720989",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Chloroquine and 3-Methyladenine Attenuates Periodontal Inflammation and Bone Loss in Experimental Periodontitis.",
+       "anno": 2020,
+       "nota": "animale (ratti con periodontite) e cellule (animali e cellule). Confermata la riduzione del riassorbimento osseo alveolare. Nel riassunto l'effetto sugli osteoclasti è solo ipotetico («may attenuate»). Modello di periodontite. DOI: 10.1007/s10753-019-01111-0",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "sulfasalazine",
+     "gruppo": "B",
+     "stato": "Effetto neutro (associazione positiva non confermata)",
+     "bersagli_in_comune": [
+      "PTGS2",
+      "PTGS1",
+      "NFKB1",
+      "PPARG"
+     ],
+     "motivo": "Nessun meccanismo osseo diretto trovato. I dati clinici sono in artrite reumatoide, dove malattia, steroidi e altri farmaci confondono l'effetto.",
+     "evidenza": "Verso: neutro (associazione positiva non confermata). Tipi di prova: trasversale; RCT; RCT di non inferiorità.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "12415584",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bone mineral density in men with rheumatoid arthritis is associated with erosive disease and sulfasalazine treatment but not with sex hormones.",
+       "anno": 2002,
+       "nota": "trasversale (umani (104 uomini con AR)). Confermati DMO più alta in 3 siti su 5 e significatività solo al trocantere in analisi multivariata. Studio trasversale, non randomizzato.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "11709606",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bone turnover, joint damage and bone mineral density in early rheumatoid arthritis treated with combination therapy including high-dose prednisolone.",
+       "anno": 2001,
+       "nota": "RCT (analisi dei dati dello studio) (umani (155 pazienti con AR precoce)). Confermato: variazioni di DMO non diverse tra i gruppi. Il riassunto segnala però marcatori di riassorbimento più bassi nel gruppo combinato. DOI: 10.1093/rheumatology/40.11.1231",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33464392",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Long-term effects on bone mineral density after four years of treatment with two intensive combination strategies, including initially high-dose prednisolone, in early rheumatoid arthritis patients: the COBRA-light trial.",
+       "anno": 2021,
+       "nota": "RCT di non inferiorità (4 anni) (umani (AR precoce)). Confermato calo di DMO simile nei due gruppi a 4 anni. COBRA include sulfasalazina 2 g/die; COBRA-light non la include. DOI: 10.1007/s00198-020-05781-7",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "ketoconazole",
+     "gruppo": "B",
+     "stato": "Segnale di danno all'osso (possibile, non isolato)",
+     "bersagli_in_comune": [],
+     "motivo": "Non dimostrato. Gli autori di uno studio ipotizzano un effetto interferente sul metabolismo osseo; la malattia di Cushing (ipercortisolismo) è il confondente principale e non si può separare dal farmaco.",
+     "evidenza": "Verso: danno (possibile, non isolato). Tipi di prova: retrospettivo; caso clinico.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11804023",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Recovery of bone mineral density after surgical cure, but not by ketoconazole treatment, in Cushing's syndrome.",
+       "anno": 2001,
+       "nota": "retrospettivo (umani (19 pazienti con sindrome di Cushing)). Confermati recupero della DMO dopo chirurgia e nessun cambio con ketoconazolo nonostante cortisolo normalizzato. Campione piccolo; gli autori ipotizzano un effetto diretto del farmaco. DOI: 10.1007/s001980170025",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "36304359",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Multiple Bone Fractures in a Patient With Difficult-to-Treat Cushing's Disease.",
+       "anno": 2022,
+       "nota": "caso clinico (umani (1 paziente)). Confermati fratture multiple, osteoporosi, ketoconazolo più radioterapia e surrenectomia bilaterale. Un solo caso: non dimostra il ruolo del ketoconazolo. DOI: 10.7759/cureus.29401",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "mometasone",
+     "gruppo": "B",
+     "stato": "Segnali discordanti nelle fonti lette: incerto (neutro per inalazione a 1 anno; possibile danno dose-dipendente per la classe)",
+     "bersagli_in_comune": [],
+     "motivo": "Corticosteroidi inalatori: l'assorbimento sistemico può ridurre DMO in funzione della dose, segnalato per la classe e non specificamente per il mometasone. Per via intranasale l'assorbimento è minimo.",
+     "evidenza": "Verso: incerto (neutro per inalazione a 1 anno; possibile danno dose-dipendente per la classe). Tipi di prova: RCT; revisione; revisione narrativa di RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "24565713",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of mometasone, fluticasone, and montelukast on bone mineral density in adults with asthma.",
+       "anno": 2013,
+       "nota": "RCT (fase IV, 1 anno) (umani (adulti con asma)). Confermati nessuna differenza di DMO lombare rispetto al montelukast e nessun calo con calcio e vitamina D. Durata di 1 anno. DOI: 10.1016/j.jaip.2013.07.011",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "15702810",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of inhaled corticosteroids on bone.",
+       "anno": 2005,
+       "nota": "revisione (umani (dato di classe ICS)). Il dato è per gli ICS in generale, non per il mometasone. «Gli studi più grandi» nel riassunto è «alcuni dei più grandi». Confermati tre studi trasversali con più fratture. DOI: 10.1016/S1081-1206(10)61280-X",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31190791",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Long-term use of inhaled glucocorticoids in patients with stable chronic obstructive pulmonary disease and risk of bone fractures: a narrative review of the literature.",
+       "anno": 2019,
+       "nota": "revisione narrativa di RCT (umani (BPCO, dato di classe ICS)). Confermato: nessuna differenza di fratture nei 6 RCT che le riportano. Il dato è di classe; i dati di DMO sono scarsi. DOI: 10.2147/COPD.S190215",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "megestrol-acetate",
+     "gruppo": "B",
+     "stato": "Segnale di danno all'osso",
+     "bersagli_in_comune": [],
+     "motivo": "Plausibile ma non dimostrato: ha attività simil-glucocorticoide e soppressione degli estrogeni, e in alcuni pazienti sopprime il surrene. Le osservazioni cliniche indicano perdita ossea, con dati limitati e non controllati.",
+     "evidenza": "Verso: danno. Tipi di prova: studio prospettico osservazionale; caso clinico; revisione.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11910653",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The role of megestrol acetate as an alternative to conventional hormone replacement therapy.",
+       "anno": 2000,
+       "nota": "studio prospettico osservazionale (umani (71 donne in menopausa, 41 completano)). Confermati calo significativo della DMO spinale a 12 mesi e femorale invariata. Il riassunto conclude che il farmaco «non aumenta la densità ossea».",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "15595341",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Osteoporosis associated with megestrol acetate.",
+       "anno": 2004,
+       "nota": "caso clinico (umani (2 pazienti)). Confermati osteoporosi con fratture vertebrali, soppressione surrenale e recupero dopo sospensione. Il nesso causale è un'ipotesi degli autori. DOI: 10.4065/79.12.1557",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "19412668",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Skeletal sequelae of cancer and cancer treatment.",
+       "anno": 2009,
+       "nota": "revisione (non applicabile (revisione)). Confermato che il megestrolo acetato è tra i farmaci con effetti scheletrici. È una rassegna, senza dati quantitativi nel riassunto. DOI: 10.1007/s11764-009-0083-4",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "omega-3",
+     "gruppo": "B",
+     "stato": "Segnali discordanti nelle fonti lette: neutro (rct); beneficio associativo (studi trasversali)",
+     "bersagli_in_comune": [
+      "PTGS2",
+      "PPARG"
+     ],
+     "motivo": "Ipotesi antinfiammatoria. Gli RCT di integrazione non mostrano beneficio sulla DMO; i dati positivi sono associativi (pesce e livelli plasmatici) e meno coerenti per gli acidi grassi a catena lunga.",
+     "evidenza": "Verso: neutro (RCT); beneficio associativo (studi trasversali). Tipi di prova: RCT; RCT controllato con placebo; trasversale.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38613445",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of vitamin D3, omega-3s, and a simple strength training exercise program on bone health: the DO-HEALTH randomized controlled trial.",
+       "anno": 2024,
+       "nota": "RCT (3 anni, fattoriale 2x2x2) (umani (anziani ≥70 anni)). Confermato: omega-3 1 g/die senza beneficio su LS, FN e TH. Popolazione prevalentemente replete di vitamina D. DOI: 10.1093/jbmr/zjae054",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "34371870",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Marine n-3 Polyunsaturated Fatty Acids and Bone Mineral Density in Kidney Transplant Recipients: A Randomized, Placebo-Controlled Trial.",
+       "anno": 2021,
+       "nota": "RCT controllato con placebo (olio d'oliva) (umani (trapiantati renali, n=132)). Confermato nessun effetto su DMO con 2,6 g/die per 44 settimane. L'avambraccio non è nominato: è coperto dalla formula «altri siti scheletrici». DOI: 10.3390/nu13072361",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26776249",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Plasma n-3 Polyunsaturated Fatty Acids and Bone Mineral Density in Renal Transplant Recipients.",
+       "anno": 2016,
+       "nota": "trasversale (701 trapiantati renali) (umani). Confermata associazione positiva tra n-3 plasmatici e DMO di anca e colonna. È uno studio trasversale: non dimostra causa ed effetto. DOI: 10.1053/j.jrn.2015.11.007",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": []
+    },
+    {
+     "farmaco_id": "ibandronic-acid",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "GGPS1",
+      "FDPS"
+     ],
+     "motivo": "Nell'abstract non c'è un meccanismo molecolare esplicito. Gli esiti riportati sono riduzione del rischio di fratture vertebrali, aumento della BMD e normalizzazione del turnover osseo (in MOBILE, riduzione del C-telopeptide, marcatore di riassorbimento). FDPS: non compare. ESR1/ESR2: non compare.",
+     "evidenza": "Verso: beneficio. Tipi di prova: RCT, doppio cieco, controllato con placebo; RCT, doppio cieco, fase III, non inferiorità.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "15231010",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of oral ibandronate administered daily or intermittently on fracture risk in postmenopausal osteoporosis.",
+       "anno": 2004,
+       "nota": "RCT, doppio cieco, controllato con placebo (studio BONE) (umani: 2946 donne in postmenopausa con osteoporosi e 1-4 fratture vertebrali preesistenti). Dopo 3 anni riduzione delle fratture vertebrali morfometriche: -62% con 2,5 mg/die, -50% con dosaggio intermittente. Nelle fratture non vertebrali la differenza non è significativa nella popolazione generale; riduzione nel sottogruppo ad alto rischio (post hoc). DOI: 10.1359/JBMR.040325",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "16007327",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Monthly oral ibandronate therapy in postmenopausal osteoporosis: 1-year results from the MOBILE study.",
+       "anno": 2005,
+       "nota": "RCT, doppio cieco, fase III, non inferiorità (umani: 1609 donne in postmenopausa con osteoporosi). Esito a 1 anno su BMD e marcatori di riassorbimento; l'abstract non riporta esiti di frattura (il dato di frattura citato è quello del regime giornaliero, 52% a 3 anni, come riferimento). DOI: 10.1359/JBMR.050313",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "risedronic-acid",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "FDPS"
+     ],
+     "motivo": "Nell'abstract non viene descritto un meccanismo. È definito «potente bisfosfonato». Esito: riduzione delle fratture vertebrali e non vertebrali, aumento della BMD. FDPS: non compare. ESR1/ESR2: non compare.",
+     "evidenza": "Verso: beneficio. Tipi di prova: RCT, doppio cieco, controllato con placebo.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10527181",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of risedronate treatment on vertebral and nonvertebral fractures in women with postmenopausal osteoporosis: a randomized controlled trial. Vertebral Efficacy With Risedronate Therapy (VERT) Study Group.",
+       "anno": 1999,
+       "nota": "RCT, doppio cieco, controllato con placebo (studio VERT) (umani: 2458 donne in postmenopausa con almeno una frattura vertebrale al basale). Dopo 3 anni il risedronato 5 mg/die riduce le nuove fratture vertebrali del 41% versus placebo (dato dal testo dell'abstract). Il braccio da 2,5 mg è stato interrotto dopo 1 anno. DOI: 10.1001/jama.282.14.1344",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "pamidronic-acid",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "FDPS",
+      "GGPS1"
+     ],
+     "motivo": "Nell'abstract non viene descritto un meccanismo. Gli esiti sono aumento della BMD (colonna lombare +7,0% in 2 anni, testo dell'abstract). Non sono riportate fratture nell'abstract. FDPS: non compare. ESR1/ESR2: non compare.",
+     "evidenza": "Verso: beneficio. Tipi di prova: RCT, doppio cieco, controllato con placebo; RCT, doppio cieco, multicentrico.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "7989461",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Continuous therapy with pamidronate, a potent bisphosphonate, in postmenopausal osteoporosis.",
+       "anno": 1994,
+       "nota": "RCT, doppio cieco, controllato con placebo (umani: 48 donne in postmenopausa con osteoporosi). Studio piccolo, 2 anni, pamidronato 150 mg/die: aumento della BMD di colonna, femore e trocantere. L'abstract non riporta fratture: l'efficacia antifratturativa non è dimostrata da questo studio. DOI: 10.1210/jcem.79.6.7989461",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "20229199",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Efficacy of low doses of pamidronate in osteopenic patients administered in the early post-renal transplant.",
+       "anno": 2011,
+       "nota": "RCT, doppio cieco, multicentrico (umani: 39 riceventi di trapianto renale con osteopenia (non osteoporosi postmenopausale primaria)). Pamidronato 2 infusioni da 30 mg versus placebo: riduzione della perdita di BMD spinale. Popolazione diversa (osteopenia post-trapianto); non è un dato su osteoporosi primaria né su fratture. DOI: 10.1007/s00198-010-1197-2",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "clodronic-acid",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [],
+     "motivo": "Nell'abstract del primo studio non viene descritto un meccanismo: l'esito è riduzione delle fratture vertebrali e aumento della BMD di colonna. Nel secondo studio (confronto con zoledronato) i marcatori mostrano un aumento della sclerostina (SOST) con il clodronato dopo 12 mesi, insieme a riduzione di P1NP e CTX. FDPS: non compare. ESR1/ESR2: non compare.",
+     "evidenza": "Verso: beneficio. Tipi di prova: RCT, doppio cieco, controllato con placebo; RCT.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "15068495",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Clodronate reduces vertebral fracture risk in women with postmenopausal or secondary osteoporosis: results of a double-blind, placebo-controlled 3-year study.",
+       "anno": 2004,
+       "nota": "RCT, doppio cieco, controllato con placebo (umani: 593 donne con osteoporosi postmenopausale o secondaria). Clodronato 800 mg/die per 3 anni: fratture vertebrali ridotte del 46% (RR 0,54) versus placebo. Nell'abstract non ci sono dati sulle fratture non vertebrali (21 vs 14 casi, descritti come osteoporotici, non analizzati nel dettaglio). DOI: 10.1359/JBMR.040116",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "25003812",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Distinct effect of zoledronate and clodronate on circulating levels of DKK1 and sclerostin in women with postmenopausal osteoporosis.",
+       "anno": 2014,
+       "nota": "RCT (due studi multicentrici placebo-controllati, 74 donne) (umani: donne con osteoporosi postmenopausale). Studio sui marcatori (non sulle fratture). Con clodronato, aumento tardivo di SOST a 12 mesi e DKK1 stabile; è un risultato sul marcatore, non una prova di danno osseo. DOI: 10.1016/j.bone.2014.06.037",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "raloxifene",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "ESR1",
+      "ESR2"
+     ],
+     "motivo": "Nell'abstract viene descritto come modulatore selettivo del recettore degli estrogeni (SERM) che previene la perdita ossea (studio MORE). Il recettore non viene indicato come ESR1 o ESR2. FDPS: non compare. Nella meta-analisi (ACP 2023) raloxifene e bazedoxifene riducono le fratture vertebrali radiografiche ma non quelle cliniche.",
+     "evidenza": "Verso: beneficio. Tipi di prova: RCT, multicentrico, randomizzato, cieco, controllato con placebo; meta-analisi in rete.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "10517716",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Reduction of vertebral fracture risk in postmenopausal women with osteoporosis treated with raloxifene: results from a 3-year randomized clinical trial. Multiple Outcomes of Raloxifene Evaluation (MORE) Investigators.",
+       "anno": 1999,
+       "nota": "RCT, multicentrico, randomizzato, cieco, controllato con placebo (studio MORE) (umani: 7705 donne in postmenopausa con osteoporosi (25 Paesi)). Riduzione del rischio di fratture vertebrali per 3 anni. L'abstract consultato riporta l'esito vertebrale; l'esito sulle fratture non vertebrali è descritto nell'abstract ma non riletto integralmente qui. DOI: 10.1001/jama.282.7.637",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "36592455",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effectiveness and Safety of Treatments to Prevent Fractures in People With Low Bone Mass or Primary Osteoporosis: A Living Systematic Review and Network Meta-analysis for the American College of Physicians.",
+       "anno": 2023,
+       "nota": "meta-analisi in rete (34 RCT e 36 studi osservazionali) (umani: adulti con bassa massa ossea o osteoporosi primaria). Raloxifene e bazedoxifene per 36 mesi o più riducono le fratture vertebrali radiografiche ma non le cliniche (evidenza di bassa-moderata certezza). Dato di sintesi, non riferito al solo raloxifene. DOI: 10.7326/M22-0684",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "bazedoxifene",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "ESR1",
+      "ESR2"
+     ],
+     "motivo": "Nell'abstract viene descritto come modulatore selettivo del recettore degli estrogeni (SERM) con effetti favorevoli sull'osso. Il recettore non viene indicato come ESR1 o ESR2. Esiti: aumento della BMD e riduzione dei marcatori di turnover. FDPS: non compare.",
+     "evidenza": "Verso: beneficio. Tipi di prova: RCT, fase III, doppio cieco, controllato con placebo e con cofronto attivo; RCT, estensione di 2 anni dello studio di fase III.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "18665787",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Efficacy of bazedoxifene in reducing new vertebral fracture risk in postmenopausal women with osteoporosis: results from a 3-year, randomized, placebo-, and active-controlled clinical trial.",
+       "anno": 2008,
+       "nota": "RCT, fase III, doppio cieco, controllato con placebo e con cofronto attivo (raloxifene) (umani: 6847 donne in postmenopausa con osteoporosi (intention to treat)). Riduzione del rischio di nuove fratture vertebrali di circa il 37-42% (bazedoxifene 20 e 40 mg) versus placebo a 36 mesi. Le fratture non vertebrali non sono il primo endpoint. DOI: 10.1359/jbmr.080710",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "21779819",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Sustained efficacy and safety of bazedoxifene in preventing fractures in postmenopausal women with osteoporosis: results of a 5-year, randomized, placebo-controlled study.",
+       "anno": 2012,
+       "nota": "RCT, estensione di 2 anni dello studio di fase III (5 anni totali) (umani: 4216 donne in postmenopausa con osteoporosi). Efficacia sostenuta sulle fratture vertebrali a 5 anni. Riduzione delle fratture non vertebrali solo nelle donne a rischio più alto (dato dall'abstract). DOI: 10.1007/s00198-011-1691-1",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "menatetrenone",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [],
+     "motivo": "Nell'abstract la vitamina K è descritta come cofattore per la sintesi di proteine ossee che regolano il metabolismo osseo (carbossilazione dell'osteocalcina). Nel secondo studio MK-4 riduce l'osteocalcina non carbossilata (ucOC). Non compare FDPS né ESR1/ESR2.",
+     "evidenza": "Verso: incerto. Tipi di prova: RCT, randomizzato, controllato con placebo, 3 anni; studio di coorte prospettico, aperto, 9 settimane.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "17287908",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Vitamin K2 supplementation improves hip bone geometry and bone strength indices in postmenopausal women.",
+       "anno": 2007,
+       "nota": "RCT, randomizzato, controllato con placebo, 3 anni (umani: 325 donne in postmenopausa). MK-4 45 mg/die: aumento di BMC e della larghezza del collo femorale versus placebo, nessun effetto sulla DXA-BMD. Mantenuta la forza ossea dell'anca, che nel placebo scende. Non ci sono dati di frattura nell'abstract. DOI: 10.1007/s00198-007-0337-9",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "30816822",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Maximal dose-response of vitamin-K2 (menaquinone-4) on undercarboxylated osteocalcin in women with osteoporosis.",
+       "anno": 2020,
+       "nota": "studio di coorte prospettico, aperto, 9 settimane (dosi crescenti) (umani: 29 donne in postmenopausa con fratture vertebrali o d'anca). Dato su marcatore (ucOC), non su BMD né fratture. Riduzione dose-dipendente fino a 5 mg/die; nessun vantaggio aggiuntivo con 45 mg/die. Studio senza gruppo di controllo. DOI: 10.1024/0300-9831/a000554",
+       "referto": null
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "alendronic-acid",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "FDPS",
+      "ATP6V1A"
+     ],
+     "motivo": "Bisfosfonato azotato: riduce il riassorbimento osseo e le fratture nell'osteoporosi (fonti della scheda Galenic, riletta su PubMed). I bersagli in comune sono quelli del PDF; il collegamento specifico con i bersagli non è stato riletto in una fonte a parte.",
+     "evidenza": "RCT sull'uomo e linee guida (vedi fonti).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "8950879",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Randomised trial of effect of alendronate on risk of fracture in women with existing vertebral fractures. Fracture Intervention Trial Research Group.",
+       "anno": 1996,
+       "nota": "RCT; umani, donne in postmenopausa con fratture vertebrali pregresse, n=2027. Alendronato riduce le fratture vertebrali morfometriche (RR 0,53) e cliniche vertebrali (HR 0,45). Verso: beneficio. Nessuna nota di correzione.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-8950879"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "30907953",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline.",
+       "anno": 2019,
+       "nota": "Linea guida di pratica clinica; umani, donne in postmenopausa. Le linee guida dicono che più terapie farmacologiche riducono le fratture e che nutrizione, stile di vita e prevenzione cadute accompagnano sempre la terapia. Nessuna nota.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-30907953"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    },
+    {
+     "farmaco_id": "zolendronic-acid",
+     "gruppo": "A",
+     "stato": "Già in indicazione nel PDF per osteoporosi/ossa: non è un riposizionamento",
+     "bersagli_in_comune": [
+      "FDPS",
+      "GGPS1"
+     ],
+     "motivo": "Bisfosfonato azotato: riduce il riassorbimento osseo e le fratture nell'osteoporosi (fonti della scheda Galenic, riletta su PubMed). I bersagli in comune sono quelli del PDF; il collegamento specifico con i bersagli non è stato riletto in una fonte a parte.",
+     "evidenza": "RCT sull'uomo e linee guida (vedi fonti).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "17476007",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Once-yearly zoledronic acid for treatment of postmenopausal osteoporosis.",
+       "anno": 2007,
+       "nota": "RCT (HORIZON-PFT); umani, donne in postmenopausa con osteoporosi, n=7765. Acido zoledronico annuale riduce le fratture vertebrali (RR 0,30) e di femore (HR 0,59). Verso: beneficio, con danno segnalato: fibrillazione atriale seria più frequente (50 vs 20). Nessuna nota di correzione.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-17476007"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "30907953",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Pharmacological Management of Osteoporosis in Postmenopausal Women: An Endocrine Society Clinical Practice Guideline.",
+       "anno": 2019,
+       "nota": "Linea guida di pratica clinica; umani, donne in postmenopausa. Le linee guida dicono che più terapie farmacologiche riducono le fratture e che nutrizione, stile di vita e prevenzione cadute accompagnano sempre la terapia. Nessuna nota.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-30907953"
+       }
+      }
+     ],
+     "pagine_revisionate": [
+      {
+       "piattaforma": "GalenicPlatform",
+       "titolo": "Scheda «osteoporosi» (data/patologie/osteoporosi.json): indirizzo del sito da definire, per ora il repository",
+       "url": "https://github.com/rupi7800-blip/GalenicPlatform"
+      }
+     ]
+    }
+   ],
+   "non_collegati": [
+    {
+     "farmaco_id": "acetaminophen",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "amiodarone",
+     "motivo": "Bersaglio in comune (ADRB1, PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "aripiprazole",
+     "motivo": "Bersaglio in comune (ADRB1, ADRB2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "atenolol",
+     "motivo": "Bersaglio in comune (ADRB1, ADRB2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "bezafibrate",
+     "motivo": "Bersaglio in comune (PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "cabergoline",
+     "motivo": "Bersaglio in comune (ADRB1, ADRB2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "candesartan",
+     "motivo": "Bersaglio in comune (AGTR1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "cannabidiol",
+     "motivo": "Bersaglio in comune (PPARG, PTGS1, PTGS2, HMGCR) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "carvedilol",
+     "motivo": "Bersaglio in comune (ADRB1, ADRB2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "clofazimine",
+     "motivo": "Bersaglio in comune (PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "danazol",
+     "motivo": "Bersaglio in comune (ESR1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "diclofenac",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "diflunisal",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "donepezil",
+     "motivo": "Bersaglio in comune (IL1B) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "dronedarone",
+     "motivo": "Bersaglio in comune (ADRB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "etodolac",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "etoricoxib",
+     "motivo": "Bersaglio in comune (PTGS2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "flurbiprofen",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "fluvastatin",
+     "motivo": "Bersaglio in comune (HMGCR) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "glipizide",
+     "motivo": "Bersaglio in comune (PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "indomethacin",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1, PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "irbesartan",
+     "motivo": "Bersaglio in comune (AGTR1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "ketoprofen",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "ketorolac",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "lamotrigine",
+     "motivo": "Bersaglio in comune (ADRB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "levonorgestrel",
+     "motivo": "Bersaglio in comune (ESR1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "loxoprofen",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "meclofenamate",
+     "motivo": "Bersaglio in comune (PTGS1, PTGS2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "mefenamic-acid",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "meloxicam",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "mesalazine",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1, PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "minoxidil",
+     "motivo": "Bersaglio in comune (PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "naproxen",
+     "motivo": "Bersaglio in comune (PTGS1, PTGS2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "nimesulide",
+     "motivo": "Bersaglio in comune (PTGS2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "olanzapine",
+     "motivo": "Bersaglio in comune (ADRB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "olmesartan",
+     "motivo": "Bersaglio in comune (AGTR1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "olsalazine",
+     "motivo": "Bersaglio in comune (PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "parecoxib",
+     "motivo": "Bersaglio in comune (PTGS2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "paroxetine",
+     "motivo": "Bersaglio in comune (ADRB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "phenoxybenzamine",
+     "motivo": "Bersaglio in comune (ADRB2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "pirfenidone",
+     "motivo": "Bersaglio in comune (TGFB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "piroxicam",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "pitavastatin",
+     "motivo": "Bersaglio in comune (HMGCR) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "propafenone",
+     "motivo": "Bersaglio in comune (ADRB1, ADRB2) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "ranolazine",
+     "motivo": "Bersaglio in comune (ADRB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "repaglinide",
+     "motivo": "Bersaglio in comune (PPARG) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "siltuximab",
+     "motivo": "Bersaglio in comune (IL6) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "sulindac",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "timolol",
+     "motivo": "Bersaglio in comune (ADRB2, ADRB1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    },
+    {
+     "farmaco_id": "tolfenamic-acid",
+     "motivo": "Bersaglio in comune (PTGS2, PTGS1) ma NON cercato su PubMed in questo giro: nessuna valutazione, non è un risultato negativo."
+    }
+   ],
+   "fuori_lista": [
+    {
+     "nome": "Denosumab (anti-RANKL)",
+     "motivo": "Non è nel PDF (nessun bersaglio RANKL/RANK/OPG nella lista), quindi non può essere abbinato. È il blocco diretto di RANKL.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19671655",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Denosumab for prevention of fractures in postmenopausal women with osteoporosis.",
+       "anno": 2009,
+       "nota": "RCT multicentrico (FREEDOM); umani, donne in postmenopausa con osteoporosi, n=7868. Denosumab riduce fratture vertebrali (RR 0,32), di femore (HR 0,60) e non vertebrali (HR 0,80). Verso: beneficio. Correzione pubblicata: N Engl J Med 2009;361(19):1914 (contenuto non riletto). Nessuna ritrattazione.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Romosozumab (anti-sclerostina)",
+     "motivo": "Non è nel PDF (nessun bersaglio SOST/sclerostina nella lista).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "27641143",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Romosozumab Treatment in Postmenopausal Women with Osteoporosis.",
+       "anno": 2016,
+       "nota": "RCT multicentrico (FRAME); umani, donne in postmenopausa con osteoporosi, n=7180. Romosozumab riduce le fratture vertebrali a 12 mesi (73%) e quelle cliniche (36%). Verso: beneficio. Nessuna nota di correzione o ritrattazione.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "28755782",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Romosozumab (sclerostin monoclonal antibody) versus teriparatide in postmenopausal women with osteoporosis transitioning from oral bisphosphonate therapy: a randomised, open-label, phase 3 trial.",
+       "anno": 2017,
+       "nota": "RCT open-label fase 3 (STRUCTURE); umani, donne in postmenopausa in passaggio da bisfosfonati, n=432. Esito primario: BMD dell'anca a 12 mesi, non fratture. Romosozumab dà guadagni di BMD d'anca non osservati con teriparatide. Verso: beneficio sulla BMD. Nessuna nota.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-28755782"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Teriparatide (PTH 1-34, anabolico)",
+     "motivo": "Non è nel PDF (nessun bersaglio PTH/PTH1R nella lista).",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "11346808",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of parathyroid hormone (1-34) on fractures and bone mineral density in postmenopausal women with osteoporosis.",
+       "anno": 2001,
+       "nota": "RCT multicentrico; umani, donne in postmenopausa con fratture vertebrali pregresse, n=1637. PTH 1-34 riduce le fratture vertebrali e non vertebrali e aumenta la BMD. Verso: beneficio. Nessuna nota di correzione o ritrattazione.",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Ranelato di stronzio",
+     "motivo": "Non è nel PDF. Le due fonti sono rassegne narrative.",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "25020233",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Cardiac concerns associated with strontium ranelate.",
+       "anno": 2014,
+       "nota": "Revisione narrativa con dati EMA; umani. Lo stronzio ranelato riduce le fratture, ma nelle RCT aumenta l'infarto (1,7% vs 1,1%; OR 1,6). Verso: beneficio anti-frattura con danno cardiovascolare (rischio mitigato escludendo i pazienti con controindicazioni). Nessuna nota.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33565045",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Cardiovascular safety of calcium, magnesium and strontium: what does the evidence say?",
+       "anno": 2021,
+       "nota": "Revisione narrativa; umani. Lo stronzio ranelato ha efficacia antifrattura, ma aumenta il rischio tromboembolico. Il segnale sull'infarto non è confermato dalle analisi più ampie. Calcio: utile con vitamina D. Magnesio: poche prove. Verso: incerto. Nessuna nota.",
+       "referto": null
+      }
+     ]
+    }
+   ],
+   "naturali": [
+    {
+     "nome": "Calcio e vitamina D",
+     "livello_galenic": "B",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42161415",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Calcium, vitamin D, or combined supplementation to prevent fractures and falls: systematic review and meta-analysis.",
+       "anno": 2026,
+       "nota": "meta-analisi di 69 RCT (umani adulti (≥18 anni)). Effetto nullo o trascurabile confermato. Nota: la combinazione ha RR 0,91 (IC 0,84–0,99), statisticamente significativo ma giudicato di scarsa rilevanza clinica. DOI: 10.1136/bmj-2025-088050",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "26510847",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Calcium plus vitamin D supplementation and risk of fractures: an updated meta-analysis from the National Osteoporosis Foundation.",
+       "anno": 2016,
+       "nota": "meta-analisi (include analisi di sottogruppo del WHI) (umani). Cifre −15% fratture totali e −30% d'anca riportate. AVVISO: PubMed segnala una correzione, PMID 27401092 (Erratum and additional analyses, Osteoporos Int 2016;27(8):2643-2646, DOI 10.1007/s00198-016-3699-z): non riletta nel contenuto, solo dal titolo e dai metadati.",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "29279934",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Association Between Calcium or Vitamin D Supplementation and Fracture Incidence in Community-Dwelling Older Adults: A Systematic Review and Meta-analysis.",
+       "anno": 2017,
+       "nota": "revisione sistematica e meta-analisi di 33 RCT (umani anziani in comunità (51.145 partecipanti)). Nessuna associazione significativa con la frattura d'anca per calcio (RR 1,53; IC 0,97–2,42), vitamina D (RR 1,21) o combinazione (RR 1,09). Ok alla frase. DOI: 10.1001/jama.2017.19344",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "31860103",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Vitamin D and Calcium for the Prevention of Fracture: A Systematic Review and Meta-analysis.",
+       "anno": 2019,
+       "nota": "meta-analisi di 11 studi osservazionali, 11 RCT (sola vitamina D) e 6 RCT (combinazione) (umani). Vitamina D sola: nessuna riduzione (RR 1,06). Combinazione: frattura totale RR 0,94 (IC 0,89–0,99), frattura d'anca RR 0,84 (IC 0,72–0,97), come riportato nella scheda. DOI: 10.1001/jamanetworkopen.2019.17789",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "38997531",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Vitamin D Supplementation and the Incidence of Fractures in the Elderly Healthy Population: A Meta-analysis of Randomized Controlled Trials.",
+       "anno": 2024,
+       "nota": "meta-analisi di 7 RCT (umani ≥60 anni (71.899 partecipanti)). Donne: aumento del rischio di frattura d'anca (RR 1,34; IC 1,06–1,70). Gli autori sconsigliano dosi intermittenti alte senza calcio. Frattura totale non significativa. DOI: 10.1007/s11606-024-08933-1",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33237064",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of combined calcium and vitamin D supplementation on osteoporosis in postmenopausal women: a systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2020,
+       "nota": "revisione sistematica e meta-analisi di RCT (umani, donne in postmenopausa). La scheda non cita questo studio in una frase specifica. L'abstract riporta aumento della DMO e riduzione significativa della frattura d'anca (RR 0,864; IC 0,763–0,979), non segnalata nella scheda. Effetto sul collo femorale solo con vitamina D ≤400 UI/die. DOI: 10.1039/d0fo00787k",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Esercizio fisico di carico e di resistenza",
+     "livello_galenic": "B",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36749350",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Exercise training and bone mineral density in postmenopausal women: an updated systematic review and meta-analysis of intervention studies with emphasis on potential moderators.",
+       "anno": 2023,
+       "nota": "revisione sistematica e meta-analisi di studi di intervento controllati (≥6 mesi), 80 studi (umani, donne in postmenopausa (5.581 partecipanti)). Confermati SMD 0,29 (LS), 0,27 (FN), 0,41 (TH) e nessuna differenza per osteopenia/osteoporosi o supervisione. Manca la frase «tutti i tipi aumentano la DMO»: è dello studio 32785775, non di questo. DOI: 10.1007/s00198-023-06682-1",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32785775",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of Different Types of Exercise on Bone Mineral Density in Postmenopausal Women: A Systematic Review and Meta-analysis.",
+       "anno": 2020,
+       "nota": "sottoanalisi di meta-analisi di trial di esercizio (PRISMA) (umani, donne in postmenopausa). Tutti i tipi (carico, resistenza, misti) hanno effetto significativo sulla DMO a LS, FN e TH. La scheda attribuisce questa frase alla meta-analisi 2023 (36749350): correggere l'attribuzione. DOI: 10.1007/s00223-020-00744-w",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "41470812",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of Combined Exercise and Calcium/Vitamin D Supplementation on Bone Mineral Density in Postmenopausal Women: A Systematic Review and Meta-Analysis.",
+       "anno": 2025,
+       "nota": "revisione sistematica e meta-analisi di 13 RCT (umani, donne in postmenopausa). Confermati: esercizio + calcio/vit D supera calcio/vit D da soli a LS (SMD 0,31) e FN (SMD 0,47). Vibrazione e attività mente-corpo migliori; interventi più brevi con guadagni maggiori. DOI: 10.3390/nu17243866",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "21823052",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Physical training increases osteoprotegerin in postmenopausal women.",
+       "anno": 2012,
+       "nota": "RCT (randomizzato, controllo sedentario, 1 anno) (umani: donne in postmenopausa (112 randomizzate, 92 completate)). OPG +7,55 pg/mL rispetto ai controlli (p=0,007). RANKL e sclerostina non significativi; CTX e BALP in calo non significativo. Campione piccolo. DOI: 10.1007/s00774-011-0304-6",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39787500",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Alternating Aerobics with Resistance Exercise Improves Bone Density and Circulating Irisin Levels in Postmenopausal Women.",
+       "anno": 2025,
+       "nota": "intervento prospettico prima-dopo (24 settimane; gruppo di controllo non descritto nell'abstract) (umani: 29 donne in postmenopausa). OPG (p=0,041) e RANKL (p<0,001) sierici diminuiti, con aumento della densità ossea degli arti. Senza controllo nell'abstract: non si può attribuire con certezza all'esercizio. DOI: 10.1249/MSS.0000000000003627",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "30582576",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effect of Resistance Exercise on Serum Osteoprotegerin Levels and Insulin Resistance in Middle-Aged Women with Metabolic Syndrome.",
+       "anno": 2018,
+       "nota": "studio non randomizzato con gruppo di controllo (12 con sindrome metabolica, 12 controlli) (umani: donne di mezza età, 24 in totale). Dopo 8 settimane OPG sierica più alta nel gruppo con sindrome metabolica rispetto ai controlli. L'abstract non riporta il confronto con il basale. DOI: 10.12659/MSM.911548",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Vitamina K2 (menachinone)",
+     "livello_galenic": "B",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "36033779",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Efficacy of vitamin K2 in the prevention and treatment of postmenopausal osteoporosis: A systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2022,
+       "nota": "Meta-analisi di RCT; umani, donne in postmenopausa, 16 RCT, n=6425. Sostenuto per la BMD lombare. Sulle fratture, la metanalisi complessiva non è significativa (RR 0,96; P=0,65). Diventa significativa (RR 0,43) solo escludendo uno studio eterogeneo. Verso: beneficio incerto. Nessuna nota.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-36033779"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "35711002",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Efficacy and safety of vitamin K2 for postmenopausal women with osteoporosis at a long-term follow-up: meta-analysis and systematic review.",
+       "anno": 2022,
+       "nota": "meta-analisi di 9 RCT (umani, donne in postmenopausa (6.853 partecipanti)). Confermati DMO lombare (WMD 2,17) e reazioni avverse più frequenti (RR 1,33). Nell'abstract il CI dell'osteocalcina non carbossilata (WMD −0,96; IC −0,70 a 0,21) è incoerente: verificare nel testo prima di usarlo. DOI: 10.1007/s00774-022-01342-6",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "25516361",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Does vitamin K2 play a role in the prevention and treatment of osteoporosis for postmenopausal women: a meta-analysis of randomized controlled trials.",
+       "anno": 2015,
+       "nota": "meta-analisi di 19 RCT (umani, donne in postmenopausa (6.759 partecipanti)). Miglioramento significativo della DMO vertebrale nel sottogruppo con osteoporosi, non della DMO lombare in senso stretto. Sulle fratture: RR 0,63 con p=0,08, non significativo (7 studi). DOI: 10.1007/s00198-014-2989-6",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40949733",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of dietary supplements on bone turnover markers in women after menopause: a network meta-analysis.",
+       "anno": 2025,
+       "nota": "network meta-analisi di 43 RCT (umani, donne in postmenopausa (5.184)). La scheda non cita questo studio in una frase specifica. L'abstract tratta marcatori: la vitamina K ha il maggiore aumento di BAP (SUCRA 95,5%); la vitamina D con la K alza P1NP e OC. Non riporta osteocalcina non carbossilata né DMO. DOI: 10.7717/peerj.19882",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Isoflavoni (genisteina) e ipriflavone",
+     "livello_galenic": "B",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32524173",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of isoflavone interventions on bone mineral density in postmenopausal women: a systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2020,
+       "nota": "revisione sistematica e meta-analisi di 63 RCT (umani, donne in postmenopausa (6.427)). Confermati i guadagni di DMO (LS +21,34; FN +28,88; radio distale +19,27 mg/cm²). L'abstract attribuisce gli effetti a genisteina 54 mg/die e ipriflavone 600 mg/die: la scheda dice che la dose di ipriflavone non è riportata. DOI: 10.1007/s00198-020-05476-z",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37875614",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Isoflavone intervention and its impact on bone mineral density in postmenopausal women: a systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2024,
+       "nota": "revisione sistematica e meta-analisi di 63 RCT (umani, donne in postmenopausa). Confermati: effetto con durata ≥12 mesi e genisteina ≥50 mg/die. Il numero di partecipanti non coincide: l'abstract riporta 4.754 (isoflavoni) + 4.272 (placebo) = 9.026, non 8.026 come nella scheda. DOI: 10.1007/s00198-023-06944-y",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "20673147",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Soy isoflavones and bone mineral density in perimenopausal and postmenopausal Western women: a systematic review and meta-analysis of randomized controlled trials.",
+       "anno": 2010,
+       "nota": "revisione sistematica e meta-analisi di 17 studi randomizzati (umani, donne peri- e postmenopausali occidentali). Confermato: escluso lo studio sulla genisteina, le miscele di isoflavoni non mostrano effetto sulla DMO (0,73; IC −2,79 a 4,25). Risultati incoerenti tra distretti ossei. DOI: 10.1089/jwh.2010.2021",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Equolo con resveratrolo (soia fermentata)",
+     "livello_galenic": "B",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "37569440",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Equol and Resveratrol Improve Bone Turnover Biomarkers in Postmenopausal Women: A Clinical Trial.",
+       "anno": 2023,
+       "nota": "RCT, 12 mesi, con placebo (umani, 60 donne in postmenopausa sane). Confermati: DPD, osteocalcina e BAP migliorano rispetto al placebo; TRACP-5b non cambia (p=0,051). Piccole differenze: osteocalcina p=0,0001 (non <0,0001); l'abstract riporta anche un aumento della DMO corpo intero (p=0,02). DOI: 10.3390/ijms241512063",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "32564438",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Regular Supplementation With Resveratrol Improves Bone Mineral Density in Postmenopausal Women: A Randomized, Placebo-Controlled Trial.",
+       "anno": 2020,
+       "nota": "RCT crossover (RESHAW), placebo; umani, donne in postmenopausa, 24 mesi. Resveratrolo 75 mg due volte al giorno: effetto piccolo (+0,016 g/cm² alla colonna lombare a 12 mesi). Verso: beneficio incerto (dato su BMD, non su fratture). Nessuna nota.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-32564438"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Probiotici e simbiotici",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "41457232",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Probiotic and synbiotic supplements for osteoporosis: a meta-analysis of randomized trials.",
+       "anno": 2025,
+       "nota": "Meta-analisi di RCT; umani, 10 studi. Effetto positivo solo su PTH e BMD lombare. Nessun effetto significativo su BMD d'anca, CTX, osteocalcina, ALP, osteoprotegerina. Verso: incerto. Nessuna nota.",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-41457232"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Formule di medicina tradizionale cinese (non specifiche)",
+     "livello_galenic": "B",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42675712",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Evidence mapping and meta-analysis of traditional Chinese medicine for postmenopausal osteoporosis.",
+       "anno": 2026,
+       "nota": "mappa delle evidenze e meta-analisi (319 studi, di cui 99 RCT) (umani, donne in postmenopausa). Confermati RR 1,22, SMD DMO LS 0,74 e FN 0,60, alta eterogeneità (I² 89–90% sulla DMO) e qualità moderata. La composizione delle formule non è verificata nell'abstract. DOI: 10.1097/MD.0000000000050311",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Naringina (da Rhizoma Drynariae)",
+     "livello_galenic": "C",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "38799625",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Rhizoma Drynariae-derived nanovesicles reverse osteoporosis by potentiating osteogenic differentiation of human bone marrow mesenchymal stem cells via targeting ERα signaling.",
+       "anno": 2024,
+       "nota": "preclinico: cellule (hBMSC umane) e topo ovariectomizzato (cellule umane e topi). Confermato: la naringina è il componente attivo che agisce su ERα, con BMP2 e RUNX2 aumentati. Solo dato preclinico, senza dati clinici. DOI: 10.1016/j.apsb.2024.02.005",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-38799625"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Estratti di Eucommia, Cuscuta e Drynaria",
+     "livello_galenic": "C",
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35185535",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Eucommia, Cuscuta, and Drynaria Extracts Ameliorate Glucocorticoid-Induced Osteoporosis by Inhibiting Osteoclastogenesis Through PI3K/Akt Pathway.",
+       "anno": 2021,
+       "nota": "preclinico: ratto con osteoporosi da glucocorticoidi, più prove in vitro (animali (ratti) e cellule). Confermati RANKL e CTX giù, OPG su, Wnt1 e Runx2 su, via PI3K/Akt. Anno: la scheda indica 2022, PubMed riporta 2021. Solo dato preclinico. DOI: 10.3389/fphar.2021.772944",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Lattoferrina",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "19172341",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Milk ribonuclease-enriched lactoferrin induces positive effects on bone turnover markers in postmenopausal women.",
+       "anno": 2009,
+       "nota": "RCT (randomizzato, placebo, 6 mesi) (umani: 38 donne in postmenopausa). Dpd -14% (placebo +19%), NTx al 24% del basale (placebo 41%), BAP e osteocalcina in aumento. Preparato lattoferrina+ribonucleasi, non lattoferrina pura. Nessun OPG e nessuna BMD nell'abstract. DOI: 10.1007/s00198-009-0839-8",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "22902986",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Bovine lactoferrin improves bone mass and microstructure in ovariectomized rats via OPG/RANKL/RANK pathway.",
+       "anno": 2012,
+       "nota": "animale (ratti Sprague-Dawley ovariectomizzati, 6 mesi) (ratti femmina). Alle dosi 1000-2000 mg/kg/die aumento della BMD; OPG mRNA su, RANKL mRNA giù, rapporto ridotto. Dati su mRNA nel femore, non su proteina sierica. Solo animale. DOI: 10.1038/aps.2012.83",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Estratto di foglia di olivo (oleuropeina)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "39599665",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Olive Leaf Extract Supplementation Improves Postmenopausal Symptoms: A Randomized, Double-Blind, Placebo-Controlled Parallel Study on Postmenopausal Women.",
+       "anno": 2024,
+       "nota": "RCT in doppio cieco, controllato con placebo, parallelo (12 settimane) (umani: 60 donne in postmenopausa (47-70 anni)). BMD del solo braccio destro (DXA) migliorata rispetto al placebo (+0,017; IC 0,003-0,030). L'OPG non è misurato nell'abstract: non è prova di meccanismo OPG. Esito primario non dichiarato come osso. DOI: 10.3390/nu16223879",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Resveratrolo (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "32564438",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Regular Supplementation With Resveratrol Improves Bone Mineral Density in Postmenopausal Women: A Randomized, Placebo-Controlled Trial.",
+       "anno": 2020,
+       "nota": "RCT (umani). RCT crossover 24 mesi, donne in postmenopausa: BMD lombare e collo femorale più alte e CTX ridotto. Non misura RANKL: sostiene l'effetto osseo, non la via. DOI: 10.1002/jbmr.4115",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-32564438"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "25322274",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Resveratrol increases bone mineral density and bone alkaline phosphatase in obese men: a randomized placebo-controlled trial.",
+       "anno": 2014,
+       "nota": "RCT (umani). Uomini obesi con sindrome metabolica, 16 settimane: BAP e vBMD lombare aumentate con dose alta. Popolazione e durata limitate; nessun dato RANKL. DOI: 10.1210/jc.2014-2799",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "40771919",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of resveratrol on postmenopausal women: a systematic review and meta-analysis.",
+       "anno": 2025,
+       "nota": "meta-analisi (umani). Meta-analisi di 10 RCT in donne in postmenopausa: solo CTX ridotto; ALP e osteocalcina invariate. Nessun dato su RANKL. DOI: 10.3389/fphar.2025.1588284",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Curcumina (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "30304108",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Combination therapy of curcumin and alendronate modulates bone turnover markers and enhances bone mineral density in postmenopausal women with osteoporosis.",
+       "anno": 2018,
+       "nota": "RCT (umani). Curcumina combinata con alendronato, 60 donne con osteoporosi: BMD e marcatori migliori. Effetto della combinazione, non della curcumina da sola. DOI: 10.20945/2359-3997000000060",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42454799",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Inhibition of membrane RANKL production in osteoblasts mediates curcumin-inhibited osteoclastogenesis.",
+       "anno": 2026,
+       "nota": "animale e cellule (animali). Curcumina riduce il RANKL di membrana negli osteoblasti e l'osteoclastogenesi; meccanismo MMP14. Lavoro 2026 senza avviso di ritrattazione nel record. DOI: 10.1590/1414-431X2026e15332",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Berberina (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "20024591",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Hop rho iso-alpha acids, berberine, vitamin D3 and vitamin K1 favorably impact biomarkers of bone turnover in postmenopausal women in a 14-week trial.",
+       "anno": 2010,
+       "nota": "RCT (umani). Pilota in donne in postmenopausa: profilo di marcatori ossei più favorevole con mix (berberina, luppolo, vit. D3, K1). Non berberina da sola; nessun RANKL. DOI: 10.1007/s00774-009-0141-z",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-20024591"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "21636012",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Nutritional supplementation of hop rho iso-alpha acids, berberine, vitamin D₃, and vitamin K₁ produces a favorable bone biomarker profile supporting healthy bone metabolism in postmenopausal women with metabolic syndrome.",
+       "anno": 2011,
+       "nota": "RCT (umani). Donne in postmenopausa con sindrome metabolica, 14 settimane: marcatori ossei favorevoli con lo stesso mix. Possibile coorte sovrapposta con 20024591 (nota del file). DOI: 10.1016/j.nutres.2011.03.016",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42542055",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Berberine inhibits inflammatory bone resorption via bitter taste receptors.",
+       "anno": 2026,
+       "nota": "animale e cellule (animali). Berberina attiva Tas2r126 e Gnat3, riduce osteoclastogenesi e NF-κB p65 nei BMDM e la resorbione infiammatoria in topi. Via RANKL non al centro. DOI: 10.1016/j.phymed.2026.158637",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-42542055"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Icariina (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "17419678",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Epimedium-derived phytoestrogen flavonoids exert beneficial effect on preventing bone loss in late postmenopausal women: a 24-month randomized, double-blind and placebo-controlled trial.",
+       "anno": 2007,
+       "nota": "RCT (umani). 24 mesi in donne in postmenopausa tardiva: prevenzione della perdita ossea con flavonoidi di Epimedium (estratto, non icariina pura). Nessun dato RANKL. DOI: 10.1359/jbmr.070405",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "34352588",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Randomized, double-blind, placebo-controlled trial to examine the safety, pharmacokinetics and effects of Epimedium prenylflavonoids, on bone specific alkaline phosphatase and the osteoclast adaptor protein TRAF6 in post-menopausal women.",
+       "anno": 2021,
+       "nota": "RCT (umani). 6 settimane con estratto di Epimedium: sicurezza ok; metabolita principale desmetilicaritina; icariina non rilevata. BSAP associata all'esposizione; nessun RANKL. DOI: 10.1016/j.phymed.2021.153680",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "42398132",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Icariin alleviates ovariectomy-induced osteoporosis by promoting M2 macrophage polarization and suppressing osteoclast activation.",
+       "anno": 2026,
+       "nota": "animale (animali). Topi BALB/c OVX con icariina: BMD e struttura migliorate, NFATc1, MMP-9 e CTSK ridotti. RANKL non misurato, come segnala la scheda. DOI: 10.1016/j.cyto.2026.157186",
+       "referto": null
+      }
+     ]
+    },
+    {
+     "nome": "Quercetina (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "40053115",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Quercetins efficacy on bone and inflammatory markers, body composition, and physical function in postmenopausal women.",
+       "anno": 2025,
+       "nota": "RCT (umani). 90 giorni, 33 donne sane in postmenopausa: aumentano OC, PINP e CTX (formazione e riassorbimento), calano IL-6 e TNF-α. BMD non mostrata come cambiamento; RANKL non misurato. DOI: 10.1007/s00774-025-01592-0",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-40053115"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "38956196",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Effects of intermittent senolytic therapy on bone metabolism in postmenopausal women: a phase 2 randomized controlled trial.",
+       "anno": 2024,
+       "nota": "Risultato nullo o negativo sull'osso: NON conferma la frase della scheda. RCT (umani). Fase 2 con dasatinib+quercetina: CTX primario non diverso (p=0,611); P1NP aumentato solo a 2-4 settimane. Combinazione, non quercetina da sola. DOI: 10.1038/s41591-024-03096-2",
+       "referto": {
+        "stato": "nessuna_anomalia_rilevata",
+        "slug": "PMID-38956196"
+       }
+      },
+      {
+       "tipo": "PMID",
+       "id": "31949595",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "The mechanism of quercetin in regulating osteoclast activation and the PAR2/TRPV1 signaling pathway in the treatment of bone cancer pain.",
+       "anno": 2018,
+       "nota": "animale (animali). Ratto con dolore da cancro osseo: quercetina riduce RANKL, RANK, PTHrP e TRAP+ nell'osso. Modello di dolore oncologico, non di osteoporosi.",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-31949595"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "EGCG (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "42575286",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Relationship of tea consumption and its circulating biomarkers with longitudinal bone mineral changes: a prospective cohort study with repeated measurements.",
+       "anno": 2026,
+       "nota": "coorte (umani). 1708 adulti (Guangzhou): consumo di tè e biomarcatori del tè associati a migliore stato minerale osseo. Osservazionale; non EGCG isolata; nessun dato RANKL. DOI: 10.1016/j.ajcnut.2026.101466",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "37043987",
+       "verificata": true,
+       "esito": "confermata",
+       "titolo": "Effects of green tea extract epigallocatechin-3-gallate (EGCG) on orthodontic tooth movement and root resorption in rats.",
+       "anno": 2023,
+       "nota": "animale (animali). Ratti Wistar con movimento ortodontico: EGCG 50-100 mg/kg riduce RANKL e TRAP+, aumenta OPG. Modello ortodontico, non osteoporosi. DOI: 10.1016/j.archoralbio.2023.105691",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "33677256",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "(-)-Epigallocatechin-3-gallate inhibits osteoclastogenesis by blocking RANKL-RANK interaction and suppressing NF-κB and MAPK signaling pathways.",
+       "anno": 2021,
+       "nota": "cellule (cellule). RAW264.7: l'abstract afferma che EGCG lega RANK e RANKL e ne blocca l'interazione. Il metodo di legame non è descritto nell'abstract letto; solo in vitro. DOI: 10.1016/j.intimp.2021.107464",
+       "referto": {
+        "stato": "non_analizzabile",
+        "slug": "PMID-33677256"
+       }
+      }
+     ]
+    },
+    {
+     "nome": "Cissus quadrangularis (research-platform)",
+     "livello_galenic": null,
+     "fonti": [
+      {
+       "tipo": "PMID",
+       "id": "35523116",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The effect of Cissus quadrangularis L. on delaying bone loss in postmenopausal women with osteopenia: A randomized placebo-controlled trial.",
+       "anno": 2022,
+       "nota": "Risultato nullo o negativo sull'osso: NON conferma la frase della scheda. RCT (umani). 134 donne con osteopenia, 24 settimane: nessun effetto sulla BMD rispetto al placebo; P1NP ridotto. Endpoint primario negativo sulla densità. DOI: 10.1016/j.phymed.2022.154115",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "39346168",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "The Study to Assess the Effectiveness of Cissus Quadrangularis among Postmenopausal Women with Osteopenia.",
+       "anno": 2024,
+       "nota": "Risultato nullo o negativo sull'osso: NON conferma la frase della scheda. RCT (studio sperimentale) (umani). 60 donne con osteopenia, 24 settimane: BMD non diversa dal placebo; marcatori di rimodellamento ridotti. Non sostiene la protezione ossea. DOI: 10.4103/jpbs.jpbs_574_24",
+       "referto": null
+      },
+      {
+       "tipo": "PMID",
+       "id": "30756174",
+       "verificata": true,
+       "esito": "parziale",
+       "titolo": "Modulation of bone turnover by Cissus quadrangularis after ovariectomy in rats.",
+       "anno": 2019,
+       "nota": "animale (animali). Ratto OVX con CQ: P1NP aumentato, TRAP5b sierico e CTX ridotti, microarchitettura protetta. RANKL non misurato; estratto, non molecola pura. DOI: 10.1007/s00774-018-0983-3",
+       "referto": null
+      }
+     ]
+    }
+   ],
+   "funghi": [],
+   "limiti": [
+    "Il PDF non contiene RANKL/RANK/OPG, sclerostina, PTH/PTH1R né CTSK/CASR/CALCR: i bersagli centrali dell'osteoporosi non si abbinano a nessun farmaco della lista.",
+    "L'elenco dei simboli di bersaglio «ossei» usato per cercare le sovrapposizioni è una scelta di chi ha costruito il match (vedi DECISIONI.md); la sovrapposizione di simboli non indica il verso dell'azione.",
+    "La ricerca su PubMed è stata mirata (una sola ricerca per farmaco, da 0 a 7 studi letti per farmaco): non è una revisione sistematica. Le 129 fonti dei farmaci (i 9 farmaci già indicati e i bisfosfonati sono stati riletti una volta sola) sono state rilette due volte da letture indipendenti; meccanismi, prodotti naturali e farmaci già indicati una volta sola. Sempre titolo e abstract: il testo completo non è stato letto.",
+    "50 farmaci con un bersaglio in comune non sono stati cercati su PubMed e stanno in «non collegati» con questa dicitura.",
+    "Metazolamide: nessuno studio osseo trovato. Pentossifillina: gli studi trovati riguardano osteonecrosi della mandibola, non osteoporosi. Calcitriolo e paricalcitolo: nessun RCT su densità o fratture trovato. Losartan: solo dati di classe (ARB) e modelli animali.",
+    "Nitroglicerina: lo studio clinico favorevole (PMID 21343579) è stato RITRATTATO (JAMA 2016) e non vale come prova; resta l'RCT del 2009 (PMID 19549739), neutro sulla densità ossea.",
+    "Alcune fonti attribuiscono al singolo farmaco dati di classe (statine, ARB, glitazoni): è dichiarato nella nota di ogni fonte parziale.",
+    "Il PMID 19671655 (denosumab, FREEDOM) ha una nota di correzione su PubMed (N Engl J Med 2009;361:1914) il cui contenuto non è stato riletto. PMID 26510847 (calcio e vitamina D): PubMed segnala la correzione PMID 27401092, non riletta. PMID 37118283 (calcipotriolo): correzioni 37365344 e 42521875 non lette.",
+    "Studi di Revisioni-scientifiche sull'osso (33 nell'indice, filtro sul titolo): collegati solo dove coincidono con una fonte del match (campo «referto»); gli altri non sono stati integrati.",
+    "Le piattaforme collegate non sono state modificate. Le fonti di OncoPlatform riguardano le metastasi ossee: il file è citato solo per il meccanismo RANKL.",
+    "Gli indirizzi pubblici dei referti e delle piattaforme sono ancora da definire: i link puntano ai repository GitHub.",
+    "Escluse dalle fonti: PMID 32703287 (curcumina, RITRATTATO su PubMed) e PMID 33617972 (RCT sul dolore da artrosi della mano, non osseo). Gli studi con risultato osseo nullo (Cissus quadrangularis, dasatinib+quercetina) sono tenuti e segnati come parziali con la nota.",
+    "Sono ipotesi di ricerca da verificare, non indicazioni di cura."
+   ],
+   "non_collegati_titolo": "Altri farmaci con un bersaglio in comune: NON cercati su PubMed",
+   "non_collegati_nota": "Attenzione: questi farmaci NON sono un risultato negativo. Hanno un bersaglio in comune con un meccanismo dell'osso ma in questo giro non è stato cercato nessuno studio.",
+   "naturali_nota": "Dalle piattaforme Galenic e research-platform, riletti su PubMed. Calcio e vitamina D, omega-3 e melatonina compaiono anche tra i farmaci del PDF. Per gli integratori i dati umani sono spesso piccoli o discordanti: vedi la nota di ogni fonte.",
+   "funghi_nota": "Nessuna scheda del Manuale di Micologia tratta osteoporosi, densità ossea, fratture o osteoclasti. Le schede con vitamina D2 o ergosterolo (ad esempio Agaricus bisporus) non riportano dati sull'osso. Non sono stati aggiunti funghi da ricerche fuori dal Manuale (scelta di Roberto)."
   }
  ]
 }
