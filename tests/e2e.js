@@ -56,6 +56,13 @@ const finto = { match: [{ id: 'prova', patologia: 'Patologia di prova', data: '2
   ok(['Non collegato di prova', 'Fuori lista di prova', 'Naturale di prova', 'Fungo di prova', 'Nota naturali di prova', 'Nota funghi di prova', 'verificata solo in parte', 'risulta «non analizzabile»', 'non presente nell\'indice'].every(t => html.includes(t)), 'match: sezioni extra, nota parziale e referto mostrati');
   ok((await p.content()).includes('Farmaco non presente nella lista: inesistente'), 'match: farmaco sconosciuto segnalato');
   ok(!/>0</.test((await p.locator('main').innerHTML())), 'match: nessuno «0» vagante');
+  // PDF scaricabili: link presenti e file raggiungibili come PDF
+  for (const [rotta, file] of [['#/patologie', 'tutte-le-ricerche.pdf'], ['#/piano', 'piano.pdf'], ['#/match/prova', 'match-prova.pdf']]) {
+    await p.goto(base + rotta); await p.waitForSelector('a.scarica');
+    const href = await p.getAttribute('a.scarica', 'href');
+    const r = rotta.startsWith('#/match') ? { ok: () => true, headers: () => ({ 'content-type': 'pdf' }) } : await c.request.get(base + href); // il match di prova non ha PDF vero: i match reali li controlla test-dati.js
+    ok(href === 'pdf/' + file && r.ok() && (r.headers()['content-type'] || '').includes('pdf'), `pdf: link «Scarica» in ${rotta} porta a ${file}`);
+  }
   await p.goto(base + '#/farmaco/%E0%A4%A'); await p.waitForTimeout(300);
   ok((await p.content()).includes('Farmaco non trovato'), 'hash malformato: nessun errore, messaggio chiaro');
   await p.screenshot({ path: (process.env.SHOT_DIR || require('os').tmpdir()) + '/match.png' });

@@ -36,6 +36,10 @@ function link(testo, url, classe) {
   return u ? h('a', { href: u, target: '_blank', rel: 'noopener noreferrer', class: classe }, testo) : null;
 }
 
+function scaricaPdf(file, testo) {
+  return h('p', {}, h('a', { class: 'scarica', href: 'pdf/' + file, download: file, type: 'application/pdf' }, '⬇ ' + testo));
+}
+
 function urlFonte(f) {
   if (f.url) return f.url;
   const t = (f.tipo || '').toUpperCase();
@@ -208,7 +212,7 @@ function vistaPatologie() {
     const p = campo.value.trim(); if (!p) return campo.focus();
     area.value = testoRichiesta(p); blocco.hidden = false; area.focus(); } } }, 'Prepara la richiesta');
   app.replaceChildren(
-    h('h1', {}, 'Patologie e match'),
+    h('h1', {}, 'Patologie e match'), scaricaPdf('tutte-le-ricerche.pdf', 'Scarica tutte le ricerche in PDF (match e Piano)'),
     h('p', { class: 'tenue' }, 'Scrivi una patologia: preparo la richiesta da incollare nella sessione. I match creati restano salvati qui, con le fonti.'),
     h('div', { class: 'barra' }, h('div', { class: 'riga' }, campo, prepara)),
     blocco, h('h2', {}, 'Match creati'), lista);
@@ -225,7 +229,7 @@ function vistaMatch(id) {
   if (!m) return app.replaceChildren(h('a', { class: 'indietro', href: '#/patologie' }, '← Patologie'), h('div', { class: 'vuoto' }, 'Match non trovato.'));
   app.replaceChildren(
     h('a', { class: 'indietro', href: '#/patologie' }, '← Patologie'),
-    h('h1', {}, m.patologia), h('p', { class: 'tenue' }, `Creato il ${m.data || '—'}`),
+    h('h1', {}, m.patologia), h('p', { class: 'tenue' }, `Creato il ${m.data || '—'}`), scaricaPdf('match-' + m.id + '.pdf', 'Scarica i risultati in PDF'),
     h('p', { class: 'tenue' }, 'Ipotesi di ricerca da verificare, non indicazioni di cura. Rischi e controindicazioni non sono trattati qui.'),
     m.sintesi && h('div', { class: 'riquadro' }, m.sintesi),
     h('h2', {}, 'Meccanismi della patologia'),
@@ -277,7 +281,7 @@ function vistaPiano() {
     x.comuni.length > 0 && h('span', { class: 'tenue' }, ' bersagli in comune: ' + x.comuni.join(', ')),
     x.ver.map(v => h('div', { class: 'tenue' }, 'Fonti rilette nel match: ', h('a', { href: '#/match/' + encodeURIComponent(v.m.id) }, v.m.patologia), v.gruppo ? ` (gruppo ${v.gruppo})` : '')));
   app.replaceChildren(
-    h('h1', {}, 'Piano'), h('p', { class: 'tenue' }, `${piano.codice} · ${piano.titolo}`),
+    h('h1', {}, 'Piano'), h('p', { class: 'tenue' }, `${piano.codice} · ${piano.titolo}`), scaricaPdf('piano.pdf', 'Scarica il Piano in PDF'),
     h('div', { class: 'riquadro avviso' }, piano.avviso),
     h('div', { class: 'riquadro' }, h('strong', {}, 'Da dove viene'), h('p', {}, piano.origine), h('strong', {}, 'Come leggere «verificato»'), h('p', {}, piano.legenda)),
     ...piano.moduli.map(mod => h('div', { class: 'riquadro' },

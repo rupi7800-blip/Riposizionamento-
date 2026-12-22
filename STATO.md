@@ -17,6 +17,8 @@ Aggiornato: 2026-12-21
 - Secondo match: «Osteoporosi» (`dati/match.json`, id `osteoporosi`, 2026-12-21): 7 meccanismi, 49 farmaci in 3 gruppi (A 9 già indicati nel PDF per l'osso, B 35 collegamento documentato con verso beneficio/danno/neutro/incerto, C 5 senza studi ossei solidi), 50 farmaci con bersaglio in comune ma NON cercati su PubMed (in «non collegati», dichiarato), 4 fuori lista (denosumab, romosozumab, teriparatide, ranelato di stronzio), 18 voci naturali/integratori, funghi: nessuna scheda del Manuale parla di osso (sezione con dichiarazione).
 - Fonti dei farmaci (129) rilette due volte su PubMed da agenti diversi; meccanismi, naturali e farmaci già indicati rilette una volta sola da agenti Haiku. Revisione Opus: firma condizionata alle correzioni, applicate (vedi DECISIONI.md).
 
+- PDF scaricabili: `scripts/crea_pdf.py` (reportlab) crea in `pdf/` un file per ogni match, uno per il Piano e uno con tutte le ricerche; il sito ha il pulsante «Scarica» in Patologie, in ogni match e nel Piano. Il test controlla che i PDF esistano e siano aggiornati: dopo ogni nuovo match o modifica ai dati va rieseguito `python3 -I scripts/crea_pdf.py`.
+
 ## Manca
 - Piano: i meccanismi della conversazione (M1–M3) non sono verificati su fonti; le note di correzione di alcune fonti di M4 non sono state lette; testi completi non letti (solo abstract).
 - Altre patologie: si fanno su richiesta di Roberto.

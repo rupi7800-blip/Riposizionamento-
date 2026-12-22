@@ -54,3 +54,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 @media (prefers-reduced-motion:no-preference){.scheda{transition:box-shadow .15s}.scheda:hover{box-shadow:0 2px 10px rgba(15,118,110,.15)}}
 
 pre{background:#f4f6f8;border:1px solid var(--bordo);border-radius:8px;padding:.6rem;overflow-x:auto;font-size:.8rem;white-space:pre}
+
+.scarica{display:inline-block;padding:.45rem .8rem;border-radius:.5rem;background:var(--v2);color:#fff;text-decoration:none;font-weight:600}
+.scarica:hover{opacity:.9}
+@media print{.scarica,nav{display:none}}

@@ -56,6 +56,16 @@ for (const x of m) {
   const pag = [...(x.naturali || []), ...(x.funghi || [])].map(y => y.pagina).filter(Boolean);
   ok(pag.every(paginaOk), `match ${x.id}: pagine dei funghi in https`);
 }
+// PDF scaricabili: devono esistere e non essere rimasti indietro rispetto ai dati (eseguire scripts/crea_pdf.py)
+const crypto = require('crypto');
+const impronta = (...nomi) => { const h = crypto.createHash('sha256'); nomi.forEach(n => h.update(fs.readFileSync(path.join(dir, n)))); return h.digest('hex'); };
+const pdfDir = path.join(dir, '..', 'pdf');
+const indicePdf = fs.existsSync(path.join(pdfDir, 'indice.json')) ? JSON.parse(fs.readFileSync(path.join(pdfDir, 'indice.json'), 'utf8')).impronte : {};
+const attesi = { ...Object.fromEntries(m.map(x => [`match-${x.id}.pdf`, impronta('match.json', 'farmaci.json')])), 'piano.pdf': impronta('piano.json', 'match.json', 'farmaci.json'), 'tutte-le-ricerche.pdf': impronta('match.json', 'piano.json', 'farmaci.json') };
+for (const [f, h] of Object.entries(attesi)) {
+  ok(fs.existsSync(path.join(pdfDir, f)) && fs.statSync(path.join(pdfDir, f)).size > 5000 && fs.readFileSync(path.join(pdfDir, f)).subarray(0, 5).toString() === '%PDF-', `pdf/${f} esiste ed è un PDF`);
+  ok(indicePdf[f] === h, `pdf/${f} è aggiornato rispetto ai dati (altrimenti eseguire python3 -I scripts/crea_pdf.py)`);
+}
 // piano (vedi dati/piano.json)
 const piano = JSON.parse(fs.readFileSync(path.join(dir, 'piano.json'), 'utf8'));
 const simboli = new Set(f.flatMap(x => x.bersagli));

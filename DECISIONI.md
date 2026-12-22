@@ -79,3 +79,9 @@
 ## 2026-12-21 (revisione Opus del match «Osteoporosi»)
 - Prima risposta: «FIRMA: no» per correzioni di testo. Applicate: numero di studi per farmaco scritto giusto («da 0 a 7»); limite sulla doppia rilettura reso preciso (129 fonti dei farmaci riletti due volte, il resto una volta); titolo e nota della sezione «non collegati» cambiati per dire «NON cercati» (campi `non_collegati_titolo`/`non_collegati_nota`); STATO.md riordinato; cronologia nitroglicerina corretta (RCT 2009 neutro, studio ritrattato 2011); `senza_fonti` e altri campi documentati nello schema; stato di losartan e pentossifillina più preciso; PTGS1 doppio tolto; pillola «RITRATTATO» visibile; gruppo A in sezione a parte nel sito.
 - Revisione Opus non riletta su PubMed (non ha accesso): la corrispondenza PMID–titolo si appoggia alle due riletture degli agenti.
+
+## 2026-12-22 (PDF scaricabili dei risultati)
+- Richiesta di Roberto: creare e scaricare PDF dei risultati di tutte le ricerche. Scelta mia: PDF veri, creati offline con `scripts/crea_pdf.py` (reportlab, carattere DejaVu) e salvati nel repository in `pdf/`, così si scaricano anche dal telefono e senza librerie nel sito. Un PDF per match, uno per il Piano, uno con tutto.
+- Contenuto: le stesse sezioni del sito, con fonti, esito di rilettura, note, referto di Revisioni scientifiche, pagine revisionate e limiti; piè di pagina con avviso «ipotesi di ricerca» e l'autore «rupi7800-blip». Il carattere non ha il corsivo (non installato): non si usa.
+- Per non lasciare PDF vecchi: `pdf/indice.json` ha l'impronta dei dati; `tests/test-dati.js` fallisce se i PDF non sono aggiornati. Contro: ogni modifica ai dati obbliga a rieseguire lo script e a committare anche i PDF (circa 1 MB).
+- Il PDF di un solo match non è aggiornabile da solo: l'impronta copre tutti i match (basta rieseguire lo script).
