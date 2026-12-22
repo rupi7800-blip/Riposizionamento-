@@ -19,12 +19,14 @@ Aggiornato: 2026-12-21
 
 - PDF scaricabili: `scripts/crea_pdf.py` (reportlab) crea in `pdf/` un file per ogni match, uno per il Piano e uno con tutte le ricerche; il sito ha il pulsante «Scarica» in Patologie, in ogni match e nel Piano. Il test controlla che i PDF esistano e siano aggiornati: dopo ogni nuovo match o modifica ai dati va rieseguito `python3 -I scripts/crea_pdf.py`.
 
+- DrugBank: i 355 link ora puntano a `https://go.drugbank.com/drugs/DBxxxxx` (stesso codice del PDF); l'indirizzo originale `www.drugbank.ca` del PDF resta nel dato (`link_pdf_drugbank`). I 11 «Not found» restano senza link. NON verificato che ogni pagina esista: `go.drugbank.com` risponde con una sfida anti-robot (Cloudflare), non aggirata; `www.drugbank.com` rimanda a `go.drugbank.com` (302).
+- GitHub Pages attivo: https://rupi7800-blip.github.io/Riposizionamento-/ (risponde 200 con HTML, PDF e dati).
+
 ## Manca
 - Piano: i meccanismi della conversazione (M1–M3) non sono verificati su fonti; le note di correzione di alcune fonti di M4 non sono state lette; testi completi non letti (solo abstract).
 - Altre patologie: si fanno su richiesta di Roberto.
 - Indirizzo pubblico dei referti di Revisioni scientifiche: «da definire» (compare per ogni PMID).
 - NCT00869206 e NCT00321464 non riletti su ClinicalTrials.gov: non compaiono tra le fonti.
-- Pubblicazione (GitHub Pages) non ancora decisa.
 - Meccanismi dei farmaci: il PDF dà solo i bersagli (simboli di geni). Descrizioni e vie vanno ricercate e verificate per ogni match.
 - Indirizzi pubblici delle altre piattaforme non verificati (non scritti nei loro repository): servono per i link alle «pagine revisionate».
 

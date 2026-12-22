@@ -85,3 +85,9 @@
 - Contenuto: le stesse sezioni del sito, con fonti, esito di rilettura, note, referto di Revisioni scientifiche, pagine revisionate e limiti; piè di pagina con avviso «ipotesi di ricerca» e l'autore «rupi7800-blip». Il carattere non ha il corsivo (non installato): non si usa.
 - Per non lasciare PDF vecchi: `pdf/indice.json` ha l'impronta dei dati; `tests/test-dati.js` fallisce se i PDF non sono aggiornati. Contro: ogni modifica ai dati obbliga a rieseguire lo script e a committare anche i PDF (circa 1 MB).
 - Il PDF di un solo match non è aggiornabile da solo: l'impronta copre tutti i match (basta rieseguire lo script).
+
+## 2026-12-22 (link DrugBank)
+- Su via libera di Roberto («Prova per i link di DrugBank») i link passano da `www.drugbank.ca` (dominio non raggiungibile: 502, nessun DNS pubblico) a `go.drugbank.com` con lo stesso codice DBxxxxx. Motivo: `www.drugbank.com` risponde con un reindirizzamento (302) proprio a `go.drugbank.com/drugs/<codice>`, quindi è l'indirizzo attuale del sito.
+- Non verificato pagina per pagina: `go.drugbank.com` dà una sfida Cloudflare (403, anti-robot) a ogni richiesta automatica; non è stata aggirata. Il controllo fatto è di formato (codici DBxxxxx ben formati, senza doppioni, coerenti con l'indirizzo originale), più il reindirizzamento. Se un link non apre, il codice del PDF resta nel dato.
+- L'indirizzo originale del PDF è conservato in `link.link_pdf_drugbank`; `scripts/importa_pdf.py` ora produce già i nuovi link.
+- GitHub Pages: attivato da Roberto; host `rupi7800-blip.github.io` aggiunto alle regole di rete della sessione (approvato) per controllare il sito pubblicato.

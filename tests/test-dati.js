@@ -17,6 +17,9 @@ for (const k of ['who', 'fuori_brevetto', 'in_vitro', 'in_vivo', 'casi_clinici',
   ok(f.every(x => ammessi.has(x[k])), `valori ammessi in «${k}»`);
 ok(f.every(x => https(x.link.pubmed) && /cancer/.test(x.link.pubmed)), 'link PubMed https per tutti (ricerca «cancer», come nel PDF)');
 ok(f.every(x => !x.link.drugbank || https(x.link.drugbank)), 'link DrugBank https dove presente');
+ok(f.every(x => !x.link.drugbank || x.link.drugbank === 'https://go.drugbank.com/drugs/' + x.drugbank), 'link DrugBank: go.drugbank.com con lo stesso codice DBxxxxx del PDF');
+ok(f.every(x => !x.link.link_pdf_drugbank || (x.link.link_pdf_drugbank.endsWith('/drugs/' + x.drugbank))), 'DrugBank: indirizzo originale del PDF conservato e coerente col codice');
+ok(f.filter(x => x.link.drugbank).every(x => /^DB\d{5}$/.test(x.drugbank)) && new Set(f.filter(x => x.link.drugbank).map(x => x.drugbank)).size === f.filter(x => x.link.drugbank).length, 'DrugBank: codici DBxxxxx ben formati e senza doppioni');
 ok(f.every(x => !x.link.pubchem || https(x.link.pubchem)), 'link PubChem https dove presente');
 ok(f.every(x => (x.drugbank === 'Not found') === (x.link.drugbank === null)), 'DrugBank: «Not found» del PDF e assenza del link coincidono');
 ok(f.every(x => /^\d{4}-\d{2}-\d{2}$/.test(x.data)), 'date nel formato AAAA-MM-GG');

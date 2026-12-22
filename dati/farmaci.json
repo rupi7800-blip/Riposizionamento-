@@ -36,9 +36,10 @@
    "pubmed": "PubMed",
    "id": "abacavir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01048",
+    "drugbank": "https://go.drugbank.com/drugs/DB01048",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/136470-78-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Abacavir+OR+1592U89)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Abacavir+OR+1592U89)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01048"
    },
    "pagina_pdf": 1
   },
@@ -66,9 +67,10 @@
    "pubmed": "PubMed",
    "id": "acarbose",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00284",
+    "drugbank": "https://go.drugbank.com/drugs/DB00284",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/56180-94-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acarbose)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acarbose)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00284"
    },
    "pagina_pdf": 1
   },
@@ -98,9 +100,10 @@
    "pubmed": "PubMed",
    "id": "acetaminophen",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00316",
+    "drugbank": "https://go.drugbank.com/drugs/DB00316",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/103-90-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acetaminophen+OR+Paracetamol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acetaminophen+OR+Paracetamol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00316"
    },
    "pagina_pdf": 1
   },
@@ -132,9 +135,10 @@
    "pubmed": "PubMed",
    "id": "acetazolamide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00819",
+    "drugbank": "https://go.drugbank.com/drugs/DB00819",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/59-66-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acetazolamide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acetazolamide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00819"
    },
    "pagina_pdf": 1
   },
@@ -177,9 +181,10 @@
    "pubmed": "PubMed",
    "id": "acetylsalicylic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00945",
+    "drugbank": "https://go.drugbank.com/drugs/DB00945",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-78-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acetylsalicylic+Acid+OR+Aspirin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Acetylsalicylic+Acid+OR+Aspirin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00945"
    },
    "pagina_pdf": 1
   },
@@ -212,9 +217,10 @@
    "pubmed": "PubMed",
    "id": "adapalene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00210",
+    "drugbank": "https://go.drugbank.com/drugs/DB00210",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/106685-40-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Adapalene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Adapalene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00210"
    },
    "pagina_pdf": 1
   },
@@ -246,9 +252,10 @@
    "pubmed": "PubMed",
    "id": "ademetionine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00118",
+    "drugbank": "https://go.drugbank.com/drugs/DB00118",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/29908-03-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ademetionine+OR+AdoMet+OR++S-Adenosylmethionine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ademetionine+OR+AdoMet+OR++S-Adenosylmethionine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00118"
    },
    "pagina_pdf": 1
   },
@@ -275,9 +282,10 @@
    "pubmed": "PubMed",
    "id": "agomelatine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06594",
+    "drugbank": "https://go.drugbank.com/drugs/DB06594",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/138112-76-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Agomelatine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Agomelatine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06594"
    },
    "pagina_pdf": 1
   },
@@ -303,9 +311,10 @@
    "pubmed": "PubMed",
    "id": "albendazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00518",
+    "drugbank": "https://go.drugbank.com/drugs/DB00518",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/54965-21-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Albendazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Albendazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00518"
    },
    "pagina_pdf": 1
   },
@@ -334,9 +343,10 @@
    "pubmed": "PubMed",
    "id": "alendronic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00630",
+    "drugbank": "https://go.drugbank.com/drugs/DB00630",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/66376-36-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Alendronic+Acid+OR+Alendronate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Alendronic+Acid+OR+Alendronate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00630"
    },
    "pagina_pdf": 1
   },
@@ -361,9 +371,10 @@
    "pubmed": "PubMed",
    "id": "aliskiren",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09026",
+    "drugbank": "https://go.drugbank.com/drugs/DB09026",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/173334-57-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aliskiren)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aliskiren)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09026"
    },
    "pagina_pdf": 1
   },
@@ -388,9 +399,10 @@
    "pubmed": "PubMed",
    "id": "allopurinol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00437",
+    "drugbank": "https://go.drugbank.com/drugs/DB00437",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/315-30-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Allopurinol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Allopurinol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00437"
    },
    "pagina_pdf": 1
   },
@@ -417,9 +429,10 @@
    "pubmed": "PubMed",
    "id": "alpha-lipoic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00166",
+    "drugbank": "https://go.drugbank.com/drugs/DB00166",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1200-22-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Alpha-Lipoic+Acid+OR+Thioctic+Acid+OR++Lipoic+Acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Alpha-Lipoic+Acid+OR+Thioctic+Acid+OR++Lipoic+Acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00166"
    },
    "pagina_pdf": 1
   },
@@ -449,9 +462,10 @@
    "pubmed": "PubMed",
    "id": "amantadine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00915",
+    "drugbank": "https://go.drugbank.com/drugs/DB00915",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/768-94-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amantadine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amantadine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00915"
    },
    "pagina_pdf": 1
   },
@@ -474,9 +488,10 @@
    "pubmed": "PubMed",
    "id": "ambroxol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06742",
+    "drugbank": "https://go.drugbank.com/drugs/DB06742",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/18683-91-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ambroxol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ambroxol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06742"
    },
    "pagina_pdf": 1
   },
@@ -509,9 +524,10 @@
    "pubmed": "PubMed",
    "id": "amiloride",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00594",
+    "drugbank": "https://go.drugbank.com/drugs/DB00594",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2609-46-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amiloride)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amiloride)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00594"
    },
    "pagina_pdf": 1
   },
@@ -539,9 +555,10 @@
    "pubmed": "PubMed",
    "id": "aminophylline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01223",
+    "drugbank": "https://go.drugbank.com/drugs/DB01223",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/317-34-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aminophylline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aminophylline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01223"
    },
    "pagina_pdf": 1
   },
@@ -573,9 +590,10 @@
    "pubmed": "PubMed",
    "id": "amiodarone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01118",
+    "drugbank": "https://go.drugbank.com/drugs/DB01118",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1951-25-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amiodarone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amiodarone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01118"
    },
    "pagina_pdf": 1
   },
@@ -627,9 +645,10 @@
    "pubmed": "PubMed",
    "id": "amitriptyline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00321",
+    "drugbank": "https://go.drugbank.com/drugs/DB00321",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-48-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amitriptyline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amitriptyline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00321"
    },
    "pagina_pdf": 1
   },
@@ -662,9 +681,10 @@
    "pubmed": "PubMed",
    "id": "amlodipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00381",
+    "drugbank": "https://go.drugbank.com/drugs/DB00381",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/88150-42-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amlodipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amlodipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00381"
    },
    "pagina_pdf": 1
   },
@@ -689,9 +709,10 @@
    "pubmed": "PubMed",
    "id": "amodiaquine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00613",
+    "drugbank": "https://go.drugbank.com/drugs/DB00613",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86-42-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amodiaquine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Amodiaquine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00613"
    },
    "pagina_pdf": 1
   },
@@ -716,9 +737,10 @@
    "pubmed": "PubMed",
    "id": "anagrelide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00261",
+    "drugbank": "https://go.drugbank.com/drugs/DB00261",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/68475-42-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Anagrelide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Anagrelide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00261"
    },
    "pagina_pdf": 1
   },
@@ -743,9 +765,10 @@
    "pubmed": "PubMed",
    "id": "anakinra",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00026",
+    "drugbank": "https://go.drugbank.com/drugs/DB00026",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/143090-92-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Anakinra)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Anakinra)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00026"
    },
    "pagina_pdf": 1
   },
@@ -770,9 +793,10 @@
    "pubmed": "PubMed",
    "id": "aprepitant",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00673",
+    "drugbank": "https://go.drugbank.com/drugs/DB00673",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/170729-80-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aprepitant)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aprepitant)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00673"
    },
    "pagina_pdf": 1
   },
@@ -800,9 +824,10 @@
    "pubmed": "PubMed",
    "id": "aprotinin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06692",
+    "drugbank": "https://go.drugbank.com/drugs/DB06692",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9087-70-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aprotinin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aprotinin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06692"
    },
    "pagina_pdf": 1
   },
@@ -827,9 +852,10 @@
    "pubmed": "PubMed",
    "id": "argatroban",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00278",
+    "drugbank": "https://go.drugbank.com/drugs/DB00278",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74863-84-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Argatroban)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Argatroban)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00278"
    },
    "pagina_pdf": 1
   },
@@ -891,9 +917,10 @@
    "pubmed": "PubMed",
    "id": "aripiprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01238",
+    "drugbank": "https://go.drugbank.com/drugs/DB01238",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/129722-12-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aripiprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Aripiprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01238"
    },
    "pagina_pdf": 2
   },
@@ -918,9 +945,10 @@
    "pubmed": "PubMed",
    "id": "artesunate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09274",
+    "drugbank": "https://go.drugbank.com/drugs/DB09274",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/88495-63-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Artesunate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Artesunate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09274"
    },
    "pagina_pdf": 2
   },
@@ -968,9 +996,10 @@
    "pubmed": "PubMed",
    "id": "ascorbic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00126",
+    "drugbank": "https://go.drugbank.com/drugs/DB00126",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-81-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ascorbic+acid+OR+Ascorbate+OR++Vitamin+C)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ascorbic+acid+OR+Ascorbate+OR++Vitamin+C)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00126"
    },
    "pagina_pdf": 2
   },
@@ -996,9 +1025,10 @@
    "pubmed": "PubMed",
    "id": "atenolol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00335",
+    "drugbank": "https://go.drugbank.com/drugs/DB00335",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/29122-68-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atenolol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atenolol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00335"
    },
    "pagina_pdf": 2
   },
@@ -1027,9 +1057,10 @@
    "pubmed": "PubMed",
    "id": "atorvastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01076",
+    "drugbank": "https://go.drugbank.com/drugs/DB01076",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/134523-00-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atorvastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atorvastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01076"
    },
    "pagina_pdf": 2
   },
@@ -1055,9 +1086,10 @@
    "pubmed": "PubMed",
    "id": "atovaquone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01117",
+    "drugbank": "https://go.drugbank.com/drugs/DB01117",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/95233-18-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atovaquone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atovaquone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01117"
    },
    "pagina_pdf": 2
   },
@@ -1080,9 +1112,10 @@
    "pubmed": "PubMed",
    "id": "atrial-natriuretic-peptide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB15591",
+    "drugbank": "https://go.drugbank.com/drugs/DB15591",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85637-73-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atrial+Natriuretic+Peptide+OR+Carperitide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Atrial+Natriuretic+Peptide+OR+Carperitide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB15591"
    },
    "pagina_pdf": 2
   },
@@ -1111,9 +1144,10 @@
    "pubmed": "PubMed",
    "id": "auranofin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00995",
+    "drugbank": "https://go.drugbank.com/drugs/DB00995",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/34031-32-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Auranofin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Auranofin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00995"
    },
    "pagina_pdf": 2
   },
@@ -1141,9 +1175,10 @@
    "pubmed": "PubMed",
    "id": "azelastine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00972",
+    "drugbank": "https://go.drugbank.com/drugs/DB00972",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58581-89-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Azelastine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Azelastine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00972"
    },
    "pagina_pdf": 2
   },
@@ -1168,9 +1203,10 @@
    "pubmed": "PubMed",
    "id": "azithromycin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00207",
+    "drugbank": "https://go.drugbank.com/drugs/DB00207",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/83905-01-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Azithromycin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Azithromycin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00207"
    },
    "pagina_pdf": 2
   },
@@ -1196,9 +1232,10 @@
    "pubmed": "PubMed",
    "id": "bazedoxifene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06401",
+    "drugbank": "https://go.drugbank.com/drugs/DB06401",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/198481-32-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bazedoxifene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bazedoxifene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06401"
    },
    "pagina_pdf": 2
   },
@@ -1223,9 +1260,10 @@
    "pubmed": "PubMed",
    "id": "bedaquiline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08903",
+    "drugbank": "https://go.drugbank.com/drugs/DB08903",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/843663-66-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bedaquiline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bedaquiline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08903"
    },
    "pagina_pdf": 2
   },
@@ -1252,9 +1290,10 @@
    "pubmed": "PubMed",
    "id": "bemiparin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09258",
+    "drugbank": "https://go.drugbank.com/drugs/DB09258",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91449-79-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bemiparin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bemiparin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09258"
    },
    "pagina_pdf": 2
   },
@@ -1279,9 +1318,10 @@
    "pubmed": "PubMed",
    "id": "benserazide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12783",
+    "drugbank": "https://go.drugbank.com/drugs/DB12783",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/322-35-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Benserazide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Benserazide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12783"
    },
    "pagina_pdf": 2
   },
@@ -1310,9 +1350,10 @@
    "pubmed": "PubMed",
    "id": "benzatropine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00245",
+    "drugbank": "https://go.drugbank.com/drugs/DB00245",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86-13-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Benzatropine+OR+Benztropine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Benzatropine+OR+Benztropine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00245"
    },
    "pagina_pdf": 2
   },
@@ -1346,9 +1387,10 @@
    "pubmed": "PubMed",
    "id": "bepridil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01244",
+    "drugbank": "https://go.drugbank.com/drugs/DB01244",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/64706-54-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bepridil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bepridil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01244"
    },
    "pagina_pdf": 2
   },
@@ -1379,9 +1421,10 @@
    "pubmed": "PubMed",
    "id": "bezafibrate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01393",
+    "drugbank": "https://go.drugbank.com/drugs/DB01393",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/41859-67-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bezafibrate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bezafibrate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01393"
    },
    "pagina_pdf": 2
   },
@@ -1406,9 +1449,10 @@
    "pubmed": "PubMed",
    "id": "biperiden",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00810",
+    "drugbank": "https://go.drugbank.com/drugs/DB00810",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/514-65-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Biperiden)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Biperiden)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00810"
    },
    "pagina_pdf": 2
   },
@@ -1434,9 +1478,10 @@
    "pubmed": "PubMed",
    "id": "bosentan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00559",
+    "drugbank": "https://go.drugbank.com/drugs/DB00559",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/147536-97-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bosentan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bosentan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00559"
    },
    "pagina_pdf": 2
   },
@@ -1472,9 +1517,10 @@
    "pubmed": "PubMed",
    "id": "brexpiprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09128",
+    "drugbank": "https://go.drugbank.com/drugs/DB09128",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/913611-97-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Brexpiprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Brexpiprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09128"
    },
    "pagina_pdf": 2
   },
@@ -1500,9 +1546,10 @@
    "pubmed": "PubMed",
    "id": "bromhexine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09019",
+    "drugbank": "https://go.drugbank.com/drugs/DB09019",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/3572-43-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bromhexine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bromhexine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09019"
    },
    "pagina_pdf": 2
   },
@@ -1544,9 +1591,10 @@
    "pubmed": "PubMed",
    "id": "bromocriptine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01200",
+    "drugbank": "https://go.drugbank.com/drugs/DB01200",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/25614-03-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bromocriptine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bromocriptine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01200"
    },
    "pagina_pdf": 2
   },
@@ -1575,9 +1623,10 @@
    "pubmed": "PubMed",
    "id": "bumetanide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00887",
+    "drugbank": "https://go.drugbank.com/drugs/DB00887",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/28395-03-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bumetanide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bumetanide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00887"
    },
    "pagina_pdf": 2
   },
@@ -1603,9 +1652,10 @@
    "pubmed": "PubMed",
    "id": "bupivacaine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00297",
+    "drugbank": "https://go.drugbank.com/drugs/DB00297",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/38396-39-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bupivacaine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Bupivacaine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00297"
    },
    "pagina_pdf": 2
   },
@@ -1650,9 +1700,10 @@
    "pubmed": "PubMed",
    "id": "cabergoline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00248",
+    "drugbank": "https://go.drugbank.com/drugs/DB00248",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/81409-90-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cabergoline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cabergoline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00248"
    },
    "pagina_pdf": 2
   },
@@ -1691,9 +1742,10 @@
    "pubmed": "PubMed",
    "id": "caffeine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00201",
+    "drugbank": "https://go.drugbank.com/drugs/DB00201",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-08-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Caffeine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Caffeine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00201"
    },
    "pagina_pdf": 2
   },
@@ -1718,9 +1770,10 @@
    "pubmed": "PubMed",
    "id": "calcipotriol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB02300",
+    "drugbank": "https://go.drugbank.com/drugs/DB02300",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/112965-21-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Calcipotriol+OR+Vitamin+D3)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Calcipotriol+OR+Vitamin+D3)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB02300"
    },
    "pagina_pdf": 2
   },
@@ -1746,9 +1799,10 @@
    "pubmed": "PubMed",
    "id": "calcitriol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00136",
+    "drugbank": "https://go.drugbank.com/drugs/DB00136",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/32222-06-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Calcitriol+OR+Vitamin+D3)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Calcitriol+OR+Vitamin+D3)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00136"
    },
    "pagina_pdf": 2
   },
@@ -1773,9 +1827,10 @@
    "pubmed": "PubMed",
    "id": "canagliflozin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08907",
+    "drugbank": "https://go.drugbank.com/drugs/DB08907",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/842133-18-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Canagliflozin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Canagliflozin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08907"
    },
    "pagina_pdf": 2
   },
@@ -1800,9 +1855,10 @@
    "pubmed": "PubMed",
    "id": "candesartan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13919",
+    "drugbank": "https://go.drugbank.com/drugs/DB13919",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/139481-59-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Candesartan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Candesartan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13919"
    },
    "pagina_pdf": 3
   },
@@ -1865,9 +1921,10 @@
    "pubmed": "PubMed",
    "id": "cannabidiol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09061",
+    "drugbank": "https://go.drugbank.com/drugs/DB09061",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/13956-29-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cannabidiol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cannabidiol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09061"
    },
    "pagina_pdf": 3
   },
@@ -1896,9 +1953,10 @@
    "pubmed": "PubMed",
    "id": "captopril",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01197",
+    "drugbank": "https://go.drugbank.com/drugs/DB01197",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/62571-86-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Captopril)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Captopril)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01197"
    },
    "pagina_pdf": 3
   },
@@ -1923,9 +1981,10 @@
    "pubmed": "PubMed",
    "id": "carbimazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00389",
+    "drugbank": "https://go.drugbank.com/drugs/DB00389",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22232-54-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Carbimazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Carbimazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00389"
    },
    "pagina_pdf": 3
   },
@@ -1950,9 +2009,10 @@
    "pubmed": "PubMed",
    "id": "carglumic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06775",
+    "drugbank": "https://go.drugbank.com/drugs/DB06775",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1188-38-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Carglumic+Acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Carglumic+Acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06775"
    },
    "pagina_pdf": 3
   },
@@ -1995,9 +2055,10 @@
    "pubmed": "PubMed",
    "id": "carvedilol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01136",
+    "drugbank": "https://go.drugbank.com/drugs/DB01136",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72956-09-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Carvedilol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Carvedilol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01136"
    },
    "pagina_pdf": 3
   },
@@ -2028,9 +2089,10 @@
    "pubmed": "PubMed",
    "id": "celecoxib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00482",
+    "drugbank": "https://go.drugbank.com/drugs/DB00482",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/169590-42-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Celecoxib)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Celecoxib)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00482"
    },
    "pagina_pdf": 3
   },
@@ -2059,9 +2121,10 @@
    "pubmed": "PubMed",
    "id": "cephalexin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00567",
+    "drugbank": "https://go.drugbank.com/drugs/DB00567",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15686-71-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cephalexin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cephalexin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00567"
    },
    "pagina_pdf": 3
   },
@@ -2088,9 +2151,10 @@
    "pubmed": "PubMed",
    "id": "chloramphenicol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00446",
+    "drugbank": "https://go.drugbank.com/drugs/DB00446",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/56-75-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Chloramphenicol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Chloramphenicol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00446"
    },
    "pagina_pdf": 3
   },
@@ -2122,9 +2186,10 @@
    "pubmed": "PubMed",
    "id": "chloroquine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00608",
+    "drugbank": "https://go.drugbank.com/drugs/DB00608",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/54-05-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Chloroquine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Chloroquine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00608"
    },
    "pagina_pdf": 3
   },
@@ -2172,9 +2237,10 @@
    "pubmed": "PubMed",
    "id": "chlorpromazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00477",
+    "drugbank": "https://go.drugbank.com/drugs/DB00477",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-53-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Chlorpromazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Chlorpromazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00477"
    },
    "pagina_pdf": 3
   },
@@ -2199,9 +2265,10 @@
    "pubmed": "PubMed",
    "id": "cholecalciferol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00169",
+    "drugbank": "https://go.drugbank.com/drugs/DB00169",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/67-97-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cholecalciferol+OR+Colecalciferol+OR++Vitamin+D3)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cholecalciferol+OR+Colecalciferol+OR++Vitamin+D3)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00169"
    },
    "pagina_pdf": 3
   },
@@ -2226,7 +2293,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cholera+Vaccine+OR+Vibrio+cholerae+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cholera+Vaccine+OR+Vibrio+cholerae+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 3
   },
@@ -2251,9 +2319,10 @@
    "pubmed": "PubMed",
    "id": "cidofovir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00369",
+    "drugbank": "https://go.drugbank.com/drugs/DB00369",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/113852-37-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cidofovir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cidofovir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00369"
    },
    "pagina_pdf": 3
   },
@@ -2279,9 +2348,10 @@
    "pubmed": "PubMed",
    "id": "cilnidipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09232",
+    "drugbank": "https://go.drugbank.com/drugs/DB09232",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/132203-70-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cilnidipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cilnidipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09232"
    },
    "pagina_pdf": 3
   },
@@ -2306,9 +2376,10 @@
    "pubmed": "PubMed",
    "id": "cilostazol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01166",
+    "drugbank": "https://go.drugbank.com/drugs/DB01166",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73963-72-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cilostazol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cilostazol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01166"
    },
    "pagina_pdf": 3
   },
@@ -2333,9 +2404,10 @@
    "pubmed": "PubMed",
    "id": "cimetidine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00501",
+    "drugbank": "https://go.drugbank.com/drugs/DB00501",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/51481-61-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cimetidine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cimetidine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00501"
    },
    "pagina_pdf": 3
   },
@@ -2371,9 +2443,10 @@
    "pubmed": "PubMed",
    "id": "ciprofloxacin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00537",
+    "drugbank": "https://go.drugbank.com/drugs/DB00537",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85721-33-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ciprofloxacin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ciprofloxacin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00537"
    },
    "pagina_pdf": 3
   },
@@ -2399,9 +2472,10 @@
    "pubmed": "PubMed",
    "id": "citalopram",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00215",
+    "drugbank": "https://go.drugbank.com/drugs/DB00215",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/59729-33-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Citalopram)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Citalopram)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00215"
    },
    "pagina_pdf": 3
   },
@@ -2429,9 +2503,10 @@
    "pubmed": "PubMed",
    "id": "clarithromycin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01211",
+    "drugbank": "https://go.drugbank.com/drugs/DB01211",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/81103-11-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clarithromycin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clarithromycin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01211"
    },
    "pagina_pdf": 3
   },
@@ -2456,9 +2531,10 @@
    "pubmed": "PubMed",
    "id": "clemastine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00283",
+    "drugbank": "https://go.drugbank.com/drugs/DB00283",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15686-51-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clemastine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clemastine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00283"
    },
    "pagina_pdf": 3
   },
@@ -2483,9 +2559,10 @@
    "pubmed": "PubMed",
    "id": "clioquinol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04815",
+    "drugbank": "https://go.drugbank.com/drugs/DB04815",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/130-26-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clioquinol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clioquinol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04815"
    },
    "pagina_pdf": 3
   },
@@ -2512,9 +2589,10 @@
    "pubmed": "PubMed",
    "id": "clodronic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00720",
+    "drugbank": "https://go.drugbank.com/drugs/DB00720",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10596-23-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clodronic+Acid+OR+Clodronate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clodronic+Acid+OR+Clodronate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00720"
    },
    "pagina_pdf": 3
   },
@@ -2540,9 +2618,10 @@
    "pubmed": "PubMed",
    "id": "clofazimine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00845",
+    "drugbank": "https://go.drugbank.com/drugs/DB00845",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2030-63-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clofazimine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clofazimine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00845"
    },
    "pagina_pdf": 3
   },
@@ -2565,9 +2644,10 @@
    "pubmed": "PubMed",
    "id": "clofoctol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13237",
+    "drugbank": "https://go.drugbank.com/drugs/DB13237",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/37693-01-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clofoctol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clofoctol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13237"
    },
    "pagina_pdf": 3
   },
@@ -2593,9 +2673,10 @@
    "pubmed": "PubMed",
    "id": "clomifene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00882",
+    "drugbank": "https://go.drugbank.com/drugs/DB00882",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/911-45-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clomifene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clomifene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00882"
    },
    "pagina_pdf": 3
   },
@@ -2625,9 +2706,10 @@
    "pubmed": "PubMed",
    "id": "clomipramine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01242",
+    "drugbank": "https://go.drugbank.com/drugs/DB01242",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/303-49-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clomipramine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clomipramine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01242"
    },
    "pagina_pdf": 3
   },
@@ -2652,9 +2734,10 @@
    "pubmed": "PubMed",
    "id": "clopidogrel",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00758",
+    "drugbank": "https://go.drugbank.com/drugs/DB00758",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/113665-84-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clopidogrel)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clopidogrel)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00758"
    },
    "pagina_pdf": 4
   },
@@ -2683,9 +2766,10 @@
    "pubmed": "PubMed",
    "id": "clotrimazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00257",
+    "drugbank": "https://go.drugbank.com/drugs/DB00257",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/23593-75-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clotrimazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Clotrimazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00257"
    },
    "pagina_pdf": 4
   },
@@ -2710,9 +2794,10 @@
    "pubmed": "PubMed",
    "id": "colchicine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01394",
+    "drugbank": "https://go.drugbank.com/drugs/DB01394",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/64-86-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Colchicine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Colchicine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01394"
    },
    "pagina_pdf": 4
   },
@@ -2738,9 +2823,10 @@
    "pubmed": "PubMed",
    "id": "cromoglicic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01003",
+    "drugbank": "https://go.drugbank.com/drugs/DB01003",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16110-51-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cromoglicic+Acid+OR+Cromolyn+OR++Cromoglycate+OR++Cromoglicate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cromoglicic+Acid+OR+Cromolyn+OR++Cromoglycate+OR++Cromoglicate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01003"
    },
    "pagina_pdf": 4
   },
@@ -2769,9 +2855,10 @@
    "pubmed": "PubMed",
    "id": "cyclosporine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00091",
+    "drugbank": "https://go.drugbank.com/drugs/DB00091",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/59865-13-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cyclosporine+OR+Cyclosporin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cyclosporine+OR+Cyclosporin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00091"
    },
    "pagina_pdf": 4
   },
@@ -2804,9 +2891,10 @@
    "pubmed": "PubMed",
    "id": "cyproheptadine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00434",
+    "drugbank": "https://go.drugbank.com/drugs/DB00434",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/129-03-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cyproheptadine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Cyproheptadine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00434"
    },
    "pagina_pdf": 4
   },
@@ -2833,9 +2921,10 @@
    "pubmed": "PubMed",
    "id": "dalteparin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06779",
+    "drugbank": "https://go.drugbank.com/drugs/DB06779",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9005-49-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dalteparin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dalteparin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06779"
    },
    "pagina_pdf": 4
   },
@@ -2865,9 +2954,10 @@
    "pubmed": "PubMed",
    "id": "danazol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01406",
+    "drugbank": "https://go.drugbank.com/drugs/DB01406",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/17230-88-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Danazol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Danazol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01406"
    },
    "pagina_pdf": 4
   },
@@ -2892,9 +2982,10 @@
    "pubmed": "PubMed",
    "id": "dapagliflozin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06292",
+    "drugbank": "https://go.drugbank.com/drugs/DB06292",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/461432-26-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dapagliflozin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dapagliflozin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06292"
    },
    "pagina_pdf": 4
   },
@@ -2920,9 +3011,10 @@
    "pubmed": "PubMed",
    "id": "dapsone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00250",
+    "drugbank": "https://go.drugbank.com/drugs/DB00250",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/80-08-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dapsone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dapsone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00250"
    },
    "pagina_pdf": 4
   },
@@ -2945,9 +3037,10 @@
    "pubmed": "PubMed",
    "id": "deferasirox",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01609",
+    "drugbank": "https://go.drugbank.com/drugs/DB01609",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/201530-41-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Deferasirox)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Deferasirox)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01609"
    },
    "pagina_pdf": 4
   },
@@ -2970,9 +3063,10 @@
    "pubmed": "PubMed",
    "id": "deferiprone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08826",
+    "drugbank": "https://go.drugbank.com/drugs/DB08826",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/30652-11-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Deferiprone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Deferiprone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08826"
    },
    "pagina_pdf": 4
   },
@@ -2997,9 +3091,10 @@
    "pubmed": "PubMed",
    "id": "deferoxamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00746",
+    "drugbank": "https://go.drugbank.com/drugs/DB00746",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/70-51-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Deferoxamine+OR+Desferrioxamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Deferoxamine+OR+Desferrioxamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00746"
    },
    "pagina_pdf": 4
   },
@@ -3026,9 +3121,10 @@
    "pubmed": "PubMed",
    "id": "defibrotide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04932",
+    "drugbank": "https://go.drugbank.com/drugs/DB04932",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/83712-60-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Defibrotide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Defibrotide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04932"
    },
    "pagina_pdf": 4
   },
@@ -3053,9 +3149,10 @@
    "pubmed": "PubMed",
    "id": "desloratadine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00967",
+    "drugbank": "https://go.drugbank.com/drugs/DB00967",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/100643-71-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Desloratadine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Desloratadine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00967"
    },
    "pagina_pdf": 4
   },
@@ -3083,9 +3180,10 @@
    "pubmed": "PubMed",
    "id": "desmopressin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00035",
+    "drugbank": "https://go.drugbank.com/drugs/DB00035",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16679-58-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Desmopressin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Desmopressin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00035"
    },
    "pagina_pdf": 4
   },
@@ -3111,9 +3209,10 @@
    "pubmed": "PubMed",
    "id": "diazoxide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01119",
+    "drugbank": "https://go.drugbank.com/drugs/DB01119",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/364-98-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diazoxide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diazoxide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01119"
    },
    "pagina_pdf": 4
   },
@@ -3139,9 +3238,10 @@
    "pubmed": "PubMed",
    "id": "diclofenac",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00586",
+    "drugbank": "https://go.drugbank.com/drugs/DB00586",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15307-86-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diclofenac)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diclofenac)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00586"
    },
    "pagina_pdf": 4
   },
@@ -3167,9 +3267,10 @@
    "pubmed": "PubMed",
    "id": "diflunisal",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00861",
+    "drugbank": "https://go.drugbank.com/drugs/DB00861",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22494-42-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diflunisal)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diflunisal)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00861"
    },
    "pagina_pdf": 4
   },
@@ -3199,9 +3300,10 @@
    "pubmed": "PubMed",
    "id": "digitoxin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01396",
+    "drugbank": "https://go.drugbank.com/drugs/DB01396",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71-63-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Digitoxin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Digitoxin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01396"
    },
    "pagina_pdf": 4
   },
@@ -3232,9 +3334,10 @@
    "pubmed": "PubMed",
    "id": "digoxin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00390",
+    "drugbank": "https://go.drugbank.com/drugs/DB00390",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/20830-75-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Digoxin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Digoxin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00390"
    },
    "pagina_pdf": 4
   },
@@ -3260,9 +3363,10 @@
    "pubmed": "PubMed",
    "id": "dimethyl-fumarate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08908",
+    "drugbank": "https://go.drugbank.com/drugs/DB08908",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/624-49-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dimethyl+Fumarate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dimethyl+Fumarate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08908"
    },
    "pagina_pdf": 4
   },
@@ -3287,7 +3391,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diphtheria+vaccine+OR+Diphtheria+Toxoid+OR++DTP+vaccine+OR++DT+vaccine+OR++Td+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Diphtheria+vaccine+OR+Diphtheria+Toxoid+OR++DTP+vaccine+OR++DT+vaccine+OR++Td+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 4
   },
@@ -3317,9 +3422,10 @@
    "pubmed": "PubMed",
    "id": "dipyridamole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00975",
+    "drugbank": "https://go.drugbank.com/drugs/DB00975",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-32-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dipyridamole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dipyridamole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00975"
    },
    "pagina_pdf": 4
   },
@@ -3346,9 +3452,10 @@
    "pubmed": "PubMed",
    "id": "disulfiram",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00822",
+    "drugbank": "https://go.drugbank.com/drugs/DB00822",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/97-77-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Disulfiram+OR+Antabuse)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Disulfiram+OR+Antabuse)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00822"
    },
    "pagina_pdf": 4
   },
@@ -3380,9 +3487,10 @@
    "pubmed": "PubMed",
    "id": "donepezil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00843",
+    "drugbank": "https://go.drugbank.com/drugs/DB00843",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/120014-06-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Donepezil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Donepezil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00843"
    },
    "pagina_pdf": 4
   },
@@ -3410,9 +3518,10 @@
    "pubmed": "PubMed",
    "id": "doxazosin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00590",
+    "drugbank": "https://go.drugbank.com/drugs/DB00590",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74191-85-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Doxazosin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Doxazosin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00590"
    },
    "pagina_pdf": 4
   },
@@ -3435,9 +3544,10 @@
    "pubmed": "PubMed",
    "id": "doxycycline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00254",
+    "drugbank": "https://go.drugbank.com/drugs/DB00254",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/564-25-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Doxycycline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Doxycycline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00254"
    },
    "pagina_pdf": 4
   },
@@ -3486,9 +3596,10 @@
    "pubmed": "PubMed",
    "id": "dronedarone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04855",
+    "drugbank": "https://go.drugbank.com/drugs/DB04855",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/141626-36-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dronedarone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dronedarone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04855"
    },
    "pagina_pdf": 5
   },
@@ -3515,9 +3626,10 @@
    "pubmed": "PubMed",
    "id": "dutasteride",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01126",
+    "drugbank": "https://go.drugbank.com/drugs/DB01126",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/164656-23-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dutasteride)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Dutasteride)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01126"
    },
    "pagina_pdf": 5
   },
@@ -3540,9 +3652,10 @@
    "pubmed": "PubMed",
    "id": "ebastine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB11742",
+    "drugbank": "https://go.drugbank.com/drugs/DB11742",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/90729-43-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ebastine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ebastine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB11742"
    },
    "pagina_pdf": 5
   },
@@ -3568,9 +3681,10 @@
    "pubmed": "PubMed",
    "id": "efavirenz",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00625",
+    "drugbank": "https://go.drugbank.com/drugs/DB00625",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/154598-52-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Efavirenz)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Efavirenz)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00625"
    },
    "pagina_pdf": 5
   },
@@ -3595,9 +3709,10 @@
    "pubmed": "PubMed",
    "id": "eltrombopag",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06210",
+    "drugbank": "https://go.drugbank.com/drugs/DB06210",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/496775-61-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Eltrombopag)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Eltrombopag)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06210"
    },
    "pagina_pdf": 5
   },
@@ -3620,9 +3735,10 @@
    "pubmed": "PubMed",
    "id": "emetine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13393",
+    "drugbank": "https://go.drugbank.com/drugs/DB13393",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/483-18-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Emetine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Emetine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13393"
    },
    "pagina_pdf": 5
   },
@@ -3647,9 +3763,10 @@
    "pubmed": "PubMed",
    "id": "enalapril",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00584",
+    "drugbank": "https://go.drugbank.com/drugs/DB00584",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75847-73-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Enalapril)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Enalapril)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00584"
    },
    "pagina_pdf": 5
   },
@@ -3677,9 +3794,10 @@
    "pubmed": "PubMed",
    "id": "enoxacin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00467",
+    "drugbank": "https://go.drugbank.com/drugs/DB00467",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74011-58-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Enoxacin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Enoxacin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00467"
    },
    "pagina_pdf": 5
   },
@@ -3706,9 +3824,10 @@
    "pubmed": "PubMed",
    "id": "enoxaparin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01225",
+    "drugbank": "https://go.drugbank.com/drugs/DB01225",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9005-49-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Enoxaparin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Enoxaparin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01225"
    },
    "pagina_pdf": 5
   },
@@ -3733,9 +3852,10 @@
    "pubmed": "PubMed",
    "id": "epalrestat",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB15293",
+    "drugbank": "https://go.drugbank.com/drugs/DB15293",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/82159-09-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Epalrestat)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Epalrestat)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB15293"
    },
    "pagina_pdf": 5
   },
@@ -3762,9 +3882,10 @@
    "pubmed": "PubMed",
    "id": "esomeprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00736",
+    "drugbank": "https://go.drugbank.com/drugs/DB00736",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/119141-88-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Esomeprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Esomeprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00736"
    },
    "pagina_pdf": 5
   },
@@ -3792,9 +3913,10 @@
    "pubmed": "PubMed",
    "id": "ethacrynic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00903",
+    "drugbank": "https://go.drugbank.com/drugs/DB00903",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-54-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ethacrynic+Acid+OR+Etacrynic+acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ethacrynic+Acid+OR+Etacrynic+acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00903"
    },
    "pagina_pdf": 5
   },
@@ -3821,9 +3943,10 @@
    "pubmed": "PubMed",
    "id": "etodolac",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00749",
+    "drugbank": "https://go.drugbank.com/drugs/DB00749",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/41340-25-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Etodolac)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Etodolac)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00749"
    },
    "pagina_pdf": 5
   },
@@ -3848,9 +3971,10 @@
    "pubmed": "PubMed",
    "id": "etoricoxib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01628",
+    "drugbank": "https://go.drugbank.com/drugs/DB01628",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/202409-33-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Etoricoxib)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Etoricoxib)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01628"
    },
    "pagina_pdf": 5
   },
@@ -3877,9 +4001,10 @@
    "pubmed": "PubMed",
    "id": "ezetimibe",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00973",
+    "drugbank": "https://go.drugbank.com/drugs/DB00973",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/163222-33-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ezetimibe)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ezetimibe)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00973"
    },
    "pagina_pdf": 5
   },
@@ -3904,9 +4029,10 @@
    "pubmed": "PubMed",
    "id": "famotidine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00927",
+    "drugbank": "https://go.drugbank.com/drugs/DB00927",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/76824-35-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Famotidine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Famotidine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00927"
    },
    "pagina_pdf": 5
   },
@@ -3934,9 +4060,10 @@
    "pubmed": "PubMed",
    "id": "fasudil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08162",
+    "drugbank": "https://go.drugbank.com/drugs/DB08162",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/103745-39-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fasudil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fasudil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08162"
    },
    "pagina_pdf": 5
   },
@@ -3973,9 +4100,10 @@
    "pubmed": "PubMed",
    "id": "felodipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01023",
+    "drugbank": "https://go.drugbank.com/drugs/DB01023",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72509-76-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Felodipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Felodipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01023"
    },
    "pagina_pdf": 5
   },
@@ -4002,9 +4130,10 @@
    "pubmed": "PubMed",
    "id": "fenofibrate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01039",
+    "drugbank": "https://go.drugbank.com/drugs/DB01039",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/49562-28-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fenofibrate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fenofibrate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01039"
    },
    "pagina_pdf": 5
   },
@@ -4036,9 +4165,10 @@
    "pubmed": "PubMed",
    "id": "fenoldopam",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00800",
+    "drugbank": "https://go.drugbank.com/drugs/DB00800",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/67227-56-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fenoldopam)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fenoldopam)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00800"
    },
    "pagina_pdf": 5
   },
@@ -4063,9 +4193,10 @@
    "pubmed": "PubMed",
    "id": "fexofenadine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00950",
+    "drugbank": "https://go.drugbank.com/drugs/DB00950",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/83799-24-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fexofenadine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fexofenadine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00950"
    },
    "pagina_pdf": 5
   },
@@ -4093,9 +4224,10 @@
    "pubmed": "PubMed",
    "id": "finasteride",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01216",
+    "drugbank": "https://go.drugbank.com/drugs/DB01216",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/98319-26-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Finasteride)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Finasteride)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01216"
    },
    "pagina_pdf": 5
   },
@@ -4126,9 +4258,10 @@
    "pubmed": "PubMed",
    "id": "fingolimod",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08868",
+    "drugbank": "https://go.drugbank.com/drugs/DB08868",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162359-55-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fingolimod)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fingolimod)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08868"
    },
    "pagina_pdf": 5
   },
@@ -4151,9 +4284,10 @@
    "pubmed": "PubMed",
    "id": "flubendazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08974",
+    "drugbank": "https://go.drugbank.com/drugs/DB08974",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/31430-15-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flubendazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flubendazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08974"
    },
    "pagina_pdf": 5
   },
@@ -4179,9 +4313,10 @@
    "pubmed": "PubMed",
    "id": "flucytosine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01099",
+    "drugbank": "https://go.drugbank.com/drugs/DB01099",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2022-85-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flucytosine+OR+5-Fluorocytosine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flucytosine+OR+5-Fluorocytosine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01099"
    },
    "pagina_pdf": 5
   },
@@ -4211,9 +4346,10 @@
    "pubmed": "PubMed",
    "id": "flunarizine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04841",
+    "drugbank": "https://go.drugbank.com/drugs/DB04841",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/52468-60-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flunarizine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flunarizine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04841"
    },
    "pagina_pdf": 5
   },
@@ -4244,9 +4380,10 @@
    "pubmed": "PubMed",
    "id": "fluoxetine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00472",
+    "drugbank": "https://go.drugbank.com/drugs/DB00472",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/54910-89-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluoxetine+OR+Prozac)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluoxetine+OR+Prozac)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00472"
    },
    "pagina_pdf": 5
   },
@@ -4277,9 +4414,10 @@
    "pubmed": "PubMed",
    "id": "fluphenazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00623",
+    "drugbank": "https://go.drugbank.com/drugs/DB00623",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/69-23-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluphenazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluphenazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00623"
    },
    "pagina_pdf": 5
   },
@@ -4305,9 +4443,10 @@
    "pubmed": "PubMed",
    "id": "flurbiprofen",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00712",
+    "drugbank": "https://go.drugbank.com/drugs/DB00712",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/5104-49-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flurbiprofen)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Flurbiprofen)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00712"
    },
    "pagina_pdf": 5
   },
@@ -4334,9 +4473,10 @@
    "pubmed": "PubMed",
    "id": "fluspirilene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04842",
+    "drugbank": "https://go.drugbank.com/drugs/DB04842",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1841-19-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluspirilene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluspirilene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04842"
    },
    "pagina_pdf": 5
   },
@@ -4362,9 +4502,10 @@
    "pubmed": "PubMed",
    "id": "fluvastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01095",
+    "drugbank": "https://go.drugbank.com/drugs/DB01095",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/93957-54-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluvastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluvastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01095"
    },
    "pagina_pdf": 5
   },
@@ -4390,9 +4531,10 @@
    "pubmed": "PubMed",
    "id": "fluvoxamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00176",
+    "drugbank": "https://go.drugbank.com/drugs/DB00176",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/54739-18-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluvoxamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fluvoxamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00176"
    },
    "pagina_pdf": 5
   },
@@ -4716,9 +4858,10 @@
    "pubmed": "PubMed",
    "id": "fostamatinib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12010",
+    "drugbank": "https://go.drugbank.com/drugs/DB12010",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/901119-35-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fostamatinib)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Fostamatinib)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12010"
    },
    "pagina_pdf": 6
   },
@@ -4743,9 +4886,10 @@
    "pubmed": "PubMed",
    "id": "ganciclovir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01004",
+    "drugbank": "https://go.drugbank.com/drugs/DB01004",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/82410-32-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ganciclovir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ganciclovir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01004"
    },
    "pagina_pdf": 6
   },
@@ -4778,9 +4922,10 @@
    "pubmed": "PubMed",
    "id": "glibenclamide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01016",
+    "drugbank": "https://go.drugbank.com/drugs/DB01016",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10238-21-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Glibenclamide+OR+Glyburide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Glibenclamide+OR+Glyburide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01016"
    },
    "pagina_pdf": 6
   },
@@ -4807,9 +4952,10 @@
    "pubmed": "PubMed",
    "id": "glipizide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01067",
+    "drugbank": "https://go.drugbank.com/drugs/DB01067",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/29094-61-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Glipizide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Glipizide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01067"
    },
    "pagina_pdf": 6
   },
@@ -4834,9 +4980,10 @@
    "pubmed": "PubMed",
    "id": "griseofulvin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00400",
+    "drugbank": "https://go.drugbank.com/drugs/DB00400",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/126-07-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Griseofulvin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Griseofulvin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00400"
    },
    "pagina_pdf": 6
   },
@@ -4878,9 +5025,10 @@
    "pubmed": "PubMed",
    "id": "haloperidol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00502",
+    "drugbank": "https://go.drugbank.com/drugs/DB00502",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/52-86-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Haloperidol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Haloperidol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00502"
    },
    "pagina_pdf": 6
   },
@@ -4905,7 +5053,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(HPV+vaccine+OR+Human+Papillomavirus+vaccine+OR++Papillomavirus+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(HPV+vaccine+OR+Human+Papillomavirus+vaccine+OR++Papillomavirus+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 6
   },
@@ -4932,9 +5081,10 @@
    "pubmed": "PubMed",
    "id": "hydralazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01275",
+    "drugbank": "https://go.drugbank.com/drugs/DB01275",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/86-54-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Hydralazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Hydralazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01275"
    },
    "pagina_pdf": 6
   },
@@ -4961,9 +5111,10 @@
    "pubmed": "PubMed",
    "id": "hydroxychloroquine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01611",
+    "drugbank": "https://go.drugbank.com/drugs/DB01611",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/118-42-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Hydroxychloroquine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Hydroxychloroquine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01611"
    },
    "pagina_pdf": 6
   },
@@ -4988,9 +5139,10 @@
    "pubmed": "PubMed",
    "id": "hymecromone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB07118",
+    "drugbank": "https://go.drugbank.com/drugs/DB07118",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/90-33-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Hymecromone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Hymecromone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB07118"
    },
    "pagina_pdf": 6
   },
@@ -5016,9 +5168,10 @@
    "pubmed": "PubMed",
    "id": "ibandronic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00710",
+    "drugbank": "https://go.drugbank.com/drugs/DB00710",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/114084-78-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ibandronic+Acid+OR+Ibandronate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ibandronic+Acid+OR+Ibandronate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00710"
    },
    "pagina_pdf": 6
   },
@@ -5047,9 +5200,10 @@
    "pubmed": "PubMed",
    "id": "ibudilast",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB05266",
+    "drugbank": "https://go.drugbank.com/drugs/DB05266",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50847-11-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ibudilast)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ibudilast)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB05266"
    },
    "pagina_pdf": 6
   },
@@ -5086,9 +5240,10 @@
    "pubmed": "PubMed",
    "id": "ibuprofen",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01050",
+    "drugbank": "https://go.drugbank.com/drugs/DB01050",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15687-27-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ibuprofen)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ibuprofen)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01050"
    },
    "pagina_pdf": 6
   },
@@ -5111,9 +5266,10 @@
    "pubmed": "PubMed",
    "id": "idebenone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09081",
+    "drugbank": "https://go.drugbank.com/drugs/DB09081",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58186-27-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Idebenone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Idebenone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09081"
    },
    "pagina_pdf": 6
   },
@@ -5161,9 +5317,10 @@
    "pubmed": "PubMed",
    "id": "imipramine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00458",
+    "drugbank": "https://go.drugbank.com/drugs/DB00458",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-49-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Imipramine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Imipramine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00458"
    },
    "pagina_pdf": 7
   },
@@ -5189,9 +5346,10 @@
    "pubmed": "PubMed",
    "id": "indinavir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00224",
+    "drugbank": "https://go.drugbank.com/drugs/DB00224",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/150378-17-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Indinavir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Indinavir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00224"
    },
    "pagina_pdf": 7
   },
@@ -5226,9 +5384,10 @@
    "pubmed": "PubMed",
    "id": "indomethacin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00328",
+    "drugbank": "https://go.drugbank.com/drugs/DB00328",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/53-86-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Indomethacin+OR+Indometacin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Indomethacin+OR+Indometacin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00328"
    },
    "pagina_pdf": 7
   },
@@ -5253,7 +5412,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Influenza+vaccine+OR+Flu+vaccine+OR++influenzavirus+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Influenza+vaccine+OR+Flu+vaccine+OR++influenzavirus+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 7
   },
@@ -5279,9 +5439,10 @@
    "pubmed": "PubMed",
    "id": "irbesartan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01029",
+    "drugbank": "https://go.drugbank.com/drugs/DB01029",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/138402-11-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Irbesartan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Irbesartan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01029"
    },
    "pagina_pdf": 7
   },
@@ -5307,9 +5468,10 @@
    "pubmed": "PubMed",
    "id": "itraconazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01167",
+    "drugbank": "https://go.drugbank.com/drugs/DB01167",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/84625-61-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Itraconazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Itraconazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01167"
    },
    "pagina_pdf": 7
   },
@@ -5335,9 +5497,10 @@
    "pubmed": "PubMed",
    "id": "ivermectin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00602",
+    "drugbank": "https://go.drugbank.com/drugs/DB00602",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/70288-86-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ivermectin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ivermectin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00602"
    },
    "pagina_pdf": 7
   },
@@ -5375,9 +5538,10 @@
    "pubmed": "PubMed",
    "id": "ketamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01221",
+    "drugbank": "https://go.drugbank.com/drugs/DB01221",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6740-88-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01221"
    },
    "pagina_pdf": 7
   },
@@ -5409,9 +5573,10 @@
    "pubmed": "PubMed",
    "id": "ketoconazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01026",
+    "drugbank": "https://go.drugbank.com/drugs/DB01026",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/65277-42-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketoconazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketoconazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01026"
    },
    "pagina_pdf": 7
   },
@@ -5438,9 +5603,10 @@
    "pubmed": "PubMed",
    "id": "ketoprofen",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01009",
+    "drugbank": "https://go.drugbank.com/drugs/DB01009",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22071-15-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketoprofen)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketoprofen)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01009"
    },
    "pagina_pdf": 7
   },
@@ -5466,9 +5632,10 @@
    "pubmed": "PubMed",
    "id": "ketorolac",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00465",
+    "drugbank": "https://go.drugbank.com/drugs/DB00465",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74103-06-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketorolac)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ketorolac)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00465"
    },
    "pagina_pdf": 7
   },
@@ -5510,9 +5677,10 @@
    "pubmed": "PubMed",
    "id": "lamotrigine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00555",
+    "drugbank": "https://go.drugbank.com/drugs/DB00555",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/84057-84-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lamotrigine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lamotrigine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00555"
    },
    "pagina_pdf": 7
   },
@@ -5538,9 +5706,10 @@
    "pubmed": "PubMed",
    "id": "lansoprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00448",
+    "drugbank": "https://go.drugbank.com/drugs/DB00448",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/103577-45-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lansoprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lansoprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00448"
    },
    "pagina_pdf": 7
   },
@@ -5563,9 +5732,10 @@
    "pubmed": "PubMed",
    "id": "l-arginine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB17289",
+    "drugbank": "https://go.drugbank.com/drugs/DB17289",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74-79-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(L-Arginine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(L-Arginine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB17289"
    },
    "pagina_pdf": 7
   },
@@ -5592,9 +5762,10 @@
    "pubmed": "PubMed",
    "id": "leflunomide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01097",
+    "drugbank": "https://go.drugbank.com/drugs/DB01097",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75706-12-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Leflunomide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Leflunomide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01097"
    },
    "pagina_pdf": 7
   },
@@ -5625,9 +5796,10 @@
    "pubmed": "PubMed",
    "id": "levamisole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00848",
+    "drugbank": "https://go.drugbank.com/drugs/DB00848",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/14769-73-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levamisole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levamisole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00848"
    },
    "pagina_pdf": 7
   },
@@ -5654,9 +5826,10 @@
    "pubmed": "PubMed",
    "id": "levetiracetam",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01202",
+    "drugbank": "https://go.drugbank.com/drugs/DB01202",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/102767-28-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levetiracetam)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levetiracetam)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01202"
    },
    "pagina_pdf": 7
   },
@@ -5684,9 +5857,10 @@
    "pubmed": "PubMed",
    "id": "levofloxacin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01137",
+    "drugbank": "https://go.drugbank.com/drugs/DB01137",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/100986-85-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levofloxacin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levofloxacin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01137"
    },
    "pagina_pdf": 7
   },
@@ -5716,9 +5890,10 @@
    "pubmed": "PubMed",
    "id": "levonorgestrel",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00367",
+    "drugbank": "https://go.drugbank.com/drugs/DB00367",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/797-63-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levonorgestrel)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Levonorgestrel)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00367"
    },
    "pagina_pdf": 7
   },
@@ -5745,9 +5920,10 @@
    "pubmed": "PubMed",
    "id": "l-glutamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00130",
+    "drugbank": "https://go.drugbank.com/drugs/DB00130",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/56-85-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(L-Glutamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(L-Glutamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00130"
    },
    "pagina_pdf": 7
   },
@@ -5779,9 +5955,10 @@
    "pubmed": "PubMed",
    "id": "lidocaine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00281",
+    "drugbank": "https://go.drugbank.com/drugs/DB00281",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/137-58-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lidocaine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lidocaine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00281"
    },
    "pagina_pdf": 7
   },
@@ -5806,9 +5983,10 @@
    "pubmed": "PubMed",
    "id": "linagliptin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08882",
+    "drugbank": "https://go.drugbank.com/drugs/DB08882",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/668270-12-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Linagliptin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Linagliptin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08882"
    },
    "pagina_pdf": 7
   },
@@ -5835,9 +6013,10 @@
    "pubmed": "PubMed",
    "id": "liothyronine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00279",
+    "drugbank": "https://go.drugbank.com/drugs/DB00279",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6893-02-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Liothyronine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Liothyronine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00279"
    },
    "pagina_pdf": 7
   },
@@ -5862,9 +6041,10 @@
    "pubmed": "PubMed",
    "id": "liraglutide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06655",
+    "drugbank": "https://go.drugbank.com/drugs/DB06655",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/204656-20-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Liraglutide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Liraglutide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06655"
    },
    "pagina_pdf": 7
   },
@@ -5889,7 +6069,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lithium)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lithium)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 7
   },
@@ -5914,9 +6095,10 @@
    "pubmed": "PubMed",
    "id": "lomitapide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08827",
+    "drugbank": "https://go.drugbank.com/drugs/DB08827",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/182431-12-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lomitapide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lomitapide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08827"
    },
    "pagina_pdf": 7
   },
@@ -5947,9 +6129,10 @@
    "pubmed": "PubMed",
    "id": "loperamide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00836",
+    "drugbank": "https://go.drugbank.com/drugs/DB00836",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/53179-11-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Loperamide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Loperamide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00836"
    },
    "pagina_pdf": 7
   },
@@ -5974,9 +6157,10 @@
    "pubmed": "PubMed",
    "id": "lopinavir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01601",
+    "drugbank": "https://go.drugbank.com/drugs/DB01601",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/192725-17-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lopinavir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lopinavir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01601"
    },
    "pagina_pdf": 7
   },
@@ -6002,9 +6186,10 @@
    "pubmed": "PubMed",
    "id": "loratadine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00455",
+    "drugbank": "https://go.drugbank.com/drugs/DB00455",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/79794-75-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Loratadine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Loratadine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00455"
    },
    "pagina_pdf": 7
   },
@@ -6030,9 +6215,10 @@
    "pubmed": "PubMed",
    "id": "losartan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00678",
+    "drugbank": "https://go.drugbank.com/drugs/DB00678",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/114798-26-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Losartan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Losartan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00678"
    },
    "pagina_pdf": 7
   },
@@ -6059,9 +6245,10 @@
    "pubmed": "PubMed",
    "id": "lovastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00227",
+    "drugbank": "https://go.drugbank.com/drugs/DB00227",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/75330-75-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lovastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Lovastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00227"
    },
    "pagina_pdf": 7
   },
@@ -6087,9 +6274,10 @@
    "pubmed": "PubMed",
    "id": "loxoprofen",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09212",
+    "drugbank": "https://go.drugbank.com/drugs/DB09212",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/68767-14-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Loxoprofen)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Loxoprofen)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09212"
    },
    "pagina_pdf": 7
   },
@@ -6115,9 +6303,10 @@
    "pubmed": "PubMed",
    "id": "macitentan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08932",
+    "drugbank": "https://go.drugbank.com/drugs/DB08932",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/441798-33-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Macitentan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Macitentan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08932"
    },
    "pagina_pdf": 7
   },
@@ -6148,9 +6337,10 @@
    "pubmed": "PubMed",
    "id": "manidipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09238",
+    "drugbank": "https://go.drugbank.com/drugs/DB09238",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/89226-50-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Manidipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Manidipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09238"
    },
    "pagina_pdf": 8
   },
@@ -6187,9 +6377,10 @@
    "pubmed": "PubMed",
    "id": "maprotiline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00934",
+    "drugbank": "https://go.drugbank.com/drugs/DB00934",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10262-69-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Maprotiline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Maprotiline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00934"
    },
    "pagina_pdf": 8
   },
@@ -6214,9 +6405,10 @@
    "pubmed": "PubMed",
    "id": "maraviroc",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04835",
+    "drugbank": "https://go.drugbank.com/drugs/DB04835",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/376348-65-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Maraviroc)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Maraviroc)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04835"
    },
    "pagina_pdf": 8
   },
@@ -6241,7 +6433,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Measles+vaccine+OR+MMR+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Measles+vaccine+OR+MMR+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 8
   },
@@ -6267,9 +6460,10 @@
    "pubmed": "PubMed",
    "id": "mebendazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00643",
+    "drugbank": "https://go.drugbank.com/drugs/DB00643",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/31431-39-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mebendazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mebendazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00643"
    },
    "pagina_pdf": 8
   },
@@ -6295,9 +6489,10 @@
    "pubmed": "PubMed",
    "id": "meclizine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00737",
+    "drugbank": "https://go.drugbank.com/drugs/DB00737",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/569-65-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Meclizine+OR+Meclozine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Meclizine+OR+Meclozine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00737"
    },
    "pagina_pdf": 8
   },
@@ -6326,9 +6521,10 @@
    "pubmed": "PubMed",
    "id": "meclofenamate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00939",
+    "drugbank": "https://go.drugbank.com/drugs/DB00939",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/644-62-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Meclofenamate+OR+Meclofenamic+Acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Meclofenamate+OR+Meclofenamic+Acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00939"
    },
    "pagina_pdf": 8
   },
@@ -6354,9 +6550,10 @@
    "pubmed": "PubMed",
    "id": "mefenamic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00784",
+    "drugbank": "https://go.drugbank.com/drugs/DB00784",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/61-68-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mefenamic+Acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mefenamic+Acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00784"
    },
    "pagina_pdf": 8
   },
@@ -6381,9 +6578,10 @@
    "pubmed": "PubMed",
    "id": "mefloquine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00358",
+    "drugbank": "https://go.drugbank.com/drugs/DB00358",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/53230-10-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mefloquine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mefloquine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00358"
    },
    "pagina_pdf": 8
   },
@@ -6409,9 +6607,10 @@
    "pubmed": "PubMed",
    "id": "megestrol-acetate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00351",
+    "drugbank": "https://go.drugbank.com/drugs/DB00351",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/595-33-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Megestrol+Acetate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Megestrol+Acetate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00351"
    },
    "pagina_pdf": 8
   },
@@ -6445,9 +6644,10 @@
    "pubmed": "PubMed",
    "id": "melatonin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01065",
+    "drugbank": "https://go.drugbank.com/drugs/DB01065",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73-31-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Melatonin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Melatonin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01065"
    },
    "pagina_pdf": 8
   },
@@ -6473,9 +6673,10 @@
    "pubmed": "PubMed",
    "id": "meloxicam",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00814",
+    "drugbank": "https://go.drugbank.com/drugs/DB00814",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/71125-38-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Meloxicam)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Meloxicam)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00814"
    },
    "pagina_pdf": 8
   },
@@ -6505,9 +6706,10 @@
    "pubmed": "PubMed",
    "id": "memantine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01043",
+    "drugbank": "https://go.drugbank.com/drugs/DB01043",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/19982-08-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Memantine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Memantine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01043"
    },
    "pagina_pdf": 8
   },
@@ -6542,9 +6744,10 @@
    "pubmed": "PubMed",
    "id": "menadione",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00170",
+    "drugbank": "https://go.drugbank.com/drugs/DB00170",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-27-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Menadione+OR+Vitamin+K3)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Menadione+OR+Vitamin+K3)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00170"
    },
    "pagina_pdf": 8
   },
@@ -6567,9 +6770,10 @@
    "pubmed": "PubMed",
    "id": "menatetrenone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12148",
+    "drugbank": "https://go.drugbank.com/drugs/DB12148",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/863-61-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Menatetrenone+OR+Menaquinone-4+OR++MK-4)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Menatetrenone+OR+Menaquinone-4+OR++MK-4)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12148"
    },
    "pagina_pdf": 8
   },
@@ -6597,9 +6801,10 @@
    "pubmed": "PubMed",
    "id": "mepacrine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01103",
+    "drugbank": "https://go.drugbank.com/drugs/DB01103",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/83-89-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mepacrine+OR+Quinacrine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mepacrine+OR+Quinacrine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01103"
    },
    "pagina_pdf": 8
   },
@@ -6624,9 +6829,10 @@
    "pubmed": "PubMed",
    "id": "mepyramine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06691",
+    "drugbank": "https://go.drugbank.com/drugs/DB06691",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91-84-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mepyramine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mepyramine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06691"
    },
    "pagina_pdf": 8
   },
@@ -6657,9 +6863,10 @@
    "pubmed": "PubMed",
    "id": "mesalazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00244",
+    "drugbank": "https://go.drugbank.com/drugs/DB00244",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/89-57-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mesalazine+OR+Mesalamine+OR++5-aminosalicylic+acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mesalazine+OR+Mesalamine+OR++5-aminosalicylic+acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00244"
    },
    "pagina_pdf": 8
   },
@@ -6688,9 +6895,10 @@
    "pubmed": "PubMed",
    "id": "metformin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00331",
+    "drugbank": "https://go.drugbank.com/drugs/DB00331",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/657-24-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metformin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metformin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00331"
    },
    "pagina_pdf": 8
   },
@@ -6719,9 +6927,10 @@
    "pubmed": "PubMed",
    "id": "methazolamide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00703",
+    "drugbank": "https://go.drugbank.com/drugs/DB00703",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/554-57-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methazolamide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methazolamide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00703"
    },
    "pagina_pdf": 8
   },
@@ -6746,9 +6955,10 @@
    "pubmed": "PubMed",
    "id": "methimazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00763",
+    "drugbank": "https://go.drugbank.com/drugs/DB00763",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/60-56-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methimazole+OR+Thiamazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methimazole+OR+Thiamazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00763"
    },
    "pagina_pdf": 8
   },
@@ -6774,9 +6984,10 @@
    "pubmed": "PubMed",
    "id": "methylene-blue",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09241",
+    "drugbank": "https://go.drugbank.com/drugs/DB09241",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/61-73-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methylene+Blue+OR+Methylthioninium+chloride)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methylene+Blue+OR+Methylthioninium+chloride)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09241"
    },
    "pagina_pdf": 8
   },
@@ -6803,9 +7014,10 @@
    "pubmed": "PubMed",
    "id": "methylnaltrexone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06800",
+    "drugbank": "https://go.drugbank.com/drugs/DB06800",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/916055-93-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methylnaltrexone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Methylnaltrexone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06800"
    },
    "pagina_pdf": 8
   },
@@ -6833,9 +7045,10 @@
    "pubmed": "PubMed",
    "id": "metoclopramide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01233",
+    "drugbank": "https://go.drugbank.com/drugs/DB01233",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/364-62-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metoclopramide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metoclopramide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01233"
    },
    "pagina_pdf": 8
   },
@@ -6860,9 +7073,10 @@
    "pubmed": "PubMed",
    "id": "metronidazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00916",
+    "drugbank": "https://go.drugbank.com/drugs/DB00916",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/443-48-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metronidazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metronidazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00916"
    },
    "pagina_pdf": 8
   },
@@ -6888,9 +7102,10 @@
    "pubmed": "PubMed",
    "id": "metyrapone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01011",
+    "drugbank": "https://go.drugbank.com/drugs/DB01011",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/54-36-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metyrapone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Metyrapone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01011"
    },
    "pagina_pdf": 8
   },
@@ -6922,9 +7137,10 @@
    "pubmed": "PubMed",
    "id": "miconazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01110",
+    "drugbank": "https://go.drugbank.com/drugs/DB01110",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22916-47-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Miconazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Miconazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01110"
    },
    "pagina_pdf": 8
   },
@@ -6952,9 +7168,10 @@
    "pubmed": "PubMed",
    "id": "midazolam",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00683",
+    "drugbank": "https://go.drugbank.com/drugs/DB00683",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/59467-70-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Midazolam)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Midazolam)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00683"
    },
    "pagina_pdf": 8
   },
@@ -6982,9 +7199,10 @@
    "pubmed": "PubMed",
    "id": "mifepristone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00834",
+    "drugbank": "https://go.drugbank.com/drugs/DB00834",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/84371-65-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mifepristone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mifepristone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00834"
    },
    "pagina_pdf": 8
   },
@@ -7010,9 +7228,10 @@
    "pubmed": "PubMed",
    "id": "miltefosine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09031",
+    "drugbank": "https://go.drugbank.com/drugs/DB09031",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58066-85-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Miltefosine+OR+Hexadecylphosphocholine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Miltefosine+OR+Hexadecylphosphocholine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09031"
    },
    "pagina_pdf": 8
   },
@@ -7047,9 +7266,10 @@
    "pubmed": "PubMed",
    "id": "minocycline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01017",
+    "drugbank": "https://go.drugbank.com/drugs/DB01017",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/10118-90-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Minocycline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Minocycline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01017"
    },
    "pagina_pdf": 8
   },
@@ -7076,9 +7296,10 @@
    "pubmed": "PubMed",
    "id": "minoxidil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00350",
+    "drugbank": "https://go.drugbank.com/drugs/DB00350",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/38304-91-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Minoxidil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Minoxidil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00350"
    },
    "pagina_pdf": 8
   },
@@ -7108,9 +7329,10 @@
    "pubmed": "PubMed",
    "id": "mirtazapine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00370",
+    "drugbank": "https://go.drugbank.com/drugs/DB00370",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/85650-52-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mirtazapine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mirtazapine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00370"
    },
    "pagina_pdf": 9
   },
@@ -7136,9 +7358,10 @@
    "pubmed": "PubMed",
    "id": "mometasone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00764",
+    "drugbank": "https://go.drugbank.com/drugs/DB00764",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/105102-22-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mometasone+OR+Mometasone+furoate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mometasone+OR+Mometasone+furoate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00764"
    },
    "pagina_pdf": 9
   },
@@ -7164,9 +7387,10 @@
    "pubmed": "PubMed",
    "id": "montelukast",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00471",
+    "drugbank": "https://go.drugbank.com/drugs/DB00471",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/158966-92-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Montelukast)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Montelukast)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00471"
    },
    "pagina_pdf": 9
   },
@@ -7191,7 +7415,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mumps+vaccine+OR+MMR+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mumps+vaccine+OR+MMR+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 9
   },
@@ -7217,9 +7442,10 @@
    "pubmed": "PubMed",
    "id": "mycophenolate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01024",
+    "drugbank": "https://go.drugbank.com/drugs/DB01024",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/24280-93-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mycophenolate+OR+Mycophenolic+acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Mycophenolate+OR+Mycophenolic+acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01024"
    },
    "pagina_pdf": 9
   },
@@ -7247,9 +7473,10 @@
    "pubmed": "PubMed",
    "id": "nadroparin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08813",
+    "drugbank": "https://go.drugbank.com/drugs/DB08813",
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nadroparin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nadroparin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08813"
    },
    "pagina_pdf": 9
   },
@@ -7274,9 +7501,10 @@
    "pubmed": "PubMed",
    "id": "naftopidil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12092",
+    "drugbank": "https://go.drugbank.com/drugs/DB12092",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/57149-07-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Naftopidil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Naftopidil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12092"
    },
    "pagina_pdf": 9
   },
@@ -7304,9 +7532,10 @@
    "pubmed": "PubMed",
    "id": "naltrexone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00704",
+    "drugbank": "https://go.drugbank.com/drugs/DB00704",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/16590-41-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Naltrexone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Naltrexone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00704"
    },
    "pagina_pdf": 9
   },
@@ -7334,9 +7563,10 @@
    "pubmed": "PubMed",
    "id": "naproxen",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00788",
+    "drugbank": "https://go.drugbank.com/drugs/DB00788",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/22204-53-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Naproxen)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Naproxen)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00788"
    },
    "pagina_pdf": 9
   },
@@ -7361,9 +7591,10 @@
    "pubmed": "PubMed",
    "id": "nelfinavir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00220",
+    "drugbank": "https://go.drugbank.com/drugs/DB00220",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/159989-64-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nelfinavir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nelfinavir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00220"
    },
    "pagina_pdf": 9
   },
@@ -7406,9 +7637,10 @@
    "pubmed": "PubMed",
    "id": "nicardipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00622",
+    "drugbank": "https://go.drugbank.com/drugs/DB00622",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/55985-32-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nicardipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nicardipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00622"
    },
    "pagina_pdf": 9
   },
@@ -7431,9 +7663,10 @@
    "pubmed": "PubMed",
    "id": "niclosamide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06803",
+    "drugbank": "https://go.drugbank.com/drugs/DB06803",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-65-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Niclosamide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Niclosamide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06803"
    },
    "pagina_pdf": 9
   },
@@ -7462,9 +7695,10 @@
    "pubmed": "PubMed",
    "id": "nicotinamide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB02701",
+    "drugbank": "https://go.drugbank.com/drugs/DB02701",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/98-92-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nicotinamide+OR+Niacinamide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nicotinamide+OR+Niacinamide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB02701"
    },
    "pagina_pdf": 9
   },
@@ -7496,9 +7730,10 @@
    "pubmed": "PubMed",
    "id": "nifedipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01115",
+    "drugbank": "https://go.drugbank.com/drugs/DB01115",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/21829-25-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nifedipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nifedipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01115"
    },
    "pagina_pdf": 9
   },
@@ -7521,9 +7756,10 @@
    "pubmed": "PubMed",
    "id": "nifuroxazide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13855",
+    "drugbank": "https://go.drugbank.com/drugs/DB13855",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/965-52-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nifuroxazide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nifuroxazide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13855"
    },
    "pagina_pdf": 9
   },
@@ -7546,9 +7782,10 @@
    "pubmed": "PubMed",
    "id": "nifurtimox",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB11820",
+    "drugbank": "https://go.drugbank.com/drugs/DB11820",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/23256-30-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nifurtimox)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nifurtimox)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB11820"
    },
    "pagina_pdf": 9
   },
@@ -7576,9 +7813,10 @@
    "pubmed": "PubMed",
    "id": "nimesulide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04743",
+    "drugbank": "https://go.drugbank.com/drugs/DB04743",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/51803-78-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nimesulide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nimesulide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04743"
    },
    "pagina_pdf": 9
   },
@@ -7612,9 +7850,10 @@
    "pubmed": "PubMed",
    "id": "nimodipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00393",
+    "drugbank": "https://go.drugbank.com/drugs/DB00393",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/66085-59-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nimodipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nimodipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00393"
    },
    "pagina_pdf": 9
   },
@@ -7643,9 +7882,10 @@
    "pubmed": "PubMed",
    "id": "nisoldipine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00401",
+    "drugbank": "https://go.drugbank.com/drugs/DB00401",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/63675-72-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nisoldipine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nisoldipine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00401"
    },
    "pagina_pdf": 9
   },
@@ -7670,9 +7910,10 @@
    "pubmed": "PubMed",
    "id": "nitazoxanide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00507",
+    "drugbank": "https://go.drugbank.com/drugs/DB00507",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/55981-09-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitazoxanide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitazoxanide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00507"
    },
    "pagina_pdf": 9
   },
@@ -7697,9 +7938,10 @@
    "pubmed": "PubMed",
    "id": "nitisinone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00348",
+    "drugbank": "https://go.drugbank.com/drugs/DB00348",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/104206-65-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitisinone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitisinone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00348"
    },
    "pagina_pdf": 9
   },
@@ -7727,9 +7969,10 @@
    "pubmed": "PubMed",
    "id": "nitroglycerin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00727",
+    "drugbank": "https://go.drugbank.com/drugs/DB00727",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/55-63-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitroglycerin+OR+Glyceryl+trinitrate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitroglycerin+OR+Glyceryl+trinitrate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00727"
    },
    "pagina_pdf": 9
   },
@@ -7754,9 +7997,10 @@
    "pubmed": "PubMed",
    "id": "nitroxoline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01422",
+    "drugbank": "https://go.drugbank.com/drugs/DB01422",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/4008-48-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitroxoline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Nitroxoline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01422"
    },
    "pagina_pdf": 9
   },
@@ -7779,9 +8023,10 @@
    "pubmed": "PubMed",
    "id": "norethandrolone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12787",
+    "drugbank": "https://go.drugbank.com/drugs/DB12787",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/52-78-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Norethandrolone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Norethandrolone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12787"
    },
    "pagina_pdf": 9
   },
@@ -7806,9 +8051,10 @@
    "pubmed": "PubMed",
    "id": "noscapine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06174",
+    "drugbank": "https://go.drugbank.com/drugs/DB06174",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/128-62-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Noscapine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Noscapine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06174"
    },
    "pagina_pdf": 9
   },
@@ -7833,9 +8079,10 @@
    "pubmed": "PubMed",
    "id": "obeticholic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB05990",
+    "drugbank": "https://go.drugbank.com/drugs/DB05990",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/459789-99-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Obeticholic+Acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Obeticholic+Acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB05990"
    },
    "pagina_pdf": 9
   },
@@ -7879,9 +8126,10 @@
    "pubmed": "PubMed",
    "id": "olanzapine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00334",
+    "drugbank": "https://go.drugbank.com/drugs/DB00334",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/132539-06-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Olanzapine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Olanzapine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00334"
    },
    "pagina_pdf": 9
   },
@@ -7906,9 +8154,10 @@
    "pubmed": "PubMed",
    "id": "olmesartan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00275",
+    "drugbank": "https://go.drugbank.com/drugs/DB00275",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/144689-24-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Olmesartan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Olmesartan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00275"
    },
    "pagina_pdf": 9
   },
@@ -7935,9 +8184,10 @@
    "pubmed": "PubMed",
    "id": "olsalazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01250",
+    "drugbank": "https://go.drugbank.com/drugs/DB01250",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/15722-48-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Olsalazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Olsalazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01250"
    },
    "pagina_pdf": 9
   },
@@ -7971,9 +8221,10 @@
    "pubmed": "PubMed",
    "id": "omega-3",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13961",
+    "drugbank": "https://go.drugbank.com/drugs/DB13961",
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Omega+3+OR+Lovaza+OR++Fish+Oil+OR++Omacor+OR++eicosapentaenoic+acid+OR++docosahexaenoic+acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Omega+3+OR+Lovaza+OR++Fish+Oil+OR++Omacor+OR++eicosapentaenoic+acid+OR++docosahexaenoic+acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13961"
    },
    "pagina_pdf": 10
   },
@@ -8000,9 +8251,10 @@
    "pubmed": "PubMed",
    "id": "omeprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00338",
+    "drugbank": "https://go.drugbank.com/drugs/DB00338",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/73590-58-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Omeprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Omeprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00338"
    },
    "pagina_pdf": 10
   },
@@ -8030,9 +8282,10 @@
    "pubmed": "PubMed",
    "id": "orlistat",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01083",
+    "drugbank": "https://go.drugbank.com/drugs/DB01083",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/96829-58-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Orlistat)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Orlistat)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01083"
    },
    "pagina_pdf": 10
   },
@@ -8058,9 +8311,10 @@
    "pubmed": "PubMed",
    "id": "ormeloxifene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13310",
+    "drugbank": "https://go.drugbank.com/drugs/DB13310",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/31477-60-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ormeloxifene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ormeloxifene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13310"
    },
    "pagina_pdf": 10
   },
@@ -8087,9 +8341,10 @@
    "pubmed": "PubMed",
    "id": "oseltamivir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00198",
+    "drugbank": "https://go.drugbank.com/drugs/DB00198",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/196618-13-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Oseltamivir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Oseltamivir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00198"
    },
    "pagina_pdf": 10
   },
@@ -8114,9 +8369,10 @@
    "pubmed": "PubMed",
    "id": "ospemifene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04938",
+    "drugbank": "https://go.drugbank.com/drugs/DB04938",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/128607-22-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ospemifene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ospemifene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04938"
    },
    "pagina_pdf": 10
   },
@@ -8143,9 +8399,10 @@
    "pubmed": "PubMed",
    "id": "ouabain",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01092",
+    "drugbank": "https://go.drugbank.com/drugs/DB01092",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/630-60-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ouabain)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ouabain)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01092"
    },
    "pagina_pdf": 10
   },
@@ -8171,9 +8428,10 @@
    "pubmed": "PubMed",
    "id": "oxcarbazepine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00776",
+    "drugbank": "https://go.drugbank.com/drugs/DB00776",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/28721-07-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Oxcarbazepine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Oxcarbazepine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00776"
    },
    "pagina_pdf": 10
   },
@@ -8201,9 +8459,10 @@
    "pubmed": "PubMed",
    "id": "pamidronic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00282",
+    "drugbank": "https://go.drugbank.com/drugs/DB00282",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/40391-99-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pamidronic+Acid+OR+Pamidronate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pamidronic+Acid+OR+Pamidronate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00282"
    },
    "pagina_pdf": 10
   },
@@ -8230,9 +8489,10 @@
    "pubmed": "PubMed",
    "id": "pantoprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00213",
+    "drugbank": "https://go.drugbank.com/drugs/DB00213",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/102625-70-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pantoprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pantoprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00213"
    },
    "pagina_pdf": 10
   },
@@ -8258,9 +8518,10 @@
    "pubmed": "PubMed",
    "id": "parecoxib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08439",
+    "drugbank": "https://go.drugbank.com/drugs/DB08439",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/198470-84-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Parecoxib)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Parecoxib)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08439"
    },
    "pagina_pdf": 10
   },
@@ -8285,9 +8546,10 @@
    "pubmed": "PubMed",
    "id": "paricalcitol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00910",
+    "drugbank": "https://go.drugbank.com/drugs/DB00910",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/131918-61-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Paricalcitol+OR+Vitamin+D2)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Paricalcitol+OR+Vitamin+D2)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00910"
    },
    "pagina_pdf": 10
   },
@@ -8323,9 +8585,10 @@
    "pubmed": "PubMed",
    "id": "paroxetine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00715",
+    "drugbank": "https://go.drugbank.com/drugs/DB00715",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/61869-08-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Paroxetine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Paroxetine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00715"
    },
    "pagina_pdf": 10
   },
@@ -8350,9 +8613,10 @@
    "pubmed": "PubMed",
    "id": "penfluridol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13791",
+    "drugbank": "https://go.drugbank.com/drugs/DB13791",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/26864-56-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Penfluridol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Penfluridol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13791"
    },
    "pagina_pdf": 10
   },
@@ -8378,9 +8642,10 @@
    "pubmed": "PubMed",
    "id": "pentamidine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00738",
+    "drugbank": "https://go.drugbank.com/drugs/DB00738",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/100-33-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pentamidine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pentamidine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00738"
    },
    "pagina_pdf": 10
   },
@@ -8408,9 +8673,10 @@
    "pubmed": "PubMed",
    "id": "pentoxifylline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00806",
+    "drugbank": "https://go.drugbank.com/drugs/DB00806",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6493-05-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pentoxifylline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pentoxifylline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00806"
    },
    "pagina_pdf": 10
   },
@@ -8438,9 +8704,10 @@
    "pubmed": "PubMed",
    "id": "perampanel",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08883",
+    "drugbank": "https://go.drugbank.com/drugs/DB08883",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/380917-97-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Perampanel)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Perampanel)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08883"
    },
    "pagina_pdf": 10
   },
@@ -8468,9 +8735,10 @@
    "pubmed": "PubMed",
    "id": "perhexiline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01074",
+    "drugbank": "https://go.drugbank.com/drugs/DB01074",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/6621-47-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Perhexiline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Perhexiline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01074"
    },
    "pagina_pdf": 10
   },
@@ -8497,9 +8765,10 @@
    "pubmed": "PubMed",
    "id": "perphenazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00850",
+    "drugbank": "https://go.drugbank.com/drugs/DB00850",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-39-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Perphenazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Perphenazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00850"
    },
    "pagina_pdf": 10
   },
@@ -8522,9 +8791,10 @@
    "pubmed": "PubMed",
    "id": "pertussis-vaccine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB15274",
+    "drugbank": "https://go.drugbank.com/drugs/DB15274",
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pertussis+vaccine+OR+DTP+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pertussis+vaccine+OR+DTP+vaccine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB15274"
    },
    "pagina_pdf": 10
   },
@@ -8555,9 +8825,10 @@
    "pubmed": "PubMed",
    "id": "phenelzine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00780",
+    "drugbank": "https://go.drugbank.com/drugs/DB00780",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/51-71-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenelzine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenelzine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00780"
    },
    "pagina_pdf": 10
   },
@@ -8590,9 +8861,10 @@
    "pubmed": "PubMed",
    "id": "phenoxybenzamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00925",
+    "drugbank": "https://go.drugbank.com/drugs/DB00925",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/59-96-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenoxybenzamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenoxybenzamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00925"
    },
    "pagina_pdf": 10
   },
@@ -8620,9 +8892,10 @@
    "pubmed": "PubMed",
    "id": "phentolamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00692",
+    "drugbank": "https://go.drugbank.com/drugs/DB00692",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-60-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phentolamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phentolamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00692"
    },
    "pagina_pdf": 10
   },
@@ -8645,9 +8918,10 @@
    "pubmed": "PubMed",
    "id": "phenylbutyrate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08909",
+    "drugbank": "https://go.drugbank.com/drugs/DB08909",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/611168-24-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenylbutyrate+OR+Glycerol+Phenylbutyrate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenylbutyrate+OR+Glycerol+Phenylbutyrate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08909"
    },
    "pagina_pdf": 10
   },
@@ -8681,9 +8955,10 @@
    "pubmed": "PubMed",
    "id": "phenytoin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00252",
+    "drugbank": "https://go.drugbank.com/drugs/DB00252",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/57-41-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenytoin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Phenytoin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00252"
    },
    "pagina_pdf": 10
   },
@@ -8711,9 +8986,10 @@
    "pubmed": "PubMed",
    "id": "pimozide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01100",
+    "drugbank": "https://go.drugbank.com/drugs/DB01100",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2062-78-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pimozide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pimozide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01100"
    },
    "pagina_pdf": 10
   },
@@ -8739,9 +9015,10 @@
    "pubmed": "PubMed",
    "id": "pioglitazone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01132",
+    "drugbank": "https://go.drugbank.com/drugs/DB01132",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/111025-46-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pioglitazone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pioglitazone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01132"
    },
    "pagina_pdf": 10
   },
@@ -8766,9 +9043,10 @@
    "pubmed": "PubMed",
    "id": "pirfenidone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04951",
+    "drugbank": "https://go.drugbank.com/drugs/DB04951",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/53179-13-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pirfenidone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pirfenidone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04951"
    },
    "pagina_pdf": 10
   },
@@ -8794,9 +9072,10 @@
    "pubmed": "PubMed",
    "id": "piroxicam",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00554",
+    "drugbank": "https://go.drugbank.com/drugs/DB00554",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/36322-90-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Piroxicam)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Piroxicam)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00554"
    },
    "pagina_pdf": 10
   },
@@ -8822,9 +9101,10 @@
    "pubmed": "PubMed",
    "id": "pitavastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08860",
+    "drugbank": "https://go.drugbank.com/drugs/DB08860",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/147511-69-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pitavastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pitavastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08860"
    },
    "pagina_pdf": 10
   },
@@ -8849,9 +9129,10 @@
    "pubmed": "PubMed",
    "id": "plerixafor",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06809",
+    "drugbank": "https://go.drugbank.com/drugs/DB06809",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/110078-46-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Plerixafor+OR+AMD3100)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Plerixafor+OR+AMD3100)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06809"
    },
    "pagina_pdf": 10
   },
@@ -8876,7 +9157,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pneumococcal+vaccine+OR+Pneumococcus+vaccine+OR++streptococcus+pneumoniae+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pneumococcal+vaccine+OR+Pneumococcus+vaccine+OR++streptococcus+pneumoniae+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 11
   },
@@ -8901,9 +9183,10 @@
    "pubmed": "PubMed",
    "id": "posaconazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01263",
+    "drugbank": "https://go.drugbank.com/drugs/DB01263",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/171228-49-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Posaconazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Posaconazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01263"
    },
    "pagina_pdf": 11
   },
@@ -8929,9 +9212,10 @@
    "pubmed": "PubMed",
    "id": "pravastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00175",
+    "drugbank": "https://go.drugbank.com/drugs/DB00175",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/81093-37-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pravastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pravastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00175"
    },
    "pagina_pdf": 11
   },
@@ -8962,9 +9246,10 @@
    "pubmed": "PubMed",
    "id": "prazosin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00457",
+    "drugbank": "https://go.drugbank.com/drugs/DB00457",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/19216-56-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Prazosin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Prazosin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00457"
    },
    "pagina_pdf": 11
   },
@@ -8992,9 +9277,10 @@
    "pubmed": "PubMed",
    "id": "prochlorperazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00433",
+    "drugbank": "https://go.drugbank.com/drugs/DB00433",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-38-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Prochlorperazine+OR+Prochlorperazine+dimaleate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Prochlorperazine+OR+Prochlorperazine+dimaleate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00433"
    },
    "pagina_pdf": 11
   },
@@ -9031,9 +9317,10 @@
    "pubmed": "PubMed",
    "id": "promethazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01069",
+    "drugbank": "https://go.drugbank.com/drugs/DB01069",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/60-87-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Promethazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Promethazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01069"
    },
    "pagina_pdf": 11
   },
@@ -9061,9 +9348,10 @@
    "pubmed": "PubMed",
    "id": "propafenone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01182",
+    "drugbank": "https://go.drugbank.com/drugs/DB01182",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/54063-53-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Propafenone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Propafenone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01182"
    },
    "pagina_pdf": 11
   },
@@ -9092,9 +9380,10 @@
    "pubmed": "PubMed",
    "id": "propofol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00818",
+    "drugbank": "https://go.drugbank.com/drugs/DB00818",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/2078-54-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Propofol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Propofol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00818"
    },
    "pagina_pdf": 11
   },
@@ -9123,9 +9412,10 @@
    "pubmed": "PubMed",
    "id": "propranolol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00571",
+    "drugbank": "https://go.drugbank.com/drugs/DB00571",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/525-66-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Propranolol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Propranolol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00571"
    },
    "pagina_pdf": 11
   },
@@ -9151,9 +9441,10 @@
    "pubmed": "PubMed",
    "id": "pyridoxine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00165",
+    "drugbank": "https://go.drugbank.com/drugs/DB00165",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/65-23-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyridoxine+OR+Vitamin+B6)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyridoxine+OR+Vitamin+B6)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00165"
    },
    "pagina_pdf": 11
   },
@@ -9180,9 +9471,10 @@
    "pubmed": "PubMed",
    "id": "pyrimethamine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00205",
+    "drugbank": "https://go.drugbank.com/drugs/DB00205",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-14-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyrimethamine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyrimethamine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00205"
    },
    "pagina_pdf": 11
   },
@@ -9205,9 +9497,10 @@
    "pubmed": "PubMed",
    "id": "pyronaridine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12975",
+    "drugbank": "https://go.drugbank.com/drugs/DB12975",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/74847-35-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyronaridine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyronaridine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12975"
    },
    "pagina_pdf": 11
   },
@@ -9230,9 +9523,10 @@
    "pubmed": "PubMed",
    "id": "pyrvinium-pamoate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06816",
+    "drugbank": "https://go.drugbank.com/drugs/DB06816",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/7187-62-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyrvinium+Pamoate+OR+Pyrvinium)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Pyrvinium+Pamoate+OR+Pyrvinium)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06816"
    },
    "pagina_pdf": 11
   },
@@ -9280,9 +9574,10 @@
    "pubmed": "PubMed",
    "id": "quetiapine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01224",
+    "drugbank": "https://go.drugbank.com/drugs/DB01224",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/111974-69-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Quetiapine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Quetiapine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01224"
    },
    "pagina_pdf": 11
   },
@@ -9307,9 +9602,10 @@
    "pubmed": "PubMed",
    "id": "rabeprazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01129",
+    "drugbank": "https://go.drugbank.com/drugs/DB01129",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/117976-89-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rabeprazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rabeprazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01129"
    },
    "pagina_pdf": 11
   },
@@ -9337,9 +9633,10 @@
    "pubmed": "PubMed",
    "id": "raloxifene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00481",
+    "drugbank": "https://go.drugbank.com/drugs/DB00481",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/84449-90-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Raloxifene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Raloxifene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00481"
    },
    "pagina_pdf": 11
   },
@@ -9365,9 +9662,10 @@
    "pubmed": "PubMed",
    "id": "ranitidine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00863",
+    "drugbank": "https://go.drugbank.com/drugs/DB00863",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/66357-35-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ranitidine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ranitidine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00863"
    },
    "pagina_pdf": 11
   },
@@ -9397,9 +9695,10 @@
    "pubmed": "PubMed",
    "id": "ranolazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00243",
+    "drugbank": "https://go.drugbank.com/drugs/DB00243",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/95635-55-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ranolazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ranolazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00243"
    },
    "pagina_pdf": 11
   },
@@ -9427,9 +9726,10 @@
    "pubmed": "PubMed",
    "id": "repaglinide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00912",
+    "drugbank": "https://go.drugbank.com/drugs/DB00912",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/135062-02-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Repaglinide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Repaglinide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00912"
    },
    "pagina_pdf": 11
   },
@@ -9456,9 +9756,10 @@
    "pubmed": "PubMed",
    "id": "reserpine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00206",
+    "drugbank": "https://go.drugbank.com/drugs/DB00206",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-55-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Reserpine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Reserpine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00206"
    },
    "pagina_pdf": 11
   },
@@ -9486,9 +9787,10 @@
    "pubmed": "PubMed",
    "id": "ribavirin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00811",
+    "drugbank": "https://go.drugbank.com/drugs/DB00811",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/36791-04-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ribavirin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ribavirin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00811"
    },
    "pagina_pdf": 11
   },
@@ -9517,9 +9819,10 @@
    "pubmed": "PubMed",
    "id": "rifabutin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00615",
+    "drugbank": "https://go.drugbank.com/drugs/DB00615",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/72559-06-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rifabutin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rifabutin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00615"
    },
    "pagina_pdf": 11
   },
@@ -9545,9 +9848,10 @@
    "pubmed": "PubMed",
    "id": "rifampicin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01045",
+    "drugbank": "https://go.drugbank.com/drugs/DB01045",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/13292-46-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rifampicin+OR+Rifampin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rifampicin+OR+Rifampin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01045"
    },
    "pagina_pdf": 11
   },
@@ -9574,9 +9878,10 @@
    "pubmed": "PubMed",
    "id": "riluzole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00740",
+    "drugbank": "https://go.drugbank.com/drugs/DB00740",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1744-22-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Riluzole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Riluzole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00740"
    },
    "pagina_pdf": 11
   },
@@ -9601,9 +9906,10 @@
    "pubmed": "PubMed",
    "id": "risedronic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00884",
+    "drugbank": "https://go.drugbank.com/drugs/DB00884",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/105462-24-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Risedronic+Acid+OR+Risedronate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Risedronic+Acid+OR+Risedronate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00884"
    },
    "pagina_pdf": 11
   },
@@ -9639,9 +9945,10 @@
    "pubmed": "PubMed",
    "id": "risperidone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00734",
+    "drugbank": "https://go.drugbank.com/drugs/DB00734",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/106266-06-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Risperidone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Risperidone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00734"
    },
    "pagina_pdf": 11
   },
@@ -9668,9 +9975,10 @@
    "pubmed": "PubMed",
    "id": "ritonavir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00503",
+    "drugbank": "https://go.drugbank.com/drugs/DB00503",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/155213-67-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ritonavir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ritonavir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00503"
    },
    "pagina_pdf": 11
   },
@@ -9695,9 +10003,10 @@
    "pubmed": "PubMed",
    "id": "roflumilast",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01656",
+    "drugbank": "https://go.drugbank.com/drugs/DB01656",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/162401-32-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Roflumilast)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Roflumilast)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01656"
    },
    "pagina_pdf": 11
   },
@@ -9728,9 +10037,10 @@
    "pubmed": "PubMed",
    "id": "rosiglitazone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00412",
+    "drugbank": "https://go.drugbank.com/drugs/DB00412",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/122320-73-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rosiglitazone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rosiglitazone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00412"
    },
    "pagina_pdf": 11
   },
@@ -9756,9 +10066,10 @@
    "pubmed": "PubMed",
    "id": "rosuvastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01098",
+    "drugbank": "https://go.drugbank.com/drugs/DB01098",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/287714-41-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rosuvastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rosuvastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01098"
    },
    "pagina_pdf": 11
   },
@@ -9781,9 +10092,10 @@
    "pubmed": "PubMed",
    "id": "rotavirus-vaccine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB10276",
+    "drugbank": "https://go.drugbank.com/drugs/DB10276",
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rotavirus+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Rotavirus+vaccine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB10276"
    },
    "pagina_pdf": 11
   },
@@ -9808,7 +10120,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Roxatidine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Roxatidine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 11
   },
@@ -9834,9 +10147,10 @@
    "pubmed": "PubMed",
    "id": "roxithromycin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00778",
+    "drugbank": "https://go.drugbank.com/drugs/DB00778",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/80214-83-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Roxithromycin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Roxithromycin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00778"
    },
    "pagina_pdf": 12
   },
@@ -9862,9 +10176,10 @@
    "pubmed": "PubMed",
    "id": "selumetinib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB11689",
+    "drugbank": "https://go.drugbank.com/drugs/DB11689",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/606143-52-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Selumetinib)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Selumetinib)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB11689"
    },
    "pagina_pdf": 12
   },
@@ -9889,9 +10204,10 @@
    "pubmed": "PubMed",
    "id": "semaglutide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13928",
+    "drugbank": "https://go.drugbank.com/drugs/DB13928",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/910463-68-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Semaglutide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Semaglutide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13928"
    },
    "pagina_pdf": 12
   },
@@ -9920,9 +10236,10 @@
    "pubmed": "PubMed",
    "id": "sertraline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01104",
+    "drugbank": "https://go.drugbank.com/drugs/DB01104",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/79617-96-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sertraline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sertraline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01104"
    },
    "pagina_pdf": 12
   },
@@ -9952,9 +10269,10 @@
    "pubmed": "PubMed",
    "id": "sildenafil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00203",
+    "drugbank": "https://go.drugbank.com/drugs/DB00203",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/139755-83-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sildenafil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sildenafil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00203"
    },
    "pagina_pdf": 12
   },
@@ -9979,9 +10297,10 @@
    "pubmed": "PubMed",
    "id": "siltuximab",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09036",
+    "drugbank": "https://go.drugbank.com/drugs/DB09036",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/541502-14-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Siltuximab)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Siltuximab)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09036"
    },
    "pagina_pdf": 12
   },
@@ -10008,9 +10327,10 @@
    "pubmed": "PubMed",
    "id": "simvastatin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00641",
+    "drugbank": "https://go.drugbank.com/drugs/DB00641",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/79902-63-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Simvastatin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Simvastatin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00641"
    },
    "pagina_pdf": 12
   },
@@ -10035,9 +10355,10 @@
    "pubmed": "PubMed",
    "id": "sirolimus",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00877",
+    "drugbank": "https://go.drugbank.com/drugs/DB00877",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/53123-88-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sirolimus+OR+Rapamycin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sirolimus+OR+Rapamycin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00877"
    },
    "pagina_pdf": 12
   },
@@ -10062,9 +10383,10 @@
    "pubmed": "PubMed",
    "id": "sitagliptin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01261",
+    "drugbank": "https://go.drugbank.com/drugs/DB01261",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/486460-32-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sitagliptin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sitagliptin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01261"
    },
    "pagina_pdf": 12
   },
@@ -10089,7 +10411,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Smallpox+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Smallpox+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 12
   },
@@ -10112,9 +10435,10 @@
    "pubmed": "PubMed",
    "id": "sodium-aurothiomalate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09276",
+    "drugbank": "https://go.drugbank.com/drugs/DB09276",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/12244-57-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sodium+Aurothiomalate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sodium+Aurothiomalate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09276"
    },
    "pagina_pdf": 12
   },
@@ -10140,9 +10464,10 @@
    "pubmed": "PubMed",
    "id": "sodium-bicarbonate",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01390",
+    "drugbank": "https://go.drugbank.com/drugs/DB01390",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/144-55-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sodium+Bicarbonate)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sodium+Bicarbonate)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01390"
    },
    "pagina_pdf": 12
   },
@@ -10173,9 +10498,10 @@
    "pubmed": "PubMed",
    "id": "spironolactone",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00421",
+    "drugbank": "https://go.drugbank.com/drugs/DB00421",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/52-01-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Spironolactone)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Spironolactone)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00421"
    },
    "pagina_pdf": 12
   },
@@ -10203,9 +10529,10 @@
    "pubmed": "PubMed",
    "id": "stiripentol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09118",
+    "drugbank": "https://go.drugbank.com/drugs/DB09118",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/49763-96-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Stiripentol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Stiripentol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09118"
    },
    "pagina_pdf": 12
   },
@@ -10244,9 +10571,10 @@
    "pubmed": "PubMed",
    "id": "sulfasalazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00795",
+    "drugbank": "https://go.drugbank.com/drugs/DB00795",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/599-79-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sulfasalazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sulfasalazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00795"
    },
    "pagina_pdf": 12
   },
@@ -10277,9 +10605,10 @@
    "pubmed": "PubMed",
    "id": "sulindac",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00605",
+    "drugbank": "https://go.drugbank.com/drugs/DB00605",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/38194-50-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sulindac)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Sulindac)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00605"
    },
    "pagina_pdf": 12
   },
@@ -10310,9 +10639,10 @@
    "pubmed": "PubMed",
    "id": "suramin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB04786",
+    "drugbank": "https://go.drugbank.com/drugs/DB04786",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/145-63-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Suramin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Suramin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB04786"
    },
    "pagina_pdf": 12
   },
@@ -10335,9 +10665,10 @@
    "pubmed": "PubMed",
    "id": "tacalcitol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB13689",
+    "drugbank": "https://go.drugbank.com/drugs/DB13689",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/57333-96-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tacalcitol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tacalcitol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB13689"
    },
    "pagina_pdf": 12
   },
@@ -10364,9 +10695,10 @@
    "pubmed": "PubMed",
    "id": "tadalafil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00820",
+    "drugbank": "https://go.drugbank.com/drugs/DB00820",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/171596-29-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tadalafil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tadalafil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00820"
    },
    "pagina_pdf": 12
   },
@@ -10394,9 +10726,10 @@
    "pubmed": "PubMed",
    "id": "tegaserod",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01079",
+    "drugbank": "https://go.drugbank.com/drugs/DB01079",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/145158-71-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tegaserod)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tegaserod)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01079"
    },
    "pagina_pdf": 12
   },
@@ -10422,9 +10755,10 @@
    "pubmed": "PubMed",
    "id": "telmisartan",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00966",
+    "drugbank": "https://go.drugbank.com/drugs/DB00966",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/144701-48-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Telmisartan)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Telmisartan)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00966"
    },
    "pagina_pdf": 12
   },
@@ -10450,9 +10784,10 @@
    "pubmed": "PubMed",
    "id": "terbinafine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00857",
+    "drugbank": "https://go.drugbank.com/drugs/DB00857",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/91161-71-6",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Terbinafine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Terbinafine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00857"
    },
    "pagina_pdf": 12
   },
@@ -10478,9 +10813,10 @@
    "pubmed": "PubMed",
    "id": "terfenadine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00342",
+    "drugbank": "https://go.drugbank.com/drugs/DB00342",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50679-08-8",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Terfenadine)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Terfenadine)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00342"
    },
    "pagina_pdf": 12
   },
@@ -10505,9 +10841,10 @@
    "pubmed": "PubMed",
    "id": "teriflunomide",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08880",
+    "drugbank": "https://go.drugbank.com/drugs/DB08880",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/108605-62-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Teriflunomide)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Teriflunomide)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08880"
    },
    "pagina_pdf": 12
   },
@@ -10532,7 +10869,8 @@
    "link": {
     "drugbank": null,
     "pubchem": null,
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tetanus+vaccine+OR+Tetanus+toxoid+OR++DTP+vaccine+OR++DT+vaccine+OR++Td+vaccine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tetanus+vaccine+OR+Tetanus+toxoid+OR++DTP+vaccine+OR++DT+vaccine+OR++Td+vaccine)+AND+cancer",
+    "link_pdf_drugbank": null
    },
    "pagina_pdf": 12
   },
@@ -10557,9 +10895,10 @@
    "pubmed": "PubMed",
    "id": "tetracycline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00759",
+    "drugbank": "https://go.drugbank.com/drugs/DB00759",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/60-54-8",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Tetracycline)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Tetracycline)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00759"
    },
    "pagina_pdf": 12
   },
@@ -10588,9 +10927,10 @@
    "pubmed": "PubMed",
    "id": "theophylline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00277",
+    "drugbank": "https://go.drugbank.com/drugs/DB00277",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/58-55-9",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Theophylline)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Theophylline)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00277"
    },
    "pagina_pdf": 12
   },
@@ -10617,9 +10957,10 @@
    "pubmed": "PubMed",
    "id": "thioridazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00679",
+    "drugbank": "https://go.drugbank.com/drugs/DB00679",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/50-52-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Thioridazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Thioridazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00679"
    },
    "pagina_pdf": 13
   },
@@ -10644,9 +10985,10 @@
    "pubmed": "PubMed",
    "id": "ticlopidine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00208",
+    "drugbank": "https://go.drugbank.com/drugs/DB00208",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/55142-85-3",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ticlopidine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Ticlopidine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00208"
    },
    "pagina_pdf": 13
   },
@@ -10669,9 +11011,10 @@
    "pubmed": "PubMed",
    "id": "tigecycline",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00560",
+    "drugbank": "https://go.drugbank.com/drugs/DB00560",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/220620-09-7",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tigecycline)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tigecycline)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00560"
    },
    "pagina_pdf": 13
   },
@@ -10697,9 +11040,10 @@
    "pubmed": "PubMed",
    "id": "timolol",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00373",
+    "drugbank": "https://go.drugbank.com/drugs/DB00373",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/26839-75-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Timolol)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Timolol)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00373"
    },
    "pagina_pdf": 13
   },
@@ -10727,9 +11071,10 @@
    "pubmed": "PubMed",
    "id": "tinzaparin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB06825",
+    "drugbank": "https://go.drugbank.com/drugs/DB06825",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/9041-08-1",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tinzaparin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tinzaparin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB06825"
    },
    "pagina_pdf": 13
   },
@@ -10754,9 +11099,10 @@
    "pubmed": "PubMed",
    "id": "tioconazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01007",
+    "drugbank": "https://go.drugbank.com/drugs/DB01007",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/65899-73-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tioconazole)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tioconazole)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01007"
    },
    "pagina_pdf": 13
   },
@@ -10779,9 +11125,10 @@
    "pubmed": "PubMed",
    "id": "tobramycin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00684",
+    "drugbank": "https://go.drugbank.com/drugs/DB00684",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/32986-56-4",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Tobramycin)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Tobramycin)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00684"
    },
    "pagina_pdf": 13
   },
@@ -10808,9 +11155,10 @@
    "pubmed": "PubMed",
    "id": "tofacitinib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08895",
+    "drugbank": "https://go.drugbank.com/drugs/DB08895",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/477600-75-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tofacitinib)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tofacitinib)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08895"
    },
    "pagina_pdf": 13
   },
@@ -10836,9 +11184,10 @@
    "pubmed": "PubMed",
    "id": "tolfenamic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09216",
+    "drugbank": "https://go.drugbank.com/drugs/DB09216",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/13710-19-5",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Tolfenamic%2BAcid)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Tolfenamic%2BAcid)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09216"
    },
    "pagina_pdf": 13
   },
@@ -10863,9 +11212,10 @@
    "pubmed": "PubMed",
    "id": "tranexamic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00302",
+    "drugbank": "https://go.drugbank.com/drugs/DB00302",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/1197-18-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tranexamic+Acid)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tranexamic+Acid)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00302"
    },
    "pagina_pdf": 13
   },
@@ -10893,9 +11243,10 @@
    "pubmed": "PubMed",
    "id": "tranylcypromine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00752",
+    "drugbank": "https://go.drugbank.com/drugs/DB00752",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/155-09-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tranylcypromine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Tranylcypromine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00752"
    },
    "pagina_pdf": 13
   },
@@ -10922,9 +11273,10 @@
    "pubmed": "PubMed",
    "id": "triamterene",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00384",
+    "drugbank": "https://go.drugbank.com/drugs/DB00384",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/396-01-0",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Triamterene)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Triamterene)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00384"
    },
    "pagina_pdf": 13
   },
@@ -10947,9 +11299,10 @@
    "pubmed": "PubMed",
    "id": "triclabendazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB12245",
+    "drugbank": "https://go.drugbank.com/drugs/DB12245",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/68786-66-3",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Triclabendazole)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Triclabendazole)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB12245"
    },
    "pagina_pdf": 13
   },
@@ -10976,9 +11329,10 @@
    "pubmed": "PubMed",
    "id": "trifluoperazine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00831",
+    "drugbank": "https://go.drugbank.com/drugs/DB00831",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/117-89-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Trifluoperazine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Trifluoperazine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00831"
    },
    "pagina_pdf": 13
   },
@@ -11001,9 +11355,10 @@
    "pubmed": "PubMed",
    "id": "trimebutine",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB09089",
+    "drugbank": "https://go.drugbank.com/drugs/DB09089",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/39133-31-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Trimebutine)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Trimebutine)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB09089"
    },
    "pagina_pdf": 13
   },
@@ -11030,9 +11385,10 @@
    "pubmed": "PubMed",
    "id": "ursodeoxycholic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01586",
+    "drugbank": "https://go.drugbank.com/drugs/DB01586",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/128-13-2",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Ursodeoxycholic%2BAcid%2BOR%2BUrsodiol)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Ursodeoxycholic%2BAcid%2BOR%2BUrsodiol)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01586"
    },
    "pagina_pdf": 13
   },
@@ -11055,9 +11411,10 @@
    "pubmed": "PubMed",
    "id": "valganciclovir",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01610",
+    "drugbank": "https://go.drugbank.com/drugs/DB01610",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/175865-60-8",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Valganciclovir)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Valganciclovir)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01610"
    },
    "pagina_pdf": 13
   },
@@ -11085,9 +11442,10 @@
    "pubmed": "PubMed",
    "id": "valproic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00313",
+    "drugbank": "https://go.drugbank.com/drugs/DB00313",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/99-66-1",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Valproic%2BAcid)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Valproic%2BAcid)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00313"
    },
    "pagina_pdf": 13
   },
@@ -11114,9 +11472,10 @@
    "pubmed": "PubMed",
    "id": "vardenafil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00862",
+    "drugbank": "https://go.drugbank.com/drugs/DB00862",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/224785-90-4",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Vardenafil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Vardenafil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00862"
    },
    "pagina_pdf": 13
   },
@@ -11156,9 +11515,10 @@
    "pubmed": "PubMed",
    "id": "verapamil",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00661",
+    "drugbank": "https://go.drugbank.com/drugs/DB00661",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/52-53-9",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Verapamil)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Verapamil)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00661"
    },
    "pagina_pdf": 13
   },
@@ -11181,9 +11541,10 @@
    "pubmed": "PubMed",
    "id": "verteporfin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00460",
+    "drugbank": "https://go.drugbank.com/drugs/DB00460",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/129497-78-5",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Verteporfin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Verteporfin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00460"
    },
    "pagina_pdf": 13
   },
@@ -11208,9 +11569,10 @@
    "pubmed": "PubMed",
    "id": "vigabatrin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB01080",
+    "drugbank": "https://go.drugbank.com/drugs/DB01080",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/60643-86-9",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Vigabatrin)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Vigabatrin)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB01080"
    },
    "pagina_pdf": 13
   },
@@ -11235,9 +11597,10 @@
    "pubmed": "PubMed",
    "id": "vismodegib",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB08828",
+    "drugbank": "https://go.drugbank.com/drugs/DB08828",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/879085-55-9",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Vismodegib)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Vismodegib)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB08828"
    },
    "pagina_pdf": 13
   },
@@ -11262,9 +11625,10 @@
    "pubmed": "PubMed",
    "id": "voriconazole",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00582",
+    "drugbank": "https://go.drugbank.com/drugs/DB00582",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/137234-62-9",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Voriconazole)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Voriconazole)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00582"
    },
    "pagina_pdf": 13
   },
@@ -11290,9 +11654,10 @@
    "pubmed": "PubMed",
    "id": "warfarin",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00682",
+    "drugbank": "https://go.drugbank.com/drugs/DB00682",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/81-81-2",
-    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Warfarin)+AND+cancer"
+    "pubmed": "https://www.ncbi.nlm.nih.gov/pubmed/?term=(Warfarin)+AND+cancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00682"
    },
    "pagina_pdf": 13
   },
@@ -11318,9 +11683,10 @@
    "pubmed": "PubMed",
    "id": "zolendronic-acid",
    "link": {
-    "drugbank": "https://www.drugbank.ca/drugs/DB00399",
+    "drugbank": "https://go.drugbank.com/drugs/DB00399",
     "pubchem": "https://pubchem.ncbi.nlm.nih.gov/compound/118072-93-8",
-    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Zolendronic%2BAcid%2BOR%2BZoledronate%2BOR%2B%2BZolendronate)%2BAND%2Bcancer"
+    "pubmed": "https://www.google.com/search?q=https://www.ncbi.nlm.nih.gov/pubmed/%3Fterm%3D(Zolendronic%2BAcid%2BOR%2BZoledronate%2BOR%2B%2BZolendronate)%2BAND%2Bcancer",
+    "link_pdf_drugbank": "https://www.drugbank.ca/drugs/DB00399"
    },
    "pagina_pdf": 13
   }

@@ -73,6 +73,12 @@ def main(pdf, uscita):
                                     link[k] = l['uri']
                     d['id'] = slug(d['farmaco'])
                     d['bersagli'] = [x.strip() for x in d['bersagli'].split(';') if x.strip()]
+                    # DrugBank: il PDF punta a www.drugbank.ca (non raggiungibile); il sito usa go.drugbank.com
+                    # con lo stesso codice DBxxxxx. L'indirizzo originale del PDF resta in `link_pdf_drugbank`.
+                    link['link_pdf_drugbank'] = link['drugbank']
+                    if link['drugbank']:
+                        mm = re.search(r'/drugs/(DB\d{5})\b', link['drugbank'])
+                        link['drugbank'] = f'https://go.drugbank.com/drugs/{mm.group(1)}' if mm else None
                     d['link'] = link
                     d['pagina_pdf'] = n
                     farmaci.append(d)
